@@ -127,3 +127,4 @@
 .d-pair{gap:8px}.d-pair .d-box span{display:none}
 .b-app .d-steps{flex:1 1 100%}.b-app .d-steps button{flex:1 0 auto;min-height:44px}
 .d-queue{max-height:230px}.d-receipt{padding:16px 12px}.d-log{max-height:380px}.d-log li{grid-template-columns:30px minmax(0,1fr) auto}.d-log code{display:none}}
+@media(max-width:1023px){.d-gate{grid-template-columns:minmax(0,1fr)}}
