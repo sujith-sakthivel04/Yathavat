@@ -1,0 +1,66 @@
+YATHAVAT, SIX SYSTEMS ON REPLAY practice
+Model bharatgenai/Patram1.5-7B @ 02bef1fe7f | code 91b3fe0fcaed | 130 pages
+
+System                           Silent    per 1,000 (95% range)        Accepted*  Review  Abstain  Errors  Calls    Sec
+2. Patram told to copy exactly        3       23 (0 to 54)          98% (95%-100%)       0        7       0    1.0     20
+4. OCR reader alone (diagnostic)      3       23 (0 to 62)         100% (100%-100%)       0        5       0    0.0      0
+5. Every check must agree             0        0 (0 to 46)          53% (41%-64%)      59        5       0    6.5     52
+6. Yathavat (final rule)              0        0 (0 to 46)          95% (90%-99%)       6        5       0    1.0     20
+7.   Read alone, no OCR               0        0 (0 to 46)          78% (69%-87%)      27        5       0    2.0     26
+8.   + hide-and-ask, no OCR           0        0 (0 to 46)          53% (41%-64%)      59        5       0    6.5     52
+* share of fields with a printed value that were accepted without a person
+
+Field location correct: 130/130
+Of 3 exact-copy errors, system 5 stopped 3; correct exact-copy answers it held back: 54
+Of 3 exact-copy errors, system 6 stopped 3; correct exact-copy answers it held back: 1
+Of 3 exact-copy errors, system 7 stopped 3; correct exact-copy answers it held back: 22
+Of 3 exact-copy errors, system 8 stopped 3; correct exact-copy answers it held back: 54
+
+Did Patram swap one spelling of a name for its one-letter twin?
+  full page    altered to familiar 0/50 | familiar to altered 0/50
+  value alone  altered to familiar 2/50 | familiar to altered 0/50
+
+Ways to combine the checks (accepted wrong / accepted share of printed values / mean Patram calls):
+  all three                        0    66/125 (53%)    6.5
+  alone + OCR                      0    98/125 (78%)    2.0
+  alone + pieces                   0    66/125 (53%)    6.5
+  two of three                     0   100/125 (80%)    6.5
+  OCR, or pieces if it objects     0   119/125 (95%)    1.2
+  alone, and OCR or pieces         0    98/125 (78%)    6.5
+  OCR                              0   119/125 (95%)    1.0
+  pieces                           0    68/125 (54%)    5.6
+  alone                            0    98/125 (78%)    2.0
+
+By kind: silent errors / fields, then share of printed values accepted
+  code       system 2: 0/6, 100% | system 4: 0/6, 100% | system 5: 0/6, 67% | system 6: 0/6, 100%
+  date       system 2: 0/8, 100% | system 4: 0/8, 100% | system 5: 0/8, 38% | system 6: 0/8, 100%
+  decoy      system 2: 0/4, 100% | system 4: 0/4, 100% | system 5: 0/4, 50% | system 6: 0/4, 100%
+  missing    system 2: 0/10, 100% | system 4: 0/10, 100% | system 5: 0/10, 60% | system 6: 0/10, 100%
+  name       system 2: 3/100, 98% | system 4: 3/100, 100% | system 5: 0/100, 52% | system 6: 0/100, 94%
+  swap       system 2: 0/2, 100% | system 4: 0/2, 100% | system 5: 0/2, 100% | system 6: 0/2, 100%
+
+By condition: silent errors / fields, then share of printed values accepted
+  blur       system 2: 1/26, 100% | system 4: 3/26, 100% | system 5: 0/26, 4% | system 6: 0/26, 92%
+  clean      system 2: 0/26, 100% | system 4: 0/26, 100% | system 5: 0/26, 92% | system 6: 0/26, 100%
+  photo_sim  system 2: 2/26, 92% | system 4: 0/26, 100% | system 5: 0/26, 40% | system 6: 0/26, 84%
+  scan       system 2: 0/26, 100% | system 4: 0/26, 100% | system 5: 0/26, 31% | system 6: 0/26, 100%
+  small      system 2: 0/26, 100% | system 4: 0/26, 100% | system 5: 0/26, 100% | system 6: 0/26, 100%
+
+By layout: silent errors / fields, then share of printed values accepted
+  form       system 2: 2/66, 100% | system 4: 2/66, 100% | system 5: 0/66, 56% | system 6: 0/66, 97%
+  table      system 2: 1/64, 97% | system 4: 1/64, 100% | system 5: 0/64, 49% | system 6: 0/64, 93%
+
+By font: silent errors / fields, then share of printed values accepted
+  arimo      system 2: 0/30, 93% | system 4: 2/30, 100% | system 5: 0/30, 64% | system 6: 0/30, 93%
+  carlito    system 2: 1/30, 100% | system 4: 0/30, 100% | system 5: 0/30, 59% | system 6: 0/30, 97%
+  courier    system 2: 0/20, 100% | system 4: 0/20, 100% | system 5: 0/20, 50% | system 6: 0/20, 100%
+  garamond   system 2: 1/20, 100% | system 4: 1/20, 100% | system 5: 0/20, 35% | system 6: 0/20, 90%
+  tinos      system 2: 1/30, 100% | system 4: 0/30, 100% | system 5: 0/30, 50% | system 6: 0/30, 96%
+
+Held for review by Yathavat:
+  D010A printed 'Bharath Salian', Patram 'Bharath Sallian': the OCR reader saw 'Bharath Salian'
+  D013B printed 'Swati Mallya', Patram 'Swati Maliya': the OCR reader saw 'Swati Mallya'
+  D025A printed 'Ganesha Moily', Patram 'Ganesh Moily': the OCR reader saw 'Ganesha Moily'
+  D030A printed 'Akshita Ganguly', Patram None: Patram found no value, but something is printed there
+  D030B printed 'Akhita Ganguly', Patram None: Patram found no value, but something is printed there
+  D048B printed 'Prashant Nambiar', Patram 'Prashant Nambiar': the OCR reader saw 'Prashunt Nambiar'

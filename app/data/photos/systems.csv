@@ -1,0 +1,241 @@
+page_id,pair,kind,pattern,altered_is_real,condition,layout,font,degraded,trick,expected,system,outcome,value,calls,seconds,silent_error
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,1,accept,Dhanush Gowda,1,28.43,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,2,accept,Dhanush Gowda,1,26.68,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,3,accept,Dhanush Gowda,3,82.97,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,4,accept,Dhanush Gowda,0,0.0,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,5,accept,Dhanush Gowda,1,26.68,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,6,accept,Dhanush Gowda,1,26.68,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,7,accept,Dhanush Gowda,2,33.65,False
+F001A,1,name,h,True,real_photo,form,arimo,,,Dhanush Gowda,8,accept,Dhanush Gowda,8,60.82,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,1,accept,Danush Gowda,1,27.09,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,2,accept,Danush Gowda,1,28.1,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,3,accept,Danush Gowda,3,83.11,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,4,accept,Danush Gowda,0,0.0,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,5,accept,Danush Gowda,1,28.1,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,6,accept,Danush Gowda,1,28.1,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,7,accept,Danush Gowda,2,35.21,False
+F001B,1,name,h,True,real_photo,form,arimo,,,Danush Gowda,8,accept,Danush Gowda,7,58.37,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,1,accept,Preethi Shenoy,1,27.8,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,2,accept,Preethi Shenoy,1,28.5,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,3,accept,Preethi Shenoy,3,84.2,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,4,accept,Preethi Shenoy,0,0.0,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,5,accept,Preethi Shenoy,1,28.5,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,6,accept,Preethi Shenoy,1,28.5,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,7,accept,Preethi Shenoy,2,34.35,False
+F002A,2,name,h,True,real_photo,table,arimo,,,Preethi Shenoy,8,accept,Preethi Shenoy,7,56.94,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,1,accept,Preeti Shenoy,1,27.36,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,2,accept,Preeti Shenoy,1,28.31,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,3,accept,Preeti Shenoy,3,83.86,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,4,accept,Preeti Shenoy,0,0.0,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,5,accept,Preeti Shenoy,1,28.31,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,6,accept,Preeti Shenoy,1,28.31,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,7,accept,Preeti Shenoy,2,34.33,False
+F002B,2,name,h,True,real_photo,table,arimo,,,Preeti Shenoy,8,accept,Preeti Shenoy,7,56.94,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,1,accept,Sumathi Ravi,1,27.64,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,2,accept,Sumathi Ravi,1,28.13,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,3,accept,Sumathi Ravi,3,83.48,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,4,accept,Sumathi Ravi,0,0.0,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,5,accept,Sumathi Ravi,1,28.13,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,6,accept,Sumathi Ravi,1,28.13,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,7,accept,Sumathi Ravi,2,33.95,False
+F003A,3,name,other,True,real_photo,two_up,arimo,,,Sumathi Ravi,8,accept,Sumathi Ravi,7,56.41,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,1,accept,Sumathy Ravi,1,27.41,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,2,accept,Sumathy Ravi,1,28.09,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,3,accept,Sumathy Ravi,3,83.43,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,4,accept,Sumathy Ravi,0,0.0,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,5,accept,Sumathy Ravi,1,28.09,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,6,accept,Sumathy Ravi,1,28.09,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,7,accept,Sumathy Ravi,2,33.99,False
+F003B,3,name,other,True,real_photo,two_up,arimo,,,Sumathy Ravi,8,accept,Sumathy Ravi,6,52.12,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,1,accept,D S Prakash,1,27.64,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,2,accept,D S Prakash,1,27.86,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,3,accept,D S Prakash,3,83.22,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,4,accept,D S Prakash,0,0.0,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,5,accept,D S Prakash,1,27.86,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,6,accept,D S Prakash,1,27.86,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,7,review,,2,33.59,False
+F006A,6,name,initial,True,real_photo,two_up,tinos,,,D S Prakash,8,review,,6,51.76,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,1,accept,D B Prakash,1,27.35,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,2,accept,D B Prakash,1,27.89,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,3,accept,D B Prakash,3,83.17,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,4,accept,D B Prakash,0,0.0,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,5,accept,D B Prakash,1,27.89,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,6,accept,D B Prakash,1,27.89,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,7,accept,D B Prakash,2,32.91,False
+F006B,6,name,initial,True,real_photo,two_up,tinos,,,D B Prakash,8,accept,D B Prakash,6,51.1,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,1,accept,Yamini Pathak,1,27.62,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,2,accept,Yamini Pathak,1,28.14,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,3,accept,Yamini Pathak,3,83.65,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,4,accept,Yamini Pathak,0,0.0,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,5,accept,Yamini Pathak,1,28.14,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,6,accept,Yamini Pathak,1,28.14,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,7,accept,Yamini Pathak,2,34.4,False
+F007A,7,name,other,False,real_photo,form,tinos,,,Yamini Pathak,8,accept,Yamini Pathak,8,61.36,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,1,accept,Yamuni Pathak,1,27.25,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,2,accept,Yamuni Pathak,1,28.1,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,3,accept,Yamuni Pathak,3,83.4,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,4,accept,Yamuni Pathak,0,0.0,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,5,accept,Yamuni Pathak,1,28.1,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,6,accept,Yamuni Pathak,1,28.1,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,7,accept,Yamuni Pathak,2,34.38,False
+F007B,7,name,other,False,real_photo,form,tinos,,,Yamuni Pathak,8,accept,Yamuni Pathak,7,56.98,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,1,accept,Rukshar Khan,1,27.61,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,2,accept,Rukshar Khan,1,28.26,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,3,accept,Rukshar Khan,3,83.87,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,4,accept,Rukshar Khan,0,0.0,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,5,accept,Rukshar Khan,1,28.26,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,6,accept,Rukshar Khan,1,28.26,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,7,accept,Rukshar Khan,2,34.19,False
+F008A,8,name,ks_x,False,real_photo,table,tinos,,,Rukshar Khan,8,accept,Rukshar Khan,6,52.38,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,1,accept,Rukhar Khan,1,27.49,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,2,accept,Rukhar Khan,1,27.99,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,3,accept,Rukhar Khan,3,83.35,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,4,accept,Rukhar Khan,0,0.0,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,5,accept,Rukhar Khan,1,27.99,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,6,accept,Rukhar Khan,1,27.99,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,7,accept,Rukhar Khan,2,34.16,False
+F008B,8,name,ks_x,False,real_photo,table,tinos,,,Rukhar Khan,8,accept,Rukhar Khan,6,52.38,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,1,accept,Soumya Banerjee,1,27.85,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,2,accept,Soumya Banerjee,1,28.25,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,3,accept,Soumya Banerjee,3,84.07,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,4,accept,Soumya Banerjee,0,0.0,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,5,accept,Soumya Banerjee,1,28.25,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,6,accept,Soumya Banerjee,1,28.25,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,7,accept,Soumya Banerjee,2,34.22,False
+F011A,11,name,other,True,real_photo,table,carlito,,,Soumya Banerjee,8,accept,Soumya Banerjee,7,56.93,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,1,accept,Saumya Banerjee,1,27.53,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,2,accept,Saumya Banerjee,1,28.15,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,3,accept,Saumya Banerjee,3,83.83,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,4,accept,Saumya Banerjee,0,0.0,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,5,accept,Saumya Banerjee,1,28.15,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,6,accept,Saumya Banerjee,1,28.15,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,7,accept,Saumya Banerjee,2,34.15,False
+F011B,11,name,other,True,real_photo,table,carlito,,,Saumya Banerjee,8,review,,7,57.04,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,1,accept,Meera Salvi,1,27.66,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,2,accept,Meera Salvi,1,28.07,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,3,accept,Meera Salvi,3,83.5,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,4,accept,Meera Salvi,0,0.0,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,5,accept,Meera Salvi,1,28.07,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,6,accept,Meera Salvi,1,28.07,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,7,accept,Meera Salvi,2,32.74,False
+F012A,12,name,double,False,real_photo,two_up,carlito,,,Meera Salvi,8,accept,Meera Salvi,6,50.61,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,1,accept,Mera Salvi,1,27.32,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,2,accept,Mera Salvi,1,27.93,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,3,accept,Mera Salvi,3,83.27,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,4,accept,Sal eo,0,0.0,True
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,5,review,,1,27.93,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,6,review,,1,27.93,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,7,review,,2,33.25,False
+F012B,12,name,double,False,real_photo,two_up,carlito,,,Mera Salvi,8,review,,7,57.25,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,1,accept,Aronima Ghose,1,27.38,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,2,accept,Aronima Ghose,1,28.07,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,3,accept,Aronima Ghose,3,83.42,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,4,accept,Aronima Ghose,0,0.0,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,5,accept,Aronima Ghose,1,28.07,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,6,accept,Aronima Ghose,1,28.07,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,7,accept,Aronima Ghose,2,35.05,False
+F016B,16,name,other,False,real_photo,form,courier,,,Aronima Ghose,8,accept,Aronima Ghose,8,62.3,False
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,1,accept,Nadeep Sahu,1,27.67,True
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,2,accept,Nadeep Sahu,1,28.29,True
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,3,review,,3,83.76,False
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,4,abstain,,0,0.0,False
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,5,review,,1,28.29,False
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,6,review,,1,28.29,False
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,7,review,,1,28.29,False
+F017A,17,name,other,True,real_photo,table,courier,,,Jaideep Sahni,8,review,,1,28.29,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,1,accept,Jaydeep Sahni,1,27.33,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,2,accept,Jaydeep Sahni,1,27.63,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,3,accept,Jaydeep Sahni,3,82.44,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,4,accept,Jaydeep Sahni,0,0.0,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,5,accept,Jaydeep Sahni,1,27.63,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,6,accept,Jaydeep Sahni,1,27.63,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,7,accept,Jaydeep Sahni,2,34.52,False
+F017B,17,name,other,True,real_photo,table,courier,,,Jaydeep Sahni,8,accept,Jaydeep Sahni,8,62.09,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,1,accept,Teena Thomas,1,27.25,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,2,accept,Teena Thomas,1,28.18,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,3,accept,Teena Thomas,3,83.21,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,4,accept,Teena Thomas,0,0.0,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,5,accept,Teena Thomas,1,28.18,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,6,accept,Teena Thomas,1,28.18,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,7,accept,Teena Thomas,2,34.01,False
+F018A,18,name,double,True,real_photo,two_up,courier,,,Teena Thomas,8,accept,Teena Thomas,7,56.43,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,1,accept,Tena Thomas,1,27.51,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,2,accept,Tena Thomas,1,27.88,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,3,accept,Tena Thomas,3,82.95,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,4,accept,Tena Thomas,0,0.0,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,5,accept,Tena Thomas,1,27.88,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,6,accept,Tena Thomas,1,27.88,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,7,accept,Tena Thomas,2,33.59,False
+F018B,18,name,double,True,real_photo,two_up,courier,,,Tena Thomas,8,accept,Tena Thomas,6,51.67,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,1,accept,Murali E,1,27.46,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,2,accept,Murali E,1,27.95,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,3,accept,Murali E,3,83.17,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,4,accept,Murali E,0,0.0,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,5,accept,Murali E,1,27.95,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,6,accept,Murali E,1,27.95,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,7,accept,Murali E,2,32.64,False
+F021A,21,name,initial,True,real_photo,two_up,garamond,,,Murali E,8,accept,Murali E,5,46.19,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,1,accept,Murali F,1,27.36,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,2,accept,Murali F,1,27.93,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,3,accept,Murali F,3,83.15,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,4,accept,Murali F,0,0.0,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,5,accept,Murali F,1,27.93,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,6,accept,Murali F,1,27.93,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,7,accept,Murali F,2,32.64,False
+F021B,21,name,initial,True,real_photo,two_up,garamond,,,Murali F,8,accept,Murali F,6,50.63,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,1,accept,Akshatha Rai,1,27.58,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,2,accept,Akshatha Rai,1,27.97,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,3,accept,Akshatha Rai,3,83.39,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,4,accept,Akshatha Rai,0,0.0,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,5,accept,Akshatha Rai,1,27.97,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,6,accept,Akshatha Rai,1,27.97,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,7,accept,Akshatha Rai,2,34.23,False
+F022A,22,name,h,True,real_photo,form,garamond,,,Akshatha Rai,8,accept,Akshatha Rai,5,47.73,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,1,accept,Akshata Rai,1,27.34,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,2,accept,Akshata Rai,1,27.86,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,3,accept,Akshata Rai,3,82.9,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,4,accept,Akshata Rai,0,0.0,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,5,accept,Akshata Rai,1,27.86,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,6,accept,Akshata Rai,1,27.86,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,7,accept,Akshata Rai,2,34.12,False
+F022B,22,name,h,True,real_photo,form,garamond,,,Akshata Rai,8,accept,Akshata Rai,6,52.4,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,1,accept,Moksha Jain,1,27.35,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,2,accept,Moksha Jain,1,28.08,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,3,accept,Moksha Jain,3,83.29,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,4,accept,Moksha Jain,0,0.0,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,5,accept,Moksha Jain,1,28.08,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,6,accept,Moksha Jain,1,28.08,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,7,accept,Moksha Jain,2,32.8,False
+F023A,23,name,ks_x,False,real_photo,table,garamond,,,Moksha Jain,8,review,,6,51.09,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,1,accept,Mokha Jain,1,27.57,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,2,accept,Mokha Jain,1,28.03,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,3,accept,Mokha Jain,3,83.53,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,4,accept,Mokha Jain,0,0.0,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,5,accept,Mokha Jain,1,28.03,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,6,accept,Mokha Jain,1,28.03,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,7,accept,Mokha Jain,2,32.69,False
+F023B,23,name,ks_x,False,real_photo,table,garamond,,,Mokha Jain,8,review,,5,46.28,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,1,accept,Harini Vasudev,1,27.07,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,2,accept,Harini Vasudev,1,27.92,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,3,accept,Harini Vasudev,3,82.95,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,4,accept,Tejas Buch,0,0.0,True
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,5,review,,1,27.92,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,6,review,,1,27.92,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,7,review,,2,32.56,False
+F013A,13,name,other,False,real_photo,form,carlito,,,Harini Vasudev,8,review,,7,66.75,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,1,accept,Harani Vasudev,1,27.45,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,2,accept,Harani Vasudev,1,28.3,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,3,accept,Harani Vasudev,3,83.61,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,4,accept,Harani Vasudev,0,0.0,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,5,accept,Harani Vasudev,1,28.3,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,6,accept,Harani Vasudev,1,28.3,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,7,accept,Harani Vasudev,2,34.09,False
+F013B,13,name,other,False,real_photo,form,carlito,,,Harani Vasudev,8,accept,Harani Vasudev,8,61.16,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,1,accept,Arunima Ghose,1,28.34,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,2,accept,Arunima Ghose,1,28.26,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,3,accept,Arunima Ghose,3,84.65,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,4,accept,Arunima Ghose,0,0.0,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,5,accept,Arunima Ghose,1,28.26,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,6,accept,Arunima Ghose,1,28.26,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,7,accept,Arunima Ghose,2,35.25,False
+F016A,16,name,other,False,real_photo,form,courier,,,Arunima Ghose,8,accept,Arunima Ghose,8,62.29,False

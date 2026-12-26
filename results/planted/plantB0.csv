@@ -1,0 +1,289 @@
+page,condition,font,kind,printed,wrong,ocr,score,second
+90,clean,courier,vowel,Lokes Anitha,Likes Anitha,Lokes Anitha,1.0,Lokes Anitha
+90,clean,courier,h,Deephakh Saxena,Deephak Saxena,Deephakh Saxena,1.0,Deephakh Saxena
+90,clean,courier,code,BO-0GS94B,BO-8GS94B,BO-0GS94B,0.99,BO-0GS94B
+90,clean,courier,double,Dinosh Narayan,Dinosh Narayaan,Dinosh Narayan,1.0,Dinosh Narayan
+90,clean,courier,double,Dikha Sakena,Dikha Sakeena,Dikha Sakena,0.998,Dikha Sakena
+90,clean,courier,date,21/07/1999,21/27/1999,21/07/1999,1.0,21/07/1999
+90,clean,courier,look,Dinosh Mandal,Dinosh Manclal,Dinosh Mandal,1.0,Dinosh Mandal
+90,clean,courier,double,Suneel Yadav,Sunel Yadav,Suneel Yadav,1.0,Suneel Yadav
+90,clean,courier,date,18/07/1990,18/07/1290,18/07/1990,1.0,18/07/1990
+90,clean,courier,vowel,Ganishha Lobo,Ganeshha Lobo,Ganishha Lobo,1.0,Ganishha Lobo
+90,clean,courier,double,Dinosh Teja,Dinnosh Teja,Dinosh Teja,1.0,Dinosh Teja
+90,clean,courier,code,RG-7G08Z6,RG-7G03Z6,RG-7G08Z6,0.999,RG- 7G08Z6
+93,scan,courier,vowel,Srakanth T,Srekanth T,Srakanth T,0.992,Srakanth T
+93,scan,courier,double,Shakhaam Sekar,Shakham Sekar,Shakhaam Sekar,0.976,Shakhaam Sekar
+93,scan,courier,code,BS-I9D95Z,B5-I9D95Z,BS-I9D95Z,0.993,BS-I9D952Z
+93,scan,courier,double,Harrsha Bhat,Harsha Bhat,Harrsha Bhat,1.0,Harrsha Bhat
+93,scan,courier,double,Laxhmi Balan,Laxhmi Ballan,Laxhmi Balan,1.0,Laxhmi Balan
+93,scan,courier,code,ZB-BI5OBZ,Z8-BI5OBZ,ZB-BI5OBZ,0.975,ZB-BISOBZ
+93,scan,courier,vowel,Gayatri Ramesh,Gayatri Ramish,Gayatri Ramesh,1.0,Gayatri Ramesh
+93,scan,courier,vowel,Sujeth Rao,Sujith Rao,Sujeth Rao,0.996,Sujeth Rao
+93,scan,courier,code,AR-4G9279,AR-4G9Z79,AR-4G9279,1.0,AR~4G9279
+93,scan,courier,look,Sunel Naiclu,Sunel Naidu,Sunel Naiclu,0.998,Sunel Naiclu
+93,scan,courier,ks_x,Lokesh Lakshmi,Lokesh Lakhmi,Lokesh Lakshmi,1.0,Lokesh Lakshmi
+93,scan,courier,code,AA-I7O4OZ,AA-I7D4OZ,AA-I704OZ,0.953,AA~170402
+96,small,garamond,vowel,Barath Jha,Bareth Jha,Barath Jha,0.998,Barath Jha
+96,small,garamond,vowel,Bharath Attri,Bharath Attre,Bharath Attri,0.999,Bharath Attri
+96,small,garamond,code,GB-0DZG9I,GB-0DZG4I,GB-0DZG9I,1.0,GB-ODZG9I
+96,small,garamond,h,Gowtham Mondal,Gowtam Mondal,Gowtham Mondal,1.0,Gowtham Mondal
+96,small,garamond,double,Prakhash Balan,Prakhaash Balan,Prakhash Balan,0.999,Prakhash Balan
+96,small,garamond,date,22/04/2008,22/14/2008,22/04/2008,1.0,22/04/2008
+96,small,garamond,double,Rajeesh Mishra,Rajesh Mishra,Rajeesh Mishra,0.997,Rajeesh Mishra
+96,small,garamond,vowel,Raghu Wable,Raghu Wabla,Raghu Wable,1.0,Raghu Wable
+96,small,garamond,code,GR-ZSBIO6,GR-2SBIO6,GR-ZSBIO6,0.999,GR-ZSBIO6
+96,small,garamond,h,Akhita Rana,Akita Rana,Akhita Rana,0.995,Akhita Rana
+96,small,garamond,h,Venkhattesh Shetty,Venkattesh Shetty,Venkhattesh Shetty,0.968,Venkhattesh Shetty
+96,small,garamond,code,GD-9I046O,GD-9I096O,GD-9I046O,0.996,GD-910460
+99,photo_sim,garamond,h,Alaknanda Nahar,Alaknandha Nahar,Alaknanda Nahar,0.986,Abknanda Nahar
+99,photo_sim,garamond,double,Vinayak Pawaar,Vinayak Pawar,Vinayak Pawaar,0.996,Vinayak Pawaar
+99,photo_sim,garamond,code,RR-82OZDI,RR-8ZOZDI,RR-82OZDI,0.996,RR-820ZDI
+99,photo_sim,garamond,h,Dikha Mohan,Dika Mohan,Dikha Mohan,0.999,Dikha Mohan
+99,photo_sim,garamond,double,Shilpa Balan,Shillpa Balan,Shilpa Balan,0.999,Shilpa Balan
+99,photo_sim,garamond,code,RO-4S49I0,RO-9S49I0,RO-4S49I0,0.977,RO-+4S4910
+99,photo_sim,garamond,h,Dinosh Pandya,Dinos Pandya,Dinosh Pandya,0.998,Dinosh Pandya
+99,photo_sim,garamond,double,Hemalatha Praasad,Hemalatha Prasad,Hemalatha Praasad,0.999,Hemabtha Praasad
+99,photo_sim,garamond,code,KI-6089B9,KI-608989,KI-6089B9,0.996,KI-6089B9
+99,photo_sim,garamond,double,Rashmi Guptta,Rashmi Gupta,Rashmi Guptta,0.999,
+99,photo_sim,garamond,double,Bharath Mohan,Bhaarath Mohan,Bharath Mohan,0.999,Bharath Mohan
+99,photo_sim,garamond,code,ZZ-I6O55Z,ZZ-16O55Z,ZZ-16055Z,0.936,ZZ-16055Z
+102,blur,arimo,h,Lakmidhar Dave,Lakhmidhar Dave,Lakmidhar Dave,0.999,Lakmdihar Dave
+102,blur,arimo,double,Trupti Rana,Truptti Rana,Trupti Rana,0.984,Trupt Rana
+102,blur,arimo,code,GO-IOG3Z0,GO-IO63Z0,GO-IOG3Z0,0.982,GO4AOGIZZ0
+102,blur,arimo,double,Srikanth Hegde,Srikannth Hegde,Srikanth Hegde,0.993,Srikanth Hegde
+102,blur,arimo,look,Sunitha Kumar,Sunitha Kurnar,Sunitha Kumar,0.972,Survtha Kumar
+102,blur,arimo,date,10/08/1985,14/08/1985,10/08/1985,0.999,10/08/1985
+102,blur,arimo,h,Sheela Phillai,Seela Phillai,Sheela Phillai,0.987,Sheeta Phila
+102,blur,arimo,h,Swathi Pattil,Swati Pattil,Swathi Pattil,0.941,Swatty P atm
+102,blur,arimo,date,28/07/2007,28/07/2407,28/07/2007,1.0,28/07/2007
+102,blur,arimo,h,Ananya Munshi,Ananya Munsi,Ananya Munshi,0.999,Ananya Munsty
+102,blur,arimo,double,J Kumar,J Kumaar,J Kumar,0.96,J Kumar
+102,blur,arimo,code,RI-1BS42D,RI-1BS92D,RI-1BS42D,0.998,Rt-IBS42D
+105,clean,tinos,vowel,Kabar Joshi,Kaber Joshi,Kabar Joshi,1.0,Kabar Joshi
+105,clean,tinos,double,S Reddy,S Redy,S Reddy,0.999,S Reddy
+105,clean,tinos,code,ZI-B86D99,Z1-B86D99,ZI-B86D99,1.0,ZI-B86D99
+105,clean,tinos,h,Vena Reddy,Vena Redhdy,Vena Reddy,1.0,Vena Reddy
+105,clean,tinos,h,Sujjith Chandra,Sujjit Chandra,Sujjith Chandra,0.99,Sujjith Chandra
+105,clean,tinos,code,BZ-DG45D4,BZ-0G45D4,BZ-DG45D4,1.0,BZ-DG45D4
+105,clean,tinos,vowel,Subhash Pendye,Subhash Pandye,Subhash Pendye,1.0,Subhash Pendye
+105,clean,tinos,double,Kartik Verma,Kartik Verrma,Kartik Verma,1.0,Kartik Verma
+105,clean,tinos,date,24/04/1987,64/04/1987,24/04/1987,1.0,24/04/1987
+105,clean,tinos,double,Santthosh Mandal,Santhosh Mandal,Santthosh Mandal,0.983,Santthosh Mandal
+105,clean,tinos,h,Tilak Sharma,Tilak Sarma,Tilak Sharma,1.0,Tilak Sharma
+105,clean,tinos,code,KI-DO0B9I,KI-DO0B4I,KI-DO0B9I,0.99,KI-DOOBSI
+108,scan,tinos,double,Vinaayak Naidu,Vinayak Naidu,Vinaayak Naidu,0.998,Vinaayak Naidu
+108,scan,tinos,h,Lokes Pillay,Lokesh Pillay,Lokes Pillay,0.994,Lokes Pillay
+108,scan,tinos,code,IZ-G8ZB40,IZ-G8ZB90,IZ-G8ZB40,0.999,1Z-G8ZB40
+108,scan,tinos,double,N Atrri,N Atri,N Atri,0.955,N Atri
+108,scan,tinos,vowel,Akhita Gokhale,Akhita Gikhale,Akhita Gokhale,0.999,Akhita Gokhale
+108,scan,tinos,date,15/01/1988,15/11/1988,15/01/1988,1.0,15/01/1988
+108,scan,tinos,look,Raksa Rarnan,Raksa Raman,Raksa Rarnan,1.0,Raksa Rarnan
+108,scan,tinos,double,P Groveer,P Grover,P Groveer,0.981,P Groveer
+108,scan,tinos,date,11/03/2008,11/07/2008,11/03/2008,1.0,11/03/2008
+108,scan,tinos,double,Nitin Dikit,Nittin Dikit,Nitin Dikit,0.961,Nitin Dikit
+108,scan,tinos,double,Sujjitth Varma,Sujjith Varma,Sujjitth Varma,0.987,Sujjitth Varma
+108,scan,tinos,code,IS-9DD5G2,IS-90D5G2,IS-9DD5G2,1.0,1S-9DD5G2
+111,small,carlito,h,Suresh Pandev,Suresh Pandhev,Suresh Pandev,1.0,Suresh Pandev
+111,small,carlito,h,Alaknanda Pandey,Alakhnanda Pandey,Alaknanda Pandey,1.0,Alaknanda Pandey
+111,small,carlito,code,BS-I54873,BS-I54813,BS-I54873,0.946,BS-154873
+111,small,carlito,double,Sunel Chopra,Sunnel Chopra,Sunel Chopra,1.0,Sunel Chopra
+111,small,carlito,h,Rashmi Wable,Rasmi Wable,Rashmi Wable,0.999,Rashmi Wable
+111,small,carlito,code,OZ-D64735,OZ-D54735,OZ-D64735,0.997,OZ-D64735
+111,small,carlito,double,Rohan Mohan,Rohann Mohan,Rohan Mohan,0.999,Rohan Mohan
+111,small,carlito,h,Laxmidhar Mandal,Laxmidhar Mandhal,Laxmidhar Mandal,1.0,Laxmidhar Mandal
+111,small,carlito,code,ZO-I7ZOSB,ZO-I7ZDSB,ZO-I7ZOSB,0.982,ZO-I7ZOSB
+111,small,carlito,vowel,J Tuvari,J Tivari,J Tuvari,0.976,J Tuvari
+111,small,carlito,vowel,Kartik Dave,Kartik Davo,Kartik Dave,1.0,Kartik Dave
+111,small,carlito,code,KD-08267I,KD-08Z67I,KD-08267I,0.958,KD-082671
+114,photo_sim,carlito,vowel,Vidhya Raman,Vidhyu Raman,Vidhya Raman,0.991,Vidhya Raman
+114,photo_sim,carlito,h,Dakesh Modi,Dakhesh Modi,Dakesh Modi,1.0,Dakesh Modi
+114,photo_sim,carlito,code,IO-475Z16,IO-975Z16,I0-475Z16,0.93,10-475216
+114,photo_sim,carlito,vowel,Nandina Agarwul,Nandina Agarwal,Nandina Agarwul,0.993,Nandina Agarwul
+114,photo_sim,carlito,h,Bhanu Salian,Banu Salian,Bhanu Salian,0.999,Bhanu Salian
+114,photo_sim,carlito,code,ZS-04IOZB,ZS-09IOZB,ZS-04IOZB,0.969,ZS-0410ZB
+114,photo_sim,carlito,h,Ananya Mondhal,Ananya Mondal,Ananya Mondhal,1.0,Ananya Mondhal
+114,photo_sim,carlito,h,Rakhith Anitha,Rakhit Anitha,Rakhith Anitha,0.998,Rakhith Anitha
+114,photo_sim,carlito,code,RR-BSD6G3,RR-8SD6G3,RR-BSD6G3,1.0,RR-BSD6G3
+114,photo_sim,carlito,double,Hemmalatha Behera,Hemalatha Behera,Hemmalatha Behera,1.0,Hemmalatha Behera
+114,photo_sim,carlito,double,Sanntosh Gokhale,Santosh Gokhale,Sanntosh Gokhale,1.0,Sanntosh Gokhale
+114,photo_sim,carlito,code,AG-371281,A6-371281,AG-371281,0.994,AG-371281
+117,blur,courier,vowel,Raksha Nembiar,Raksha Nambiar,Raksha Nembiar,0.978,Rakaha Nembiar
+117,blur,courier,look,Raclhika Behera,Radhika Behera,Raclhika Behera,0.98,Reclhika Behera
+117,blur,courier,code,KZ-2150SZ,KZ-Z150SZ,KZ-2150SZ,0.972,KZ~-215082
+117,blur,courier,double,Svatti Sarin,Svati Sarin,Svatti Sarin,0.975,Svatti Sarin
+117,blur,courier,vowel,Ananya Taja,Ananya Teja,Ananya Taja,0.991,Ananya Taja
+117,blur,courier,code,BO-4903B4,BO-490384,BO-490384,0.959,BO- 490384
+117,blur,courier,look,Meenaksi Panclev,Meenaksi Pandev,Meenaksi Panclev,0.996,Meenaksi Panclev
+117,blur,courier,vowel,Kaber Nahar,Kuber Nahar,Kaber Nahar,0.998,Kaber Nahar
+117,blur,courier,date,23/08/1988,23/05/1988,23/08/1988,0.992,23/08/1968
+117,blur,courier,double,Anjali Tiwarri,Anjali Tiwari,Anjali Tiwarri,0.994,Anjali Tiwarri
+117,blur,courier,h,Abishekh Phillai,Abishek Phillai,Abishekh Phillai,0.987,Abishekh Phillai
+117,blur,courier,code,ZK-BIDDI2,2K-BIDDI2,ZK-BIDD12,0.962,ZK-BIDDI2
+120,clean,garamond,h,Mohammedh Saxena,Mohammed Saxena,Mohammedh Saxena,1.0,Mohammedh Saxena
+120,clean,garamond,h,Hrithik Agarwal,Hritik Agarwal,Hrithik Agarwal,0.999,Hrithik Agarwal
+120,clean,garamond,code,GD-683032,GD-683O32,GD-683032,1.0,GD-683032
+120,clean,garamond,double,Harsha Pillai,Harsha Pilai,Harsha Pillai,1.0,Harsha Pillai
+120,clean,garamond,double,Madhaav Saxena,Madhav Saxena,Madhaav Saxena,0.986,Madhaav Saxena
+120,clean,garamond,date,24/07/1991,24/07/1951,24/07/1991,1.0,24/07/1991
+120,clean,garamond,look,Vikrirn Bhalla,Vikrim Bhalla,Vikrirn Bhalla,0.986,Vikrirn Bhalla
+120,clean,garamond,double,Rashmi Agerwal,Rashmmi Agerwal,Rashmi Agerwal,0.985,Rashmi Agerwal
+120,clean,garamond,code,KO-I4D46I,KO-I4046I,KO-I4D46I,0.995,KO-I4D461
+120,clean,garamond,h,Rakshit Kumar,Raksit Kumar,Rakshit Kumar,0.989,Rakshit Kumar
+120,clean,garamond,vowel,Sochitra Lakshmi,Suchitra Lakshmi,Sochitra Lakshmi,1.0,Sochitra Lakshmi
+120,clean,garamond,date,18/04/1987,18/04/1988,18/04/1987,1.0,18/04/1987
+123,scan,garamond,vowel,Sunel Beheru,Sunel Behera,Sunel Beheru,0.994,Sunel Behera
+123,scan,garamond,h,Dakshesh Misra,Daksesh Misra,Dakshesh Misra,1.0,Dakshesh Misra
+123,scan,garamond,date,15/04/1993,15/04/1923,15/04/1993,1.0,15/04/1993
+123,scan,garamond,double,Suneeel Agerwal,Suneel Agerwal,Suneeel Agerwal,0.985,Suneeel Agerwal
+123,scan,garamond,vowel,Vidhya Singh,Vidhya Sengh,Vidhya Singh,0.999,Vidhya Singh
+123,scan,garamond,code,DA-D2II59,DA-D2II54,DA-D2I159,0.96,DA-D21159
+123,scan,garamond,ks_x,Lakman Sakena,Laxman Sakena,Lakman Sakena,1.0,Lakman Sakena
+123,scan,garamond,h,Prashanth Sujith,Prashanth Sujit,Prashanth Sujith,1.0,Prashanth Sujith
+123,scan,garamond,code,BR-SI14D7,BR-SI19D7,BR-SI14D7,0.994,BR-SI14D7
+123,scan,garamond,vowel,Trupti Sujith,Trupte Sujith,Trupti Sujith,0.998,‘Trupti Sujith
+123,scan,garamond,look,Sheela Raman,Sheela Rarnan,Sheela Raman,0.994,Sheela Raman
+123,scan,garamond,code,BO-B82S5B,BD-B82S5B,BO-B82S5B,1.0,BO-B82S55B
+126,small,arimo,h,Abisek Bhat,Abishek Bhat,Abisek Bhat,1.0,Abisek Bhat
+126,small,arimo,vowel,Suntosh Munshi,Santosh Munshi,Suntosh Munshi,1.0,Suntosh Munshi
+126,small,arimo,code,SO-0S3Z8G,SO-053Z8G,SO-0S3Z8G,0.998,SO-0S3Z8G
+126,small,arimo,vowel,Harish Gupta,Harish Gupte,Harish Gupta,1.0,Harish Gupta
+126,small,arimo,double,Harsa Vijaay,Harsa Vijay,Harsa Vijaay,0.951,Harsa Vijaay
+126,small,arimo,code,ZK-B9I45I,ZK-B9I451,ZK-B9I45I,0.957,ZK-B9IA45I
+126,small,arimo,look,Manoj l,Manoj I,ManojI,0.935,Manoj |
+126,small,arimo,vowel,Vinayak Chauhan,Vanayak Chauhan,Vinayak Chauhan,1.0,Vinayak Chauhan
+126,small,arimo,date,19/01/2000,69/01/2000,19/01/2000,1.0,19/01/2000
+126,small,arimo,vowel,Yogish Das,Yogosh Das,Yogish Das,1.0,Yogish Das
+126,small,arimo,vowel,Shela Atri,Shela Atro,Shela Atri,1.0,Shela Atri
+126,small,arimo,date,14/05/1989,14/95/1989,14/05/1989,1.0,14/05/1989
+129,photo_sim,arimo,h,Vineet Dikit,Vineet Dikith,Vineet Dikit,0.975,Vineet Dikit
+129,photo_sim,arimo,h,Manoj Anitha,Manojh Anitha,Manoj Anitha,0.995,Manoj Anitha
+129,photo_sim,arimo,code,BG-33580S,BG-3358OS,BG-33580S,1.0,BG-33530S
+129,photo_sim,arimo,double,Nandinna Dikit,Nandina Dikit,Nandinna Dikit,0.999,Nandinna Dilt
+129,photo_sim,arimo,vowel,Srekanth Teja,Srokanth Teja,Srekanth Teja,0.974,Srekanth Teja
+129,photo_sim,arimo,date,17/06/1985,17/06/1085,17/06/1985,1.0,17/06/1985
+129,photo_sim,arimo,h,Meenakhsi Mondal,Meenaksi Mondal,Meenakhsi Mondal,1.0,Meenakhsi Mondal
+129,photo_sim,arimo,vowel,Niten Taja,Niten Teja,Niten Taja,1.0,Niten Taja
+129,photo_sim,arimo,code,AB-S0B14S,AB-S0BI4S,AB-S0B14S,0.995,AB-SOB14S
+129,photo_sim,arimo,double,Alaaknanda Lakshmi,Alaknanda Lakshmi,Alaaknanda Lakshmi,1.0,Alaaknanda Lakshmi
+129,photo_sim,arimo,double,Nandhinni Dave,Nandhini Dave,Nandhinni Dave,1.0,Nandhinn Dave
+129,photo_sim,arimo,code,IR-3D2O1D,IR-3D2O10,IR-3D201D,0.95,iR-3D201D
+132,blur,tinos,double,Vineet Prasad,Vinet Prasad,Vineet Prasad,0.98,Vineet Prasad
+132,blur,tinos,vowel,Mayank Agarwal,Moyank Agarwal,Mayank Agarwal,0.999,Mayank Agarwal
+132,blur,tinos,date,11/07/2003,11/57/2003,11/07/2003,0.956,11.497/2003
+132,blur,tinos,vowel,Rohann Kulkarni,Rohann Kolkarni,Rohann Kulkamni,0.948,Rohann Kulkarni
+132,blur,tinos,double,Karttik Teja,Kartik Teja,Karttik Teja,0.964,Kartik Teja
+132,blur,tinos,date,21/02/2003,21/02/3003,21/02/2003,1.0,2102/2003
+132,blur,tinos,h,Radhika Dave,Radika Dave,Radhika Dave,0.996,Radhika Dave
+132,blur,tinos,double,Prakhaash Pawar,Prakhash Pawar,Prakhaash Pawar,0.997,Prakhaash Pawar
+132,blur,tinos,code,AS-Z22ZBI,AS-Z222BI,AS-Z22ZBI,0.992,AS-Z227 BI
+132,blur,tinos,vowel,Harsha Vamshi,Harsha Vumshi,Harsha Vamshi,0.968,Harsha Varsha
+132,blur,tinos,h,Vena Lakshmi,Vena Lakhshmi,Vena Lakshmi,0.985,Vena Lakshow
+132,blur,tinos,date,23/09/2003,23/09/2002,23/09/2003,0.998,209 2003
+135,clean,carlito,vowel,Nitan Pattil,Nitin Pattil,Nitan Pattil,1.0,Nitan Pattil
+135,clean,carlito,h,Maesh Dave,Maes Dave,Maesh Dave,0.985,Maesh Dave
+135,clean,carlito,date,25/09/2007,25/09/2097,25/09/2007,1.0,25/09/2007
+135,clean,carlito,look,Rohan Monclal,Rohan Mondal,Rohan Monclal,1.0,Rohan Monclal
+135,clean,carlito,vowel,Hrithik Misra,Hrathik Misra,Hrithik Misra,1.0,Hrithik Misra
+135,clean,carlito,code,ZR-9IG08D,ZR-9IG080,ZR-9IG08D,0.999,ZR-91GO8D
+135,clean,carlito,double,Ganesh Pandeey,Ganesh Pandey,Ganesh Pandeey,1.0,Ganesh Pandeey
+135,clean,carlito,double,Gayatri Nambiar,Gayattri Nambiar,Gayatri Nambiar,1.0,Gayatri Nambiar
+135,clean,carlito,code,AB-SB81GG,A8-SB81GG,AB-SB81GG,1.0,AB-SB81GG
+135,clean,carlito,double,Malika Vamshi,Malika Vammshi,Malika Vamshi,0.994,Malika Vamshi
+135,clean,carlito,vowel,Akhay Gopta,Akhay Gupta,Akhay Gopta,1.0,Akhay Gopta
+135,clean,carlito,code,IO-SBD581,IO-5BD581,IO-SBD581,0.979,IO-SBD581
+138,scan,carlito,h,Ananya Pattil,Ananya Patthil,Ananya Pattil,0.993,Ananya Pattil
+138,scan,carlito,h,Madhov Chopra,Madov Chopra,Madhov Chopra,0.994,Madhov Chopra
+138,scan,carlito,code,ZZ-3898B7,ZZ-8898B7,ZZ-3898B7,0.996,2Z-3898B7
+138,scan,carlito,vowel,Bhuvana Dikit,Bhuvuna Dikit,Bhuvana Dikit,0.964,Bhuvana Dikit
+138,scan,carlito,h,Barath Ramesh,Bharath Ramesh,Barath Ramesh,1.0,Barath Ramesh
+138,scan,carlito,code,BK-ZO317I,BK-2O317I,BK-ZO317I,0.986,BK-Z03171
+138,scan,carlito,vowel,I Patol,I Patil,I Patol,0.977,| Patol
+138,scan,carlito,double,Prateeeksha Lakshmi,Prateeksha Lakshmi,Prateeeksha Lakshmi,0.992,Prateeeksha Lakshmi
+138,scan,carlito,date,13/02/2007,10/02/2007,13/02/2007,1.0,13/02/2007
+138,scan,carlito,double,Suneel Solonki,Sunneel Solonki,Suneel Solonki,1.0,Suneel Solonki
+138,scan,carlito,double,Deepak Das,Deeepak Das,Deepak Das,0.978,Deepak Das
+138,scan,carlito,code,GS-7DZO73,GS-7D2O73,GS-7DZO73,0.983,GS-7DZ073
+141,small,courier,vowel,Anenya Grover,Anenya Grovor,Anenya Grover,1.0,Anenya Grover
+141,small,courier,vowel,Kuushik I,Kaushik I,Kuushik I,0.946,Kuushik I
+141,small,courier,code,IZ-489O54,IZ-489O59,IZ-489054,0.986,IZ-489054
+141,small,courier,h,Kabeer Redy,Kabeer Redhy,Kabeer Redy,1.0,Kabeer Redy
+141,small,courier,double,Harrsa Dikit,Harsa Dikit,Harrsa Dikit,1.0,Harrsa Dikit
+141,small,courier,code,SB-B5IG18,SB-B51G18,SB-B5IG18,1.0,SB-B51IG18
+141,small,courier,vowel,Arjun Wabla,Arjun Wable,Arjun Wabla,1.0,Arjun Wabla
+141,small,courier,double,Suresh Pattil,Surresh Pattil,Suresh Pattil,0.996,Suresh Pattil
+141,small,courier,code,OO-I33D4B,OO-I3304B,O0-I33D4B,0.928,O0O-1I33D4B
+141,small,courier,h,Krisnnan Mohan,Krishnnan Mohan,Krisnnan Mohan,0.998,Krisnnan Mohan
+141,small,courier,vowel,Laxmi Tivori,Laxmi Tivari,Laxmi Tivori,1.0,Laxmi Tivori
+141,small,courier,date,10/01/2004,10/02/2004,10/01/2004,1.0,10/01/2004
+144,photo_sim,courier,vowel,Tropti Saxena,Trupti Saxena,Tropti Saxena,0.998,Tropti Saxena
+144,photo_sim,courier,vowel,Radhiku Vijay,Radhika Vijay,Radhiku Vijay,0.983,Radhiku Vijay
+144,photo_sim,courier,date,11/04/2005,11/02/2005,11/04/2005,1.0,11/04/2005
+144,photo_sim,courier,double,Depa Bhat,Depa Bhaat,Depa Bhat,0.982,Depa Bhat
+144,photo_sim,courier,double,Prashant Solonki,Prashannt Solonki,Prashant Solonki,0.998,Prashant Solonki
+144,photo_sim,courier,code,GO-47193D,GO-41193D,GO-47193D,0.978,GO-47193D
+144,photo_sim,courier,look,Santhosh Verrna,Santhosh Verma,Santhosh Verrna,1.0,Santhosh Verrna
+144,photo_sim,courier,double,Rohit Attri,Rohit Atttri,Rohit Attri,1.0,Rohit Attri
+144,photo_sim,courier,code,GI-27D276,GI-27DZ76,GI-27D276,1.0,GI-27D276
+144,photo_sim,courier,double,Rohan Raman,Rohann Raman,Rohan Raman,1.0,Rohan Raman
+144,photo_sim,courier,h,Laxman Bakshi,Laxman Bakhshi,Laxman Bakshi,1.0,Laxman Bakshi
+144,photo_sim,courier,code,BB-715I28,B8-715I28,BB-715I28,0.995,BB-7151I28
+147,blur,garamond,double,Akshita Nahar,Akshitta Nahar,Akshita Nahar,0.943,Abshits Nahar
+147,blur,garamond,h,Prashant Mandal,Prashanth Mandal,Prashant Mandal,0.996,Prashant Mandal
+147,blur,garamond,code,DG-6I8B32,DG-6I8B82,DG-618B32,0.94,"DC, GisB 82"
+147,blur,garamond,vowel,Santhish Singh,Santhosh Singh,Santhish Singh,0.996,Santhesh Sangh
+147,blur,garamond,h,Mahesh Wable,Mahesh Wabhle,Mahesh Wable,0.931,Matec sh Walde
+147,blur,garamond,code,KG-GS4601,K6-GS4601,KG-GS4601,0.998,KGCSe60!
+147,blur,garamond,vowel,Tilok Tivari,Tilak Tivari,Tikk Tivari,0.967,Tikok Tivari
+147,blur,garamond,h,Subhash Pillai,Subash Pillai,Subbuash Pillai,0.848,Subduash Pilla
+147,blur,garamond,code,SK-6G31D6,SK-6G3106,SK-6G31D6,0.999,SK-431D6
+147,blur,garamond,h,Deephak Gupta,Deephak Guptha,Deephak Gupta,0.965,Deephak Gepea
+147,blur,garamond,h,P Dikit,P Dikhit,PDikit,0.834,P DWkie
+147,blur,garamond,code,OZ-666606,OZ-G66606,0Z666606,0.959,OM tated te
+150,clean,arimo,h,Dikha Chophra,Dikha Chopra,Dikha Chophra,1.0,Dikha Chophra
+150,clean,arimo,ks_x,Lakhmi Singh,Lakshmi Singh,Lakhmi Singh,1.0,Lakhmi Singh
+150,clean,arimo,code,BR-Z4DDO0,BR-Z9DDO0,BR-Z4DDO0,0.985,BR-Z4DDO0
+150,clean,arimo,double,Salinni Rana,Salini Rana,Salinni Rana,1.0,Salinni Rana
+150,clean,arimo,double,Kartik I,Karttik I,Kartik I,0.96,Kartik |
+150,clean,arimo,code,AZ-3218IG,AZ-3213IG,AZ-3218IG,1.0,AZ-32181G
+150,clean,arimo,vowel,Anapurne Chauhan,Anapurna Chauhan,Anapurne Chauhan,1.0,Anapurne Chauhan
+150,clean,arimo,double,Rajesh Dikit,Rajeesh Dikit,Rajesh Dikit,1.0,Rajesh Dikit
+150,clean,arimo,code,GR-B55725,6R-B55725,GR-B55725,1.0,GR-B55725
+150,clean,arimo,vowel,Sunitha Pandye,Sanitha Pandye,Sunitha Pandye,1.0,Sunitha Pandye
+150,clean,arimo,double,Anjallli Solonki,Anjalli Solonki,Anjallli Solonki,0.978,Anjallli Solonki
+150,clean,arimo,date,13/08/2004,13/68/2004,13/08/2004,1.0,13/08/2004
+153,scan,arimo,vowel,Rohan Sharma,Rohen Sharma,Rohan Sharma,1.0,Rohan Sharma
+153,scan,arimo,h,Srekanth Kumar,Srekant Kumar,Srekanth Kumar,0.995,Srekanth Kumar
+153,scan,arimo,date,13/03/2005,12/03/2005,13/03/2005,1.0,13/03/2005
+153,scan,arimo,h,Rohith Agerwal,Rohit Agerwal,Rohith Agerwal,0.971,Rohith Agerwal
+153,scan,arimo,vowel,Raghu Kelkar,Righu Kelkar,Raghu Kelkar,0.999,Raghu Kelkar
+153,scan,arimo,code,DA-01GGS1,0A-01GGS1,DA-01GGS1,1.0,DA-01GGS1
+153,scan,arimo,vowel,Trupti Dexit,Trupti Dixit,Trupti Dexit,0.999,Trupti Dexit
+153,scan,arimo,double,Mohammed Narrayan,Mohammed Narayan,Mohammed Narrayan,0.972,Mohammed Narrayan
+153,scan,arimo,code,GA-42G6I7,GA-4266I7,GA-42G617,0.974,GA-42G617
+153,scan,arimo,double,Meenaksi Agarwal,Meennaksi Agarwal,Meenaksi Agarwal,0.999,Meenaksi Agarwal
+153,scan,arimo,vowel,R Mallya,R Mallyi,R Mallya,0.999,R Mallya
+153,scan,arimo,code,BI-1D4864,BI-104864,BI-1D4864,0.985,BI-1D4864
+156,small,tinos,vowel,Mahesh Weble,Mahesh Wable,Mahesh Weble,1.0,Mahesh Weble
+156,small,tinos,double,Veena Tivari,Veena Tivarri,Veena Tivari,1.0,Veena Tivari
+156,small,tinos,date,25/02/2001,25/02/2007,25/02/2001,1.0,25/02/2001
+156,small,tinos,double,Sujjith Kullkarni,Sujjith Kulkarni,Sujjith Kullkarni,0.976,Sujjith Kullkarni
+156,small,tinos,double,Abishek Wablle,Abishek Wable,Abishek Wablle,1.0,Abishek Wablle
+156,small,tinos,code,KR-577G36,KR-677G36,KR-577G36,1.0,KR-577G36
+156,small,tinos,ks_x,Prateeksha Mondal,Prateekha Mondal,Prateeksha Mondal,0.95,Prateeksha Mondal
+156,small,tinos,h,Priya Patil,Priya Pathil,Priya Patil,0.999,Priya Patil
+156,small,tinos,code,AS-734174,AS-784174,AS-734174,1.0,AS-734174
+156,small,tinos,vowel,Akhita Mitra,Akhito Mitra,Akhita Mitra,0.999,Akhita Mitra
+156,small,tinos,double,Bhuvanna Sakena,Bhuvana Sakena,Bhuvanna Sakena,0.994,Bhuvanna Sakena
+156,small,tinos,code,GK-S82Z96,GK-S82296,GK-S82Z96,1.0,GK-S82Z96
+159,photo_sim,tinos,vowel,Chandin Salian,Chandan Salian,Chandin Salian,0.999,Chandin Salian
+159,photo_sim,tinos,look,Siddesh Desai,Sicldesh Desai,Siddesh Desai,0.998,Siddesh Desai
+159,photo_sim,tinos,date,12/03/2008,12/03/2005,12/03/2008,1.0,12/03/2008
+159,photo_sim,tinos,h,Salini Naidu,Salini Naidhu,Salini Naidu,0.998,Salini Naid
+159,photo_sim,tinos,double,Sunel Dave,Suneel Dave,Sunel Dave,0.975,Sunel Dave
+159,photo_sim,tinos,code,AK-545SZI,AK-5455ZI,AK-545SZI,1.0,AK-545SZI
+159,photo_sim,tinos,h,Kabher Mitra,Kaber Mitra,Kabher Mitra,1.0,Kabher Mitra
+159,photo_sim,tinos,double,Madhov Iyeer,Madhov Iyer,Madhov Iyeer,0.991,Madhov Iyeer
+159,photo_sim,tinos,date,16/02/2007,66/02/2007,16/02/2007,1.0,16/02/2007
+159,photo_sim,tinos,vowel,Bana Pillai,Banu Pillai,Bana Pillai,0.998,Bana Pillai
+159,photo_sim,tinos,vowel,Dakhesh Tiwari,Dukhesh Tiwari,Dakhesh Tiwari,1.0,Dakhesh Tiwari
+159,photo_sim,tinos,code,AD-48II38,AD-48I138,AD-48I138,0.949,AD-481138

@@ -1,0 +1,50 @@
+{
+ "1": {
+  "copied": 29,
+  "fixed": 52,
+  "other": 19,
+  "held": 0
+ },
+ "2": {
+  "copied": 42,
+  "fixed": 49,
+  "other": 9,
+  "held": 0
+ },
+ "3": {
+  "copied": 27,
+  "fixed": 43,
+  "other": 5,
+  "held": 25
+ },
+ "4": {
+  "copied": 60,
+  "fixed": 3,
+  "other": 37,
+  "held": 0
+ },
+ "5": {
+  "copied": 30,
+  "fixed": 3,
+  "other": 0,
+  "held": 67
+ },
+ "6": {
+  "copied": 30,
+  "fixed": 3,
+  "other": 0,
+  "held": 67
+ },
+ "7": {
+  "copied": 23,
+  "fixed": 25,
+  "other": 2,
+  "held": 50
+ },
+ "8": {
+  "copied": 5,
+  "fixed": 0,
+  "other": 0,
+  "held": 95
+ }
+}

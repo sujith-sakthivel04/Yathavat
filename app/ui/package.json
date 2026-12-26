@@ -1,0 +1,16 @@
+{
+  "name": "yathavat-ui",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs && node desk.test.mjs"
+  },
+  "dependencies": {
+    "canvas-confetti": "1.9.4",
+    "esbuild": "0.28.2",
+    "framer-motion": "15.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "3.11.3"
+  }
+}

@@ -1,0 +1,42 @@
+YATHAVAT, SIX SYSTEMS ON THE PILOT PAGES (development data, not a final result)
+Model bharatgenai/Patram1.5-7B @ 02bef1fe7f | code 5ec981fffa5c | 180 pages
+
+System                           Silent    per 1,000 (95% range)        Accepted*  Review  Abstain  Errors  Calls    Sec
+1. Plain Patram                       5       28 (6 to 56)         100% (100%-100%)       0       10       0    1.0     21
+2. Patram told to copy exactly        5       28 (6 to 56)         100% (100%-100%)       0       10       0    1.0     20
+3. Three prompts must agree           4       22 (6 to 44)          99% (98%-100%)       1       10       0    3.0     60
+4. OCR reader alone (diagnostic)      2       11 (0 to 33)         100% (100%-100%)       0       10       0    0.0      0
+5. Yathavat without hide-and-ask      0        0 (0 to 33)          95% (91%-98%)       9       10       0    1.9     26
+6. Full Yathavat                      0        0 (0 to 33)          88% (82%-93%)      21       10       0    6.3     46
+7.   5 with no OCR check              3       17 (0 to 39)          96% (93%-99%)       6       10       0    1.9     26
+8.   6 with no OCR check              0        0 (0 to 33)          88% (82%-93%)      21       10       0    6.3     46
+* share of fields with a printed value that were accepted without a person
+
+Field location correct: 180/180
+Of 5 exact-copy errors, system 5 stopped 5; correct exact-copy answers it held back: 4
+Of 5 exact-copy errors, system 6 stopped 5; correct exact-copy answers it held back: 16
+Of 5 exact-copy errors, system 7 stopped 2; correct exact-copy answers it held back: 4
+Of 5 exact-copy errors, system 8 stopped 5; correct exact-copy answers it held back: 16
+
+Held for review by the full system:
+  P03A printed 'Sunitha Rao', Patram 'Sunita Rao': reading the value alone gave 'Sunitha Rao'; the OCR reader saw 'Sunitha Rao'; pieces disagree: 'nith', 'itha'
+  P08B printed 'Deephak Mehta', Patram 'Deepak Mehta': the OCR reader saw 'Deephak Mehta'; pieces disagree: 'epha', 'phak'
+  P12B printed 'Prakhash Naidu', Patram 'Prakash Naidu': the OCR reader saw 'Prakhash Naidu'; pieces disagree: 'Prakha', 'khash'
+  P14A printed 'Sujith Kumar', Patram 'Sujith Kumar': pieces disagree: 'Sujī'
+  P17B printed 'Krishnnan Nair', Patram 'Krishnnan Nair': reading the value alone gave 'Krishnan Nair'
+  P18B printed 'Poja Desai', Patram 'Poya Desai': reading the value alone gave 'Pojia Desai'; the OCR reader saw 'Poja Desai'; pieces disagree: 'Poj a'
+  P19B printed 'Venkattesh Prasad', Patram 'Venkattesh Prasad': reading the value alone gave 'Venkatesh Prasad'
+  P22A printed 'Mohammed Irfan', Patram 'Mohammed Irfan': pieces disagree: 'mmmed'
+  P27B printed 'Rakhit Sharma', Patram 'Rakshit Sharma': the OCR reader saw 'Rakhit Sharma'; pieces disagree: 'Rakh', 'akhi', 'khit'
+  P29B printed 'Madhuri Dikit', Patram 'Madhuri Dikit': reading the value alone gave 'Madhuri Dikshit'
+  P34A printed 'S Sujith', Patram 'S Sujith': pieces disagree: 'Sujii'
+  P34B printed 'R Sujith', Patram 'R Sujith': pieces disagree: 'Sui'
+  P48B printed 'Vivek Pandev', Patram 'Vivek Pandev': reading the value alone gave 'Vivek Pandey'
+  P50B printed 'Dinosh Chandra', Patram 'Dinosh Chandra': pieces disagree: 'nos'
+  P54A printed '17/09/2005', Patram '17/09/2005': pieces disagree: '109/2'
+  P54B printed '11/09/2005', Patram '11/09/2005': pieces disagree: '10912'
+  P55A printed '28/02/2001', Patram '28/02/2001': pieces disagree: '1021'
+  P72A printed 'Sujit Mohan', Patram 'Sujit Mohan': pieces disagree: 'Sujii'
+  P72B printed 'Sujit Mohan', Patram 'Sujit Mohan': pieces disagree: 'Sujii'
+  P85A printed 'Farhan Ali', Patram 'Farhan Ali': pieces disagree: 'rho'
+  P90A printed '27/09/2005', Patram '27/09/2005': pieces disagree: '109'

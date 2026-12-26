@@ -1,0 +1,127 @@
+{
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "code": "ce73ab8320af",
+ "scores": {
+  "2": {
+   "fields": 130,
+   "silent": 3,
+   "silent_per_1000": 23.076923076923077,
+   "silent_ci": [
+    0.0,
+    53.84615384615385
+   ],
+   "accepted_readable": 0.984,
+   "accepted_ci": [
+    0.9508196721311475,
+    1.0
+   ],
+   "accept": 123,
+   "review": 0,
+   "abstain": 7,
+   "job_error": 0,
+   "calls": 1.0,
+   "seconds": 19.887
+  },
+  "4": {
+   "fields": 130,
+   "silent": 3,
+   "silent_per_1000": 23.076923076923077,
+   "silent_ci": [
+    0.0,
+    61.53846153846154
+   ],
+   "accepted_readable": 1.0,
+   "accepted_ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 125,
+   "review": 0,
+   "abstain": 5,
+   "job_error": 0,
+   "calls": 0.0,
+   "seconds": 0.0
+  },
+  "5": {
+   "fields": 130,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    46.15384615384615
+   ],
+   "accepted_readable": 0.776,
+   "accepted_ci": [
+    0.6854838709677419,
+    0.859375
+   ],
+   "accept": 97,
+   "review": 28,
+   "abstain": 5,
+   "job_error": 0,
+   "calls": 1.9615384615384615,
+   "seconds": 26.306153846153848
+  },
+  "6": {
+   "fields": 130,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    46.15384615384615
+   ],
+   "accepted_readable": 0.528,
+   "accepted_ci": [
+    0.4132100223009314,
+    0.6378167802554091
+   ],
+   "accept": 66,
+   "review": 59,
+   "abstain": 5,
+   "job_error": 0,
+   "calls": 6.538461538461538,
+   "seconds": 52.29730769230769
+  },
+  "7": {
+   "fields": 130,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    46.15384615384615
+   ],
+   "accepted_readable": 0.776,
+   "accepted_ci": [
+    0.6854838709677419,
+    0.859375
+   ],
+   "accept": 97,
+   "review": 28,
+   "abstain": 5,
+   "job_error": 0,
+   "calls": 1.9615384615384615,
+   "seconds": 26.306153846153848
+  },
+  "8": {
+   "fields": 130,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    46.15384615384615
+   ],
+   "accepted_readable": 0.528,
+   "accepted_ci": [
+    0.4132100223009314,
+    0.6378167802554091
+   ],
+   "accept": 66,
+   "review": 59,
+   "abstain": 5,
+   "job_error": 0,
+   "calls": 6.538461538461538,
+   "seconds": 52.29730769230769
+  }
+ }
+}

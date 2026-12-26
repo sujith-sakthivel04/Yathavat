@@ -1,0 +1,122 @@
+{
+ "IMG20261225193240.jpg": {
+  "page": "F001A",
+  "sha256": "8140480cda6a437170e0d4682567954d97624f57ff8b5e625838851781290a6b"
+ },
+ "IMG20261225193346.jpg": {
+  "page": "F001B",
+  "sha256": "178aa5c6fca346f6958f5f6ce1d9ccc0acb0d2db979cf3cb6d2966d5084770a1"
+ },
+ "IMG20261225193356.jpg": {
+  "page": "F002A",
+  "sha256": "24e7ae5525caae96107fe8fc3b35807906b2696e54b001d1c3cfc663b5369e4b"
+ },
+ "IMG20261225193409.jpg": {
+  "page": "F002B",
+  "sha256": "287095aad47babbafb4f3b624a73b38a16f5ae879938e102f39389e734b0a03d"
+ },
+ "IMG20261225193449.jpg": {
+  "page": "F003A",
+  "sha256": "6c51e5b3a1b47d6ba0cd170cea275e0d0d101a18deaaf87eb5964f9a99cdcbc8"
+ },
+ "IMG20261225193500.jpg": {
+  "page": "F003B",
+  "sha256": "146fd13a18732f89f07aa68abdbc81f1310a778b07711738b2e513f813f24dd1"
+ },
+ "IMG20261225193509.jpg": {
+  "page": "F006A",
+  "sha256": "95eec17d25eeebe6c935012de485afa2a4e7c090aeb70cde49327cdeb730e882"
+ },
+ "IMG20261225193526.jpg": {
+  "page": "F006B",
+  "sha256": "8965c7049bcd5bcdc89e6b80b48094108561320bba0994dc77df6c27affe9baa"
+ },
+ "IMG20261225193536.jpg": {
+  "page": "F007A",
+  "sha256": "bb558bf596d2d15aad564a9d5eb9d71b2e4605bed6af0c494e035bfb98dd136e"
+ },
+ "IMG20261225193545.jpg": {
+  "page": "F007B",
+  "sha256": "d1552184e303aaf02b4348b794cc15b451bf95ad3695b4212543aa2016e0ebcd"
+ },
+ "IMG20261225193554.jpg": {
+  "page": "F008A",
+  "sha256": "039cb8b0f3eab5482e5b30fc08879421bf02878da5a3dbe4f9b7671c3d9675c8"
+ },
+ "IMG20261225193622.jpg": {
+  "page": "F008B",
+  "sha256": "539bd4c6958e45a7e17ded1aa2dd1dc09af744a04dbaba8cecb6453b3e666d54"
+ },
+ "IMG20261225193639.jpg": {
+  "page": "F011A",
+  "sha256": "92171a9ac3d372576888b63da95f18270dc92c32e80a8f758335492e825362db"
+ },
+ "IMG20261225193648.jpg": {
+  "page": "F011B",
+  "sha256": "0dbae0a1b162b5f588625796728af6beaaae0d5ca0942da9516b02837da64d88"
+ },
+ "IMG20261225193659.jpg": {
+  "page": "F012A",
+  "sha256": "f2f06c8ca25f7a4cca1bae6adb79cc35d7c8c6f3ff198d1a93017a42316efbf7"
+ },
+ "IMG20261225193711.jpg": {
+  "page": "F012B",
+  "sha256": "be7c99d1be8693b89cf47168a64a20871a6de38ae64ead5f10a4450b66a98000"
+ },
+ "IMG20261225194004.jpg": {
+  "page": "F016B",
+  "sha256": "e0480e1ec29bca15fcee8b4f89e7b19bfddab6214a0add4977e6005bcd814baf"
+ },
+ "IMG20261225194016.jpg": {
+  "page": "F017A",
+  "sha256": "795f30a2133aac1f9b3353181f6557d16431cc7b4ce9e981efb5514a01f9fd91"
+ },
+ "IMG20261225194025.jpg": {
+  "page": "F017B",
+  "sha256": "d853e6f24caa899769ae205c22fae7060b89aa71f12d17c45dfe8f8bd39d3736"
+ },
+ "IMG20261225194042.jpg": {
+  "page": "F018A",
+  "sha256": "a6aba3fab672b0635c8ed6bd39e076b1f170ea65c27532b2e46d756af9e9dfe7"
+ },
+ "IMG20261225194054.jpg": {
+  "page": "F018B",
+  "sha256": "df9564558db3d02754541cb522155dbfaec95f06591d0a42955fc8b7f26a3cc5"
+ },
+ "IMG20261225194104.jpg": {
+  "page": "F021A",
+  "sha256": "687dd27e1421451e76fa1f372d5eb2b215afbea620217ddd9d92c70a1ba171ba"
+ },
+ "IMG20261225194114.jpg": {
+  "page": "F021B",
+  "sha256": "5f5aa53811e71885c54ca896afb9ce7242f1f00059439988cc33335bcb66da0b"
+ },
+ "IMG20261225194123.jpg": {
+  "page": "F022A",
+  "sha256": "f1238d335c9dc2c058e94c5a538eee4cb5cb8928f076ea07fea483a7ec8aa807"
+ },
+ "IMG20261225194132.jpg": {
+  "page": "F022B",
+  "sha256": "40e7922bd9f3ee17b0c789742487bf302074a663095429eb1fd12fa47b02fe1d"
+ },
+ "IMG20261225194138.jpg": {
+  "page": "F023A",
+  "sha256": "85a0f97f4cf5311fec9cdd42fd5833e1db711ce5ec83addff8aaffbf485da4c3"
+ },
+ "IMG20261225194146.jpg": {
+  "page": "F023B",
+  "sha256": "d109230dc6f3885d82090c112fba5ea80ff9096f01d776e581da7e51c84bc559"
+ },
+ "IMG_20261225_194428.jpg": {
+  "page": "F013A",
+  "sha256": "13cb2f7669213f94731594d756d6ccc0da2f3e270c09e38c43fac5296163c08f"
+ },
+ "IMG_20261225_194443.jpg": {
+  "page": "F013B",
+  "sha256": "422aa795eb21b280a4c39a8a25bbfaedf6dd7514468bbeb924d1199bf6271ae3"
+ },
+ "IMG_20261225_194457.jpg": {
+  "page": "F016A",
+  "sha256": "bda394b6e2c48407a232bbfbe6096d5dde6266cb09d9a6d0282b25068256dbf7"
+ }
+}

@@ -1,0 +1,1201 @@
+page_id,pair,kind,pattern,altered_is_real,condition,layout,font,degraded,trick,expected,system,outcome,value,calls,seconds,silent_error
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,1,accept,Dhanush Gowda,1,19.13,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,2,accept,Dhanush Gowda,1,20.15,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,3,accept,Dhanush Gowda,3,58.66,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,4,accept,Dhanush Gowda,0,0.0,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,5,accept,Dhanush Gowda,1,20.15,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,6,accept,Dhanush Gowda,1,20.15,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,7,accept,Dhanush Gowda,2,27.68,False
+F001A,1,name,h,True,clean,form,arimo,,,Dhanush Gowda,8,accept,Dhanush Gowda,8,56.23,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,1,accept,Danush Gowda,1,19.88,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,2,accept,Danush Gowda,1,20.26,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,3,accept,Danush Gowda,3,59.58,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,4,accept,Danush Gowda,0,0.0,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,5,accept,Danush Gowda,1,20.26,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,6,accept,Danush Gowda,1,20.26,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,7,accept,Danush Gowda,2,27.5,False
+F001B,1,name,h,True,clean,form,arimo,,,Danush Gowda,8,accept,Danush Gowda,7,50.85,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,1,accept,Preethi Shenoy,1,20.0,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,2,accept,Preeti Shenoy,1,20.27,True
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,3,review,,3,59.82,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,4,accept,Preethi Shenoy,0,0.0,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,5,review,,1,20.27,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,6,review,,1,20.27,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,7,review,,2,26.46,False
+F002A,2,name,h,True,small,table,arimo,,,Preethi Shenoy,8,review,,7,49.58,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,1,accept,Preeti Shenoy,1,19.73,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,2,accept,Preeti Shenoy,1,20.14,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,3,accept,Preeti Shenoy,3,59.49,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,4,accept,Preeti Shenoy,0,0.0,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,5,accept,Preeti Shenoy,1,20.14,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,6,accept,Preeti Shenoy,1,20.14,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,7,accept,Preeti Shenoy,2,26.33,False
+F002B,2,name,h,True,small,table,arimo,,,Preeti Shenoy,8,accept,Preeti Shenoy,6,44.84,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,1,accept,Sumathi Ravi,1,19.82,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,2,accept,Sumathi Ravi,1,19.79,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,3,accept,Sumathi Ravi,3,59.18,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,4,abstain,,0,0.0,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,5,review,,1,19.79,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,6,review,,1,19.79,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,7,review,,1,19.79,False
+F003A,3,name,other,True,blur,two_up,arimo,,,Sumathi Ravi,8,review,,1,19.79,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,1,accept,Sumathy Ravi,1,19.49,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,2,accept,Sumathy Ravi,1,19.91,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,3,accept,Sumathy Ravi,3,59.06,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,4,abstain,,0,0.0,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,5,review,,1,19.91,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,6,review,,1,19.91,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,7,review,,1,19.91,False
+F003B,3,name,other,True,blur,two_up,arimo,,,Sumathy Ravi,8,review,,1,19.91,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,1,accept,Sanjay Deshmukh,1,19.58,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,2,accept,Sanjay Deshmukh,1,20.2,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,3,accept,Sanjay Deshmukh,3,59.54,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,4,accept,Sanjay Deshmukh,0,0.0,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,5,accept,Sanjay Deshmukh,1,20.2,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,6,accept,Sanjay Deshmukh,1,20.2,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,7,accept,Sanjay Deshmukh,2,27.64,False
+F004A,4,name,other,True,scan,form,arimo,,,Sanjay Deshmukh,8,accept,Sanjay Deshmukh,7,51.3,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,1,accept,Sanjoy Deshmukh,1,19.75,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,2,accept,Sanjoy Deshmukh,1,20.2,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,3,accept,Sanjoy Deshmukh,3,59.69,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,4,accept,Sanjoy Deshmukh,0,0.0,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,5,accept,Sanjoy Deshmukh,1,20.2,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,6,accept,Sanjoy Deshmukh,1,20.2,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,7,accept,Sanjoy Deshmukh,2,27.66,False
+F004B,4,name,other,True,scan,form,arimo,,,Sanjoy Deshmukh,8,accept,Sanjoy Deshmukh,7,51.32,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,1,accept,Debashis Roy,1,19.33,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,2,abstain,,1,20.78,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,3,review,,3,59.55,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,4,accept,Debashis Roy,0,0.0,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,5,review,,1,20.78,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,6,review,,1,20.78,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,7,review,,2,26.91,False
+F005A,5,name,h,True,photo_sim,table,arimo,,,Debashis Roy,8,review,,8,67.91,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,1,accept,Debasis Roy,1,19.1,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,2,abstain,,1,20.88,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,3,review,,3,59.43,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,4,accept,Debasis Roy,0,0.0,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,5,review,,1,20.88,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,6,review,,1,20.88,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,7,review,,2,26.87,False
+F005B,5,name,h,True,photo_sim,table,arimo,,,Debasis Roy,8,review,,8,67.48,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,1,accept,D S Prakash,1,19.36,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,2,accept,D S Prakash,1,20.07,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,3,accept,D S Prakash,3,58.99,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,4,accept,D S Prakash,0,0.0,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,5,accept,D S Prakash,1,20.07,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,6,accept,D S Prakash,1,20.07,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,7,accept,D S Prakash,2,26.22,False
+F006A,6,name,initial,True,clean,two_up,tinos,,,D S Prakash,8,accept,D S Prakash,7,49.47,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,1,accept,D B Prakash,1,19.42,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,2,accept,D B Prakash,1,20.04,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,3,accept,D B Prakash,3,58.93,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,4,accept,D B Prakash,0,0.0,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,5,accept,D B Prakash,1,20.04,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,6,accept,D B Prakash,1,20.04,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,7,accept,D B Prakash,2,26.2,False
+F006B,6,name,initial,True,clean,two_up,tinos,,,D B Prakash,8,accept,D B Prakash,6,44.79,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,1,accept,Yamini Pathak,1,19.51,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,2,accept,Yamini Pathak,1,20.09,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,3,accept,Yamini Pathak,3,59.26,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,4,accept,Yamini Pathak,0,0.0,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,5,accept,Yamini Pathak,1,20.09,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,6,accept,Yamini Pathak,1,20.09,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,7,accept,Yamini Pathak,2,26.33,False
+F007A,7,name,other,False,small,form,tinos,,,Yamini Pathak,8,accept,Yamini Pathak,6,45.08,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,1,accept,Yamuni Pathak,1,19.6,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,2,accept,Yamuni Pathak,1,20.08,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,3,accept,Yamuni Pathak,3,59.14,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,4,accept,Yamuni Pathak,0,0.0,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,5,accept,Yamuni Pathak,1,20.08,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,6,accept,Yamuni Pathak,1,20.08,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,7,accept,Yamuni Pathak,2,26.29,False
+F007B,7,name,other,False,small,form,tinos,,,Yamuni Pathak,8,accept,Yamuni Pathak,6,45.19,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,1,accept,Rukshar Khan,1,19.37,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,2,accept,Rukshar Khan,1,20.04,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,3,accept,Rukshar Khan,3,59.26,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,4,accept,Rukshar Khan,0,0.0,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,5,accept,Rukshar Khan,1,20.04,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,6,accept,Rukshar Khan,1,20.04,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,7,review,,2,27.77,False
+F008A,8,name,ks_x,False,blur,table,tinos,,,Rukshar Khan,8,review,,7,86.83,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,1,accept,Rukhar Khan,1,19.27,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,2,accept,Rukhar Khan,1,20.05,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,3,accept,Rukhar Khan,3,59.0,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,4,accept,Rukhar Khan,0,0.0,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,5,accept,Rukhar Khan,1,20.05,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,6,accept,Rukhar Khan,1,20.05,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,7,review,,2,28.22,False
+F008B,8,name,ks_x,False,blur,table,tinos,,,Rukhar Khan,8,review,,7,89.71,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,1,accept,Nikhil Dhawan,1,19.23,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,2,accept,Nikhil Dhawan,1,20.27,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,3,accept,Nikhil Dhawan,3,59.15,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,4,accept,Nikhil Dhawan,0,0.0,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,5,accept,Nikhil Dhawan,1,20.27,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,6,accept,Nikhil Dhawan,1,20.27,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,7,accept,Nikhil Dhawan,2,26.51,False
+F009A,9,name,h,True,scan,two_up,tinos,,,Nikhil Dhawan,8,review,,7,57.28,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,1,accept,Nikil Dhawan,1,19.41,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,2,accept,Nikil Dhawan,1,20.24,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,3,accept,Nikil Dhawan,3,59.21,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,4,accept,Nikil Dhawan,0,0.0,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,5,accept,Nikil Dhawan,1,20.24,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,6,accept,Nikil Dhawan,1,20.24,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,7,review,,2,26.51,False
+F009B,9,name,h,True,scan,two_up,tinos,,,Nikil Dhawan,8,review,,7,49.83,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,1,accept,Sudeep Basu,1,19.42,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,2,accept,Sudeep Basu,1,20.33,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,3,accept,Sudeep Basu,3,59.46,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,4,accept,Sudeep Basu,0,0.0,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,5,accept,Sudeep Basu,1,20.33,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,6,accept,Sudeep Basu,1,20.33,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,7,accept,Sudeep Basu,2,26.54,False
+F010A,10,name,double,False,photo_sim,form,tinos,,,Sudeep Basu,8,review,,8,54.33,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,1,accept,Sudep Basu,1,19.38,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,2,accept,Sudep Basu,1,20.18,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,3,accept,Sudep Basu,3,59.24,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,4,accept,Sudep Basu,0,0.0,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,5,accept,Sudep Basu,1,20.18,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,6,accept,Sudep Basu,1,20.18,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,7,accept,Sudep Basu,2,26.41,False
+F010B,10,name,double,False,photo_sim,form,tinos,,,Sudep Basu,8,review,,8,54.41,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,1,accept,Soumya Banerjee,1,19.46,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,2,accept,Soumya Banerjee,1,20.27,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,3,accept,Soumya Banerjee,3,59.32,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,4,accept,Soumya Banerjee,0,0.0,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,5,accept,Soumya Banerjee,1,20.27,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,6,accept,Soumya Banerjee,1,20.27,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,7,accept,Soumya Banerjee,2,27.72,False
+F011A,11,name,other,True,clean,table,carlito,,,Soumya Banerjee,8,accept,Soumya Banerjee,7,51.14,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,1,accept,Saumya Banerjee,1,19.61,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,2,accept,Saumya Banerjee,1,20.39,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,3,accept,Saumya Banerjee,3,59.58,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,4,accept,Saumya Banerjee,0,0.0,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,5,accept,Saumya Banerjee,1,20.39,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,6,accept,Saumya Banerjee,1,20.39,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,7,accept,Saumya Banerjee,2,27.78,False
+F011B,11,name,other,True,clean,table,carlito,,,Saumya Banerjee,8,accept,Saumya Banerjee,7,51.13,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,1,accept,Meera Salvi,1,19.25,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,2,accept,Meera Salvi,1,19.95,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,3,accept,Meera Salvi,3,58.5,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,4,accept,Meera Salvi,0,0.0,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,5,accept,Meera Salvi,1,19.95,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,6,accept,Meera Salvi,1,19.95,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,7,accept,Meera Salvi,2,26.05,False
+F012A,12,name,double,False,small,two_up,carlito,,,Meera Salvi,8,accept,Meera Salvi,8,53.85,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,1,accept,Mera Salvi,1,19.21,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,2,accept,Mera Salvi,1,20.1,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,3,accept,Mera Salvi,3,58.74,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,4,accept,Mera Salvi,0,0.0,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,5,accept,Mera Salvi,1,20.1,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,6,accept,Mera Salvi,1,20.1,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,7,accept,Mera Salvi,2,24.99,False
+F012B,12,name,double,False,small,two_up,carlito,,,Mera Salvi,8,accept,Mera Salvi,7,48.16,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,1,accept,Harini Vasudev,1,19.18,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,2,accept,Harini Vasudev,1,19.94,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,3,accept,Harini Vasudev,3,58.86,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,4,accept,Harini Vasudev,0,0.0,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,5,accept,Harini Vasudev,1,19.94,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,6,accept,Harini Vasudev,1,19.94,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,7,review,,2,27.31,False
+F013A,13,name,other,False,blur,form,carlito,,,Harini Vasudev,8,review,,7,89.54,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,1,accept,Harani Vasudev,1,19.2,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,2,accept,Harani Vasudev,1,20.09,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,3,accept,Harani Vasudev,3,59.0,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,4,accept,Harani Vasudev,0,0.0,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,5,accept,Harani Vasudev,1,20.09,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,6,accept,Harani Vasudev,1,20.09,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,7,review,,2,27.41,False
+F013B,13,name,other,False,blur,form,carlito,,,Harani Vasudev,8,review,,7,90.1,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,1,accept,Keerthana Bhat,1,19.64,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,2,accept,Keerthana Bhat,1,20.4,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,3,accept,Keerthana Bhat,3,60.03,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,4,accept,Keerthana Bhat,0,0.0,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,5,accept,Keerthana Bhat,1,20.4,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,6,accept,Keerthana Bhat,1,20.4,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,7,accept,Keerthana Bhat,2,27.86,False
+F014A,14,name,h,True,scan,table,carlito,,,Keerthana Bhat,8,accept,Keerthana Bhat,8,55.64,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,1,accept,Keertana Bhat,1,19.6,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,2,accept,Keertana Bhat,1,19.97,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,3,accept,Keertana Bhat,3,59.3,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,4,accept,Keertana Bhat,0,0.0,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,5,accept,Keertana Bhat,1,19.97,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,6,accept,Keertana Bhat,1,19.97,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,7,accept,Keertana Bhat,2,27.27,False
+F014B,14,name,h,True,scan,table,carlito,,,Keertana Bhat,8,accept,Keertana Bhat,7,50.75,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,1,accept,Paresh Thakur,1,20.14,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,2,accept,Paresh Thakur,1,20.05,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,3,accept,Paresh Thakur,3,59.96,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,4,accept,Paresh Thakur,0,0.0,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,5,accept,Paresh Thakur,1,20.05,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,6,accept,Paresh Thakur,1,20.05,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,7,review,,2,26.25,False
+F015A,15,name,h,False,photo_sim,two_up,carlito,,,Paresh Thakur,8,review,,8,65.72,False
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,1,accept,Phares Thakur,1,19.34,True
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,2,accept,Phares Thakur,1,20.17,True
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,3,accept,Phares Thakur,3,59.21,True
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,4,accept,Pharesh Thakur,0,0.0,False
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,5,review,,1,20.17,False
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,6,review,,1,20.17,False
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,7,review,,2,27.6,False
+F015B,15,name,h,False,photo_sim,two_up,carlito,,,Pharesh Thakur,8,review,,7,65.95,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,1,accept,Arunima Ghose,1,20.58,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,2,accept,Arunima Ghose,1,20.23,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,3,accept,Arunima Ghose,3,60.68,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,4,accept,Arunima Ghose,0,0.0,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,5,accept,Arunima Ghose,1,20.23,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,6,accept,Arunima Ghose,1,20.23,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,7,accept,Arunima Ghose,2,28.99,False
+F016A,16,name,other,False,clean,form,courier,,,Arunima Ghose,8,review,,8,56.74,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,1,accept,Aronima Ghose,1,20.72,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,2,accept,Aronima Ghose,1,20.14,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,3,accept,Aronima Ghose,3,60.65,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,4,accept,Aronima Ghose,0,0.0,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,5,accept,Aronima Ghose,1,20.14,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,6,accept,Aronima Ghose,1,20.14,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,7,accept,Aronima Ghose,2,29.01,False
+F016B,16,name,other,False,clean,form,courier,,,Aronima Ghose,8,review,,8,56.83,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,1,accept,Jaideep Sahni,1,21.41,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,2,accept,Jaideep Sahni,1,20.1,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,3,accept,Jaideep Sahni,3,61.16,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,4,accept,Jaideep Sahni,0,0.0,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,5,accept,Jaideep Sahni,1,20.1,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,6,accept,Jaideep Sahni,1,20.1,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,7,accept,Jaideep Sahni,2,27.44,False
+F017A,17,name,other,True,small,table,courier,,,Jaideep Sahni,8,accept,Jaideep Sahni,8,55.53,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,1,accept,Jaydeep Sahni,1,21.55,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,2,accept,Jaydeep Sahni,1,19.94,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,3,accept,Jaydeep Sahni,3,61.1,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,4,accept,Jaydeep Sahni,0,0.0,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,5,accept,Jaydeep Sahni,1,19.94,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,6,accept,Jaydeep Sahni,1,19.94,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,7,accept,Jaydeep Sahni,2,27.21,False
+F017B,17,name,other,True,small,table,courier,,,Jaydeep Sahni,8,accept,Jaydeep Sahni,8,55.37,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,1,accept,Teena Thomas,1,19.57,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,2,accept,Teena Thomas,1,19.77,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,3,accept,Teena Thomas,3,58.95,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,4,abstain,,0,0.0,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,5,review,,1,19.77,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,6,review,,1,19.77,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,7,review,,1,19.77,False
+F018A,18,name,double,True,blur,two_up,courier,,,Teena Thomas,8,review,,1,19.77,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,1,accept,Tena Thomas,1,19.37,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,2,accept,Tena Thomas,1,19.81,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,3,accept,Tena Thomas,3,58.73,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,4,abstain,,0,0.0,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,5,review,,1,19.81,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,6,review,,1,19.81,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,7,review,,1,19.81,False
+F018B,18,name,double,True,blur,two_up,courier,,,Tena Thomas,8,review,,1,19.81,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,1,accept,Daksh Trivedi,1,19.4,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,2,accept,Daksh Trivedi,1,20.32,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,3,accept,Daksh Trivedi,3,59.54,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,4,accept,Daksh Trivedi,0,0.0,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,5,accept,Daksh Trivedi,1,20.32,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,6,accept,Daksh Trivedi,1,20.32,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,7,accept,Daksh Trivedi,2,27.7,False
+F019A,19,name,ks_x,False,scan,form,courier,,,Daksh Trivedi,8,accept,Daksh Trivedi,8,55.4,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,1,accept,Dakh Trivedi,1,19.34,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,2,accept,Dakh Trivedi,1,20.14,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,3,accept,Dakh Trivedi,3,59.18,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,4,accept,Dakh Trivedi,0,0.0,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,5,accept,Dakh Trivedi,1,20.14,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,6,accept,Dakh Trivedi,1,20.14,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,7,accept,Dakh Trivedi,2,27.49,False
+F019B,19,name,ks_x,False,scan,form,courier,,,Dakh Trivedi,8,accept,Dakh Trivedi,7,50.77,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,1,accept,Kannan Selvam,1,19.67,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,2,accept,Kannan Selvam,1,20.27,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,3,accept,Kannan Selvam,3,59.63,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,4,accept,Kannan Selvam,0,0.0,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,5,accept,Kannan Selvam,1,20.27,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,6,accept,Kannan Selvam,1,20.27,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,7,accept,Kannan Selvam,2,29.14,False
+F020A,20,name,double,True,photo_sim,table,courier,,,Kannan Selvam,8,review,,7,59.97,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,1,accept,Kanan Selvam,1,19.4,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,2,accept,Kanan Selvam,1,20.34,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,3,accept,Kanan Selvam,3,59.4,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,4,accept,Kanan Selvam,0,0.0,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,5,accept,Kanan Selvam,1,20.34,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,6,accept,Kanan Selvam,1,20.34,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,7,accept,Kanan Selvam,2,27.66,False
+F020B,20,name,double,True,photo_sim,table,courier,,,Kanan Selvam,8,review,,8,55.42,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,1,accept,Murali E,1,19.26,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,2,accept,Murali E,1,20.03,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,3,accept,Murali E,3,58.74,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,4,accept,Murali E,0,0.0,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,5,accept,Murali E,1,20.03,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,6,accept,Murali E,1,20.03,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,7,accept,Murali E,2,24.99,False
+F021A,21,name,initial,True,clean,two_up,garamond,,,Murali E,8,accept,Murali E,6,43.65,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,1,accept,Murali F,1,19.61,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,2,accept,Murali F,1,20.04,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,3,accept,Murali F,3,59.1,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,4,accept,Murali F,0,0.0,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,5,accept,Murali F,1,20.04,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,6,accept,Murali F,1,20.04,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,7,accept,Murali F,2,24.92,False
+F021B,21,name,initial,True,clean,two_up,garamond,,,Murali F,8,accept,Murali F,6,43.45,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,1,accept,Akshatha Rai,1,19.4,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,2,accept,Akshatha Rai,1,19.94,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,3,accept,Akshatha Rai,3,58.81,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,4,accept,Akshatha Rai,0,0.0,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,5,accept,Akshatha Rai,1,19.94,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,6,accept,Akshatha Rai,1,19.94,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,7,accept,Akshatha Rai,2,26.02,False
+F022A,22,name,h,True,small,form,garamond,,,Akshatha Rai,8,accept,Akshatha Rai,5,40.33,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,1,accept,Akshata Rai,1,19.5,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,2,accept,Akshata Rai,1,19.87,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,3,accept,Akshata Rai,3,58.85,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,4,accept,Akshata Rai,0,0.0,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,5,accept,Akshata Rai,1,19.87,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,6,accept,Akshata Rai,1,19.87,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,7,accept,Akshata Rai,2,25.96,False
+F022B,22,name,h,True,small,form,garamond,,,Akshata Rai,8,accept,Akshata Rai,5,40.21,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,1,accept,Moksha Jain,1,19.12,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,2,accept,Moksha Jain,1,19.83,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,3,accept,Moksha Jain,3,58.49,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,4,accept,Moksha Jain,0,0.0,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,5,accept,Moksha Jain,1,19.83,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,6,accept,Moksha Jain,1,19.83,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,7,review,,2,28.68,False
+F023A,23,name,ks_x,False,blur,table,garamond,,,Moksha Jain,8,review,,6,70.06,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,1,accept,Mokha Jain,1,19.06,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,2,accept,Mokha Jain,1,20.28,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,3,accept,Mokha Jain,3,58.87,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,4,accept,Mokha Jain,0,0.0,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,5,accept,Mokha Jain,1,20.28,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,6,accept,Mokha Jain,1,20.28,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,7,review,,2,27.95,False
+F023B,23,name,ks_x,False,blur,table,garamond,,,Mokha Jain,8,job_error,,5,64.42,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,1,accept,Amitabh Sinha,1,19.78,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,2,accept,Amitabh Sinha,1,20.37,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,3,accept,Amitabh Sinha,3,59.79,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,4,abstain,,0,0.0,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,5,review,,1,20.37,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,6,review,,1,20.37,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,7,review,,1,20.37,False
+F024A,24,name,h,True,scan,two_up,garamond,,,Amitabh Sinha,8,review,,1,20.37,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,1,accept,Amitab Sinha,1,19.84,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,2,accept,Amitab Sinha,1,19.99,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,3,accept,Amitab Sinha,3,59.67,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,4,abstain,,0,0.0,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,5,review,,1,19.99,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,6,review,,1,19.99,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,7,review,,1,19.99,False
+F024B,24,name,h,True,scan,two_up,garamond,,,Amitab Sinha,8,review,,1,19.99,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,1,accept,Neeraj Goel,1,19.62,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,2,accept,Neeraj Goel,1,20.15,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,3,accept,Neeraj Goel,3,59.43,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,4,accept,Neeraj Goel,0,0.0,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,5,accept,Neeraj Goel,1,20.15,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,6,accept,Neeraj Goel,1,20.15,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,7,review,,2,26.23,False
+F025A,25,name,double,False,photo_sim,form,garamond,,,Neeraj Goel,8,review,,5,40.42,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,1,accept,Neraj Goel,1,19.57,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,2,accept,Neraj Goel,1,20.02,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,3,accept,Neraj Goel,3,59.16,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,4,accept,Neraj Goel,0,0.0,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,5,accept,Neraj Goel,1,20.02,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,6,accept,Neraj Goel,1,20.02,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,7,accept,Neraj Goel,2,26.22,False
+F025B,25,name,double,False,photo_sim,form,garamond,,,Neraj Goel,8,review,,5,40.59,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,1,accept,C Revathi,1,19.29,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,2,accept,C Revathi,1,19.9,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,3,accept,C Revathi,3,58.6,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,4,accept,C Revathi,0,0.0,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,5,accept,C Revathi,1,19.9,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,6,accept,C Revathi,1,19.9,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,7,accept,C Revathi,2,25.94,False
+F026A,26,name,initial,True,clean,table,arimo,,,C Revathi,8,accept,C Revathi,5,39.98,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,1,accept,G Revathi,1,19.43,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,2,accept,G Revathi,1,19.79,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,3,accept,G Revathi,3,58.57,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,4,accept,G Revathi,0,0.0,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,5,accept,G Revathi,1,19.79,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,6,accept,G Revathi,1,19.79,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,7,accept,G Revathi,2,25.84,False
+F026B,26,name,initial,True,clean,table,arimo,,,G Revathi,8,accept,G Revathi,5,39.88,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,1,accept,Kishore Bhatia,1,19.41,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,2,accept,Kishore Bhatia,1,20.0,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,3,accept,Kishore Bhatia,3,58.86,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,4,accept,Kishore Bhatia,0,0.0,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,5,accept,Kishore Bhatia,1,20.0,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,6,accept,Kishore Bhatia,1,20.0,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,7,accept,Kishore Bhatia,2,26.23,False
+F027A,27,name,other,True,small,two_up,arimo,,,Kishore Bhatia,8,accept,Kishore Bhatia,7,49.93,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,1,accept,Kishori Bhatia,1,19.75,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,2,accept,Kishori Bhatia,1,20.22,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,3,accept,Kishori Bhatia,3,59.59,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,4,accept,Kishori Bhatia,0,0.0,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,5,accept,Kishori Bhatia,1,20.22,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,6,accept,Kishori Bhatia,1,20.22,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,7,accept,Kishori Bhatia,2,26.53,False
+F027B,27,name,other,True,small,two_up,arimo,,,Kishori Bhatia,8,accept,Kishori Bhatia,7,50.09,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,1,accept,Vasanth Hebbar,1,19.33,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,2,accept,Vasanth Hebbar,1,19.91,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,3,accept,Vasanth Hebbar,3,59.15,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,4,accept,Vasanth Hebbar,0,0.0,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,5,accept,Vasanth Hebbar,1,19.91,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,6,accept,Vasanth Hebbar,1,19.91,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,7,review,,2,28.73,False
+F028A,28,name,h,True,blur,form,arimo,,,Vasanth Hebbar,8,review,,8,80.02,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,1,accept,Vasant Hebbar,1,19.45,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,2,accept,Vasant Hebbar,1,20.2,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,3,accept,Vasant Hebbar,3,59.5,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,4,accept,Vasant Hebbar,0,0.0,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,5,accept,Vasant Hebbar,1,20.2,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,6,accept,Vasant Hebbar,1,20.2,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,7,review,,2,35.94,False
+F028B,28,name,h,True,blur,form,arimo,,,Vasant Hebbar,8,review,,7,88.63,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,1,accept,Geetha Murthy,1,19.39,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,2,accept,Geetha Murthy,1,20.25,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,3,accept,Geetha Murthy,3,59.29,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,4,accept,Geetha Murthy,0,0.0,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,5,accept,Geetha Murthy,1,20.25,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,6,accept,Geetha Murthy,1,20.25,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,7,accept,Geetha Murthy,2,26.45,False
+F029A,29,name,double,False,scan,table,arimo,,,Geetha Murthy,8,accept,Geetha Murthy,7,49.76,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,1,accept,Getha Murthy,1,19.48,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,2,accept,Getha Murthy,1,20.24,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,3,accept,Getha Murthy,3,59.52,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,4,accept,Getha Murthy,0,0.0,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,5,accept,Getha Murthy,1,20.24,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,6,accept,Getha Murthy,1,20.24,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,7,accept,Getha Murthy,2,26.42,False
+F029B,29,name,double,False,scan,table,arimo,,,Getha Murthy,8,accept,Getha Murthy,7,49.8,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,1,accept,Aditya Barua,1,19.79,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,2,abstain,,1,21.04,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,3,review,,3,60.54,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,4,abstain,,0,0.0,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,5,abstain,,1,21.04,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,6,abstain,,1,21.04,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,7,abstain,,1,21.04,False
+F030A,30,name,double,True,photo_sim,two_up,arimo,,,Aditya Barua,8,abstain,,1,21.04,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,1,accept,Aditya Barua,1,19.78,True
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,2,abstain,,1,20.9,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,3,review,,3,60.5,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,4,abstain,,0,0.0,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,5,abstain,,1,20.9,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,6,abstain,,1,20.9,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,7,abstain,,1,20.9,False
+F030B,30,name,double,True,photo_sim,two_up,arimo,,,Adittya Barua,8,abstain,,1,20.9,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,1,accept,T Bhuvan,1,19.45,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,2,accept,T Bhuvan,1,19.94,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,3,accept,T Bhuvan,3,59.0,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,4,accept,T Bhuvan,0,0.0,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,5,accept,T Bhuvan,1,19.94,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,6,accept,T Bhuvan,1,19.94,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,7,accept,T Bhuvan,2,26.02,False
+F031A,31,name,initial,True,clean,form,tinos,,,T Bhuvan,8,accept,T Bhuvan,5,40.12,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,1,accept,F Bhuvan,1,20.21,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,2,accept,F Bhuvan,1,20.0,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,3,accept,F Bhuvan,3,59.8,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,4,accept,F Bhuvan,0,0.0,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,5,accept,F Bhuvan,1,20.0,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,6,accept,F Bhuvan,1,20.0,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,7,accept,F Bhuvan,2,26.11,False
+F031B,31,name,initial,True,clean,form,tinos,,,F Bhuvan,8,accept,F Bhuvan,5,40.08,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,1,accept,Nakshatra Iyengar,1,19.63,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,2,accept,Nakshatra Iyengar,1,20.33,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,3,accept,Nakshatra Iyengar,3,59.81,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,4,accept,Nakshatra Iyengar,0,0.0,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,5,accept,Nakshatra Iyengar,1,20.33,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,6,accept,Nakshatra Iyengar,1,20.33,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,7,accept,Nakshatra Iyengar,2,26.71,False
+F032A,32,name,ks_x,False,small,table,tinos,,,Nakshatra Iyengar,8,accept,Nakshatra Iyengar,7,50.51,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,1,accept,Nakhatra Iyengar,1,19.61,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,2,accept,Nakhatra Iyengar,1,20.39,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,3,accept,Nakhatra Iyengar,3,59.87,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,4,accept,Nakhatra Iyengar,0,0.0,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,5,accept,Nakhatra Iyengar,1,20.39,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,6,accept,Nakhatra Iyengar,1,20.39,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,7,accept,Nakhatra Iyengar,2,26.85,False
+F032B,32,name,ks_x,False,small,table,tinos,,,Nakhatra Iyengar,8,accept,Nakhatra Iyengar,8,54.83,False
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,1,accept,Sharath Bhansali,1,19.75,True
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,2,accept,Sharath Bhansari,1,20.11,True
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,3,review,,3,59.5,False
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,4,abstain,,0,0.0,False
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,5,review,,1,20.11,False
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,6,review,,1,20.11,False
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,7,review,,1,20.11,False
+F033A,33,name,h,True,blur,two_up,tinos,,,Sharath Bhandari,8,review,,1,20.11,False
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,1,accept,Sarah Bhansali,1,19.57,True
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,2,accept,Sarah Bhansali,1,19.95,True
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,3,accept,Sarah Bhansali,3,59.16,True
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,4,abstain,,0,0.0,False
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,5,review,,1,19.95,False
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,6,review,,1,19.95,False
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,7,review,,1,19.95,False
+F033B,33,name,h,True,blur,two_up,tinos,,,Sarath Bhandari,8,review,,1,19.95,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,1,accept,Lakshman Gowda,1,19.61,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,2,accept,Lakshman Gowda,1,20.18,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,3,accept,Lakshman Gowda,3,59.59,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,4,accept,Lakshman Gowda,0,0.0,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,5,accept,Lakshman Gowda,1,20.18,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,6,accept,Lakshman Gowda,1,20.18,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,7,accept,Lakshman Gowda,2,27.55,False
+F034A,34,name,ks_x,True,scan,form,tinos,,,Lakshman Gowda,8,review,,7,50.91,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,1,accept,Laksman Gowda,1,19.48,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,2,accept,Laksman Gowda,1,20.16,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,3,accept,Laksman Gowda,3,59.12,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,4,accept,Laksman Gowda,0,0.0,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,5,accept,Laksman Gowda,1,20.16,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,6,accept,Laksman Gowda,1,20.16,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,7,review,,2,27.58,False
+F034B,34,name,ks_x,True,scan,form,tinos,,,Laksman Gowda,8,review,,7,51.09,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,1,accept,Hemant Jaggi,1,19.42,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,2,accept,Hemant Jaggi,1,20.34,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,3,accept,Hemant Jaggi,3,59.44,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,4,accept,Hemant Jaggi,0,0.0,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,5,accept,Hemant Jaggi,1,20.34,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,6,accept,Hemant Jaggi,1,20.34,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,7,accept,Hemant Jaggi,2,26.52,False
+F035A,35,name,double,True,photo_sim,table,tinos,,,Hemant Jaggi,8,review,,7,55.75,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,1,accept,Hemant Jagi,1,19.3,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,2,accept,Hemant Jagi,1,20.23,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,3,accept,Hemant Jagi,3,59.15,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,4,accept,Hemant Jagi,0,0.0,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,5,accept,Hemant Jagi,1,20.23,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,6,accept,Hemant Jagi,1,20.23,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,7,accept,Hemant Jagi,2,26.47,False
+F035B,35,name,double,True,photo_sim,table,tinos,,,Hemant Jagi,8,review,,8,60.51,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,1,accept,Sakshi Arora,1,19.32,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,2,accept,Sakshi Arora,1,20.32,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,3,accept,Sakshi Arora,3,59.25,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,4,accept,Sakshi Arora,0,0.0,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,5,accept,Sakshi Arora,1,20.32,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,6,accept,Sakshi Arora,1,20.32,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,7,accept,Sakshi Arora,2,26.43,False
+F036A,36,name,ks_x,True,clean,two_up,carlito,,,Sakshi Arora,8,accept,Sakshi Arora,7,49.34,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,1,accept,Sakhi Arora,1,19.32,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,2,accept,Sakhi Arora,1,20.1,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,3,accept,Sakhi Arora,3,58.93,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,4,accept,Sakhi Arora,0,0.0,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,5,accept,Sakhi Arora,1,20.1,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,6,accept,Sakhi Arora,1,20.1,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,7,accept,Sakhi Arora,2,26.31,False
+F036B,36,name,ks_x,True,clean,two_up,carlito,,,Sakhi Arora,8,accept,Sakhi Arora,8,54.34,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,1,accept,Jayanthi Rangan,1,19.37,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,2,accept,Jayanthi Rangan,1,20.2,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,3,accept,Jayanthi Rangan,3,59.23,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,4,accept,Jayanthi Rangan,0,0.0,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,5,accept,Jayanthi Rangan,1,20.2,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,6,accept,Jayanthi Rangan,1,20.2,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,7,accept,Jayanthi Rangan,2,26.42,False
+F037A,37,name,h,True,small,form,carlito,,,Jayanthi Rangan,8,accept,Jayanthi Rangan,7,49.73,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,1,accept,Jayanti Rangan,1,19.37,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,2,accept,Jayanti Rangan,1,19.95,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,3,accept,Jayanti Rangan,3,58.74,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,4,accept,Jayanti Rangan,0,0.0,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,5,accept,Jayanti Rangan,1,19.95,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,6,accept,Jayanti Rangan,1,19.95,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,7,accept,Jayanti Rangan,2,26.06,False
+F037B,37,name,h,True,small,form,carlito,,,Jayanti Rangan,8,accept,Jayanti Rangan,6,44.8,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,1,accept,Pallab Dutta,1,19.31,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,2,accept,Pallab Dutta,1,20.07,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,3,accept,Pallab Dutta,3,59.1,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,4,accept,Pallab Dutta,0,0.0,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,5,accept,Pallab Dutta,1,20.07,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,6,accept,Pallab Dutta,1,20.07,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,7,review,,2,26.19,False
+F038A,38,name,double,False,blur,table,carlito,,,Pallab Dutta,8,review,,7,76.61,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,1,accept,Pallab Duta,1,19.31,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,2,accept,Pallab Duta,1,20.23,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,3,accept,Pallab Duta,3,59.28,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,4,accept,Pallab Duta,0,0.0,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,5,accept,Pallab Duta,1,20.23,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,6,accept,Pallab Duta,1,20.23,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,7,review,,2,26.29,False
+F038B,38,name,double,False,blur,table,carlito,,,Pallab Duta,8,review,,7,81.08,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,1,accept,Subhadra Kurup,1,19.45,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,2,accept,Subhadra Kurup,1,20.3,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,3,accept,Subhadra Kurup,3,59.53,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,4,accept,Subhadra Kurup,0,0.0,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,5,accept,Subhadra Kurup,1,20.3,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,6,accept,Subhadra Kurup,1,20.3,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,7,accept,Subhadra Kurup,2,26.45,False
+F039A,39,name,h,True,scan,two_up,carlito,,,Subhadra Kurup,8,review,,8,54.17,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,1,accept,Subadra Kurup,1,19.56,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,2,accept,Subadra Kurup,1,20.23,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,3,accept,Subadra Kurup,3,59.6,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,4,accept,Subadra Kurup,0,0.0,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,5,accept,Subadra Kurup,1,20.23,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,6,accept,Subadra Kurup,1,20.23,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,7,accept,Subadra Kurup,2,26.38,False
+F039B,39,name,h,True,scan,two_up,carlito,,,Subadra Kurup,8,review,,8,54.56,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,1,accept,Umesh Kamath,1,19.36,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,2,accept,Umesh Kamath,1,19.93,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,3,accept,Umesh Kamath,3,58.79,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,4,accept,Umesh Kamath,0,0.0,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,5,accept,Umesh Kamath,1,19.93,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,6,accept,Umesh Kamath,1,19.93,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,7,accept,Umesh Kamath,2,27.21,False
+F040A,40,name,ks_x,False,photo_sim,form,carlito,,,Umesh Kamath,8,review,,8,55.14,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,1,accept,Umeksh Kamath,1,19.48,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,2,accept,Umeksh Kamath,1,20.3,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,3,review,,3,59.38,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,4,accept,Umeksh Kamath,0,0.0,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,5,accept,Umeksh Kamath,1,20.3,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,6,accept,Umeksh Kamath,1,20.3,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,7,review,,2,27.76,False
+F040B,40,name,ks_x,False,photo_sim,form,carlito,,,Umeksh Kamath,8,review,,8,55.92,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,1,accept,Shobha Kini,1,21.52,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,2,accept,Shobha Kini,1,20.25,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,3,accept,Shobha Kini,3,61.46,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,4,accept,Shobha Kini,0,0.0,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,5,accept,Shobha Kini,1,20.25,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,6,accept,Shobha Kini,1,20.25,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,7,accept,Shobha Kini,2,27.61,False
+F041A,41,name,h,True,clean,table,courier,,,Shobha Kini,8,accept,Shobha Kini,6,46.14,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,1,accept,Sobha Kini,1,21.31,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,2,accept,Sobha Kini,1,20.02,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,3,accept,Sobha Kini,3,60.94,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,4,accept,Sobha Kini,0,0.0,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,5,accept,Sobha Kini,1,20.02,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,6,accept,Sobha Kini,1,20.02,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,7,accept,Sobha Kini,2,27.38,False
+F041B,41,name,h,True,clean,table,courier,,,Sobha Kini,8,accept,Sobha Kini,7,50.91,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,1,accept,Rajeev Lochan,1,21.57,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,2,accept,Rajeev Lochan,1,20.25,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,3,accept,Rajeev Lochan,3,61.55,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,4,accept,Rajeev Lochan,0,0.0,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,5,accept,Rajeev Lochan,1,20.25,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,6,accept,Rajeev Lochan,1,20.25,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,7,accept,Rajeev Lochan,2,27.68,False
+F042A,42,name,double,False,small,two_up,courier,,,Rajeev Lochan,8,accept,Rajeev Lochan,6,46.44,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,1,accept,Rajev Lochan,1,21.52,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,2,accept,Rajev Lochan,1,20.03,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,3,accept,Rajev Lochan,3,61.21,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,4,accept,Rajev Lochan,0,0.0,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,5,accept,Rajev Lochan,1,20.03,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,6,accept,Rajev Lochan,1,20.03,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,7,accept,Rajev Lochan,2,26.25,False
+F042B,42,name,double,False,small,two_up,courier,,,Rajev Lochan,8,accept,Rajev Lochan,7,49.69,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,1,accept,Bhargav Tyagi,1,19.4,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,2,accept,Bhargav Tyagi,1,20.15,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,3,accept,Bhargav Tyagi,3,59.32,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,4,accept,Bhargav Tyagi,0,0.0,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,5,accept,Bhargav Tyagi,1,20.15,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,6,accept,Bhargav Tyagi,1,20.15,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,7,review,,2,28.22,False
+F043A,43,name,other,False,blur,form,courier,,,Bhargav Tyagi,8,review,,8,79.7,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,1,accept,Bhargov Tyagi,1,19.61,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,2,accept,Bhargov Tyagi,1,20.55,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,3,accept,Bhargov Tyagi,3,59.82,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,4,accept,Bhargov Tyagi,0,0.0,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,5,accept,Bhargov Tyagi,1,20.55,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,6,accept,Bhargov Tyagi,1,20.55,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,7,accept,Bhargov Tyagi,2,28.01,False
+F043B,43,name,other,False,blur,form,courier,,,Bhargov Tyagi,8,review,,8,79.89,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,1,accept,Laxmikant Joshi,1,19.62,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,2,accept,Laxmikant Joshi,1,20.61,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,3,accept,Laxmikant Joshi,3,60.22,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,4,accept,Laxmikant Joshi,0,0.0,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,5,accept,Laxmikant Joshi,1,20.61,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,6,accept,Laxmikant Joshi,1,20.61,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,7,accept,Laxmikant Joshi,2,29.63,False
+F044A,44,name,ks_x,False,scan,table,courier,,,Laxmikant Joshi,8,review,,9,62.13,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,1,accept,Lakmikant Joshi,1,19.79,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,2,accept,Lakmikant Joshi,1,20.37,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,3,accept,Lakmikant Joshi,3,60.07,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,4,accept,Lakmikant Joshi,0,0.0,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,5,accept,Lakmikant Joshi,1,20.37,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,6,accept,Lakmikant Joshi,1,20.37,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,7,accept,Lakmikant Joshi,2,29.42,False
+F044B,44,name,ks_x,False,scan,table,courier,,,Lakmikant Joshi,8,review,,9,61.97,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,1,accept,Srinivas Alva,1,19.58,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,2,accept,Srinivas Alva,1,20.08,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,3,accept,Srinivas Alva,3,59.25,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,4,accept,Srinivas Alva,0,0.0,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,5,accept,Srinivas Alva,1,20.08,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,6,review,,1,20.08,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,7,accept,Srinivas Alva,2,27.44,False
+F045A,45,name,double,False,photo_sim,two_up,courier,,,Srinivas Alva,8,accept,Srinivas Alva,7,50.93,False
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,1,accept,Srinivas Alva,1,19.3,True
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,2,accept,Srinivas Alva,1,20.09,True
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,3,accept,Srinivas Alva,3,59.01,True
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,4,accept,Srinnivas Alva,0,0.0,False
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,5,review,,1,20.09,False
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,6,review,,1,20.09,False
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,7,accept,Srinivas Alva,2,29.25,True
+F045B,45,name,double,False,photo_sim,two_up,courier,,,Srinnivas Alva,8,review,,8,57.32,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,1,accept,Akshara Pai,1,19.42,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,2,accept,Akshara Pai,1,20.01,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,3,accept,Akshara Pai,3,58.89,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,4,accept,Akshara Pai,0,0.0,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,5,accept,Akshara Pai,1,20.01,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,6,accept,Akshara Pai,1,20.01,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,7,accept,Akshara Pai,2,26.06,False
+F046A,46,name,ks_x,True,clean,form,garamond,,,Akshara Pai,8,accept,Akshara Pai,5,40.16,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,1,accept,Aksara Pai,1,19.34,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,2,accept,Aksara Pai,1,19.87,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,3,accept,Aksara Pai,3,58.58,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,4,accept,Aksara Pai,0,0.0,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,5,accept,Aksara Pai,1,19.87,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,6,accept,Aksara Pai,1,19.87,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,7,accept,Aksara Pai,2,25.92,False
+F046B,46,name,ks_x,True,clean,form,garamond,,,Aksara Pai,8,accept,Aksara Pai,6,44.78,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,1,accept,Ashwin Rathod,1,19.26,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,2,accept,Ashwin Rathod,1,19.92,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,3,accept,Ashwin Rathod,3,58.57,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,4,accept,Ashwin Rathod,0,0.0,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,5,accept,Ashwin Rathod,1,19.92,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,6,accept,Ashwin Rathod,1,19.92,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,7,accept,Ashwin Rathod,2,26.04,False
+F047A,47,name,h,True,small,table,garamond,,,Ashwin Rathod,8,accept,Ashwin Rathod,7,49.43,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,1,accept,Aswin Rathod,1,19.15,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,2,accept,Aswin Rathod,1,19.9,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,3,accept,Aswin Rathod,3,58.47,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,4,accept,Aswin Rathod,0,0.0,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,5,accept,Aswin Rathod,1,19.9,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,6,accept,Aswin Rathod,1,19.9,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,7,accept,Aswin Rathod,2,25.95,False
+F047B,47,name,h,True,small,table,garamond,,,Aswin Rathod,8,accept,Aswin Rathod,7,49.31,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,1,accept,Gautam Malhotra,1,19.79,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,2,accept,Gautam Malhotra,1,20.21,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,3,accept,Gautam Malhotra,3,59.77,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,4,abstain,,0,0.0,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,5,review,,1,20.21,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,6,review,,1,20.21,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,7,review,,1,20.21,False
+F048A,48,name,other,True,blur,two_up,garamond,,,Gautam Malhotra,8,review,,1,20.21,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,1,accept,Goutam Malhotra,1,19.82,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,2,accept,Goutam Malhotra,1,20.1,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,3,accept,Goutam Malhotra,3,59.72,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,4,abstain,,0,0.0,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,5,review,,1,20.1,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,6,review,,1,20.1,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,7,review,,1,20.1,False
+F048B,48,name,other,True,blur,two_up,garamond,,,Goutam Malhotra,8,review,,1,20.1,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,1,accept,Vishwas Patel,1,19.22,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,2,accept,Vishwas Patel,1,19.98,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,3,accept,Vishwas Patel,3,58.62,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,4,accept,Vishwas Patel,0,0.0,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,5,accept,Vishwas Patel,1,19.98,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,6,accept,Vishwas Patel,1,19.98,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,7,review,,2,25.98,False
+F049A,49,name,h,True,scan,form,garamond,,,Vishwas Patel,8,review,,7,49.09,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,1,accept,Viswas Patel,1,19.09,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,2,accept,Viswas Patel,1,19.86,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,3,accept,Viswas Patel,3,58.31,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,4,accept,Viswas Patel,0,0.0,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,5,accept,Viswas Patel,1,19.86,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,6,accept,Viswas Patel,1,19.86,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,7,accept,Viswas Patel,2,25.92,False
+F049B,49,name,h,True,scan,form,garamond,,,Viswas Patel,8,review,,7,49.3,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,1,accept,Bhavana Naik,1,19.36,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,2,accept,Bhavana Naik,1,20.19,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,3,accept,Bhavana Naik,3,59.12,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,4,accept,Bhavana Naik,0,0.0,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,5,accept,Bhavana Naik,1,20.19,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,6,accept,Bhavana Naik,1,20.19,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,7,accept,Bhavana Naik,2,26.31,False
+F050A,50,name,h,True,photo_sim,table,garamond,,,Bhavana Naik,8,review,,6,50.81,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,1,accept,Bavana Naik,1,19.31,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,2,accept,Bavana Naik,1,20.03,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,3,accept,Bavana Naik,3,58.9,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,4,accept,Bavana Naik,0,0.0,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,5,accept,Bavana Naik,1,20.03,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,6,accept,Bavana Naik,1,20.03,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,7,accept,Bavana Naik,2,26.22,False
+F050B,50,name,h,True,photo_sim,table,garamond,,,Bavana Naik,8,review,,6,61.07,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,1,accept,22/11/1998,1,19.56,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,2,accept,22/11/1998,1,20.04,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,3,accept,22/11/1998,3,59.29,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,4,accept,22/11/1998,0,0.0,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,5,accept,22/11/1998,1,20.04,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,6,accept,22/11/1998,1,20.04,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,7,accept,22/11/1998,2,26.33,False
+F051A,51,date,,False,clean,two_up,arimo,,,22/11/1998,8,accept,22/11/1998,6,45.29,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,1,accept,22/11/1993,1,20.49,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,2,accept,22/11/1993,1,19.82,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,3,accept,22/11/1993,3,60.06,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,4,accept,22/11/1993,0,0.0,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,5,accept,22/11/1993,1,19.82,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,6,accept,22/11/1993,1,19.82,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,7,accept,22/11/1993,2,26.1,False
+F051B,51,date,,False,clean,two_up,arimo,,,22/11/1993,8,accept,22/11/1993,6,44.98,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,1,accept,Chitra Vaidya,1,19.44,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,2,accept,Chitra Vaidya,1,19.95,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,3,accept,Chitra Vaidya,3,58.91,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,4,accept,Chitra Vaidya,0,0.0,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,5,accept,Chitra Vaidya,1,19.95,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,6,accept,Chitra Vaidya,1,19.95,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,7,accept,Chitra Vaidya,2,26.12,False
+F052A,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,8,review,,6,44.79,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,1,accept,Chitra Vaidya,1,19.74,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,2,accept,Chitra Vaidya,1,20.1,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,3,accept,Chitra Vaidya,3,59.58,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,4,accept,Chitra Vaidya,0,0.0,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,5,accept,Chitra Vaidya,1,20.1,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,6,accept,Chitra Vaidya,1,20.1,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,7,accept,Chitra Vaidya,2,26.27,False
+F052B,52,decoy,,False,small,form,arimo,,,Chitra Vaidya,8,review,,6,44.94,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,1,accept,HB-40E526,1,19.65,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,2,accept,HB-40E526,1,19.71,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,3,accept,HB-40E526,3,59.38,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,4,accept,HB-40E526,0,0.0,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,5,accept,HB-40E526,1,19.71,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,6,accept,HB-40E526,1,19.71,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,7,review,,2,25.9,False
+F053A,53,missing,,False,blur,table,arimo,,,HB-40E526,8,review,,9,99.76,False
+F053B,53,missing,,False,blur,table,arimo,,,,1,abstain,,1,23.91,False
+F053B,53,missing,,False,blur,table,arimo,,,,2,abstain,,1,19.46,False
+F053B,53,missing,,False,blur,table,arimo,,,,3,abstain,,3,62.78,False
+F053B,53,missing,,False,blur,table,arimo,,,,4,abstain,,0,0.0,False
+F053B,53,missing,,False,blur,table,arimo,,,,5,abstain,,1,19.46,False
+F053B,53,missing,,False,blur,table,arimo,,,,6,abstain,,1,19.46,False
+F053B,53,missing,,False,blur,table,arimo,,,,7,abstain,,1,19.46,False
+F053B,53,missing,,False,blur,table,arimo,,,,8,abstain,,1,19.46,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,1,accept,30/03/2006,1,20.52,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,2,accept,30/03/2006,1,19.84,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,3,accept,30/03/2006,3,60.25,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,4,accept,30/03/2006,0,0.0,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,5,accept,30/03/2006,1,19.84,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,6,accept,30/03/2006,1,19.84,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,7,review,,2,26.02,False
+F054A,54,date,,False,scan,two_up,arimo,,,30/03/2006,8,review,,6,44.81,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,1,accept,30/08/2006,1,19.72,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,2,accept,30/08/2006,1,19.81,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,3,accept,30/08/2006,3,59.22,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,4,accept,30/08/2006,0,0.0,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,5,accept,30/08/2006,1,19.81,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,6,accept,30/08/2006,1,19.81,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,7,review,,2,26.03,False
+F054B,54,date,,False,scan,two_up,arimo,,,30/08/2006,8,review,,6,44.91,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,1,accept,19/05/2003,1,19.76,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,2,accept,19/05/2003,1,19.82,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,3,review,,3,59.88,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,4,accept,19/05/2003,0,0.0,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,5,accept,19/05/2003,1,19.82,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,6,accept,19/05/2003,1,19.82,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,7,accept,19/05/2003,2,26.11,False
+F055A,55,date,,False,photo_sim,form,arimo,,,19/05/2003,8,accept,19/05/2003,5,40.45,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,1,accept,10/05/2003,1,19.81,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,2,accept,10/05/2003,1,19.97,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,3,accept,10/05/2003,3,59.56,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,4,accept,10/05/2003,0,0.0,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,5,accept,10/05/2003,1,19.97,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,6,accept,10/05/2003,1,19.97,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,7,accept,10/05/2003,2,26.25,False
+F055B,55,date,,False,photo_sim,form,arimo,,,10/05/2003,8,accept,10/05/2003,5,40.55,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,1,accept,Tarun Sagar,1,19.37,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,2,accept,Tarun Sagar,1,19.92,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,3,accept,Tarun Sagar,3,58.7,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,4,accept,Tarun Sagar,0,0.0,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,5,accept,Tarun Sagar,1,19.92,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,6,accept,Tarun Sagar,1,19.92,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,7,accept,Tarun Sagar,2,25.99,False
+F056A,56,missing,,False,clean,table,tinos,,,Tarun Sagar,8,accept,Tarun Sagar,8,53.89,False
+F056B,56,missing,,False,clean,table,tinos,,,,1,abstain,,1,20.36,False
+F056B,56,missing,,False,clean,table,tinos,,,,2,abstain,,1,19.79,False
+F056B,56,missing,,False,clean,table,tinos,,,,3,abstain,,3,59.43,False
+F056B,56,missing,,False,clean,table,tinos,,,,4,abstain,,0,0.0,False
+F056B,56,missing,,False,clean,table,tinos,,,,5,abstain,,1,19.79,False
+F056B,56,missing,,False,clean,table,tinos,,,,6,abstain,,1,19.79,False
+F056B,56,missing,,False,clean,table,tinos,,,,7,abstain,,1,19.79,False
+F056B,56,missing,,False,clean,table,tinos,,,,8,abstain,,1,19.79,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,1,accept,MR-17Z304,1,19.49,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,2,accept,MR-17Z304,1,19.66,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,3,accept,MR-17Z304,3,58.75,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,4,accept,MR-17Z304,0,0.0,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,5,accept,MR-17Z304,1,19.66,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,6,accept,MR-17Z304,1,19.66,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,7,accept,MR-17Z304,2,25.82,False
+F057A,57,code,,False,small,two_up,tinos,,,MR-17Z304,8,accept,MR-17Z304,6,44.76,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,1,accept,The registration number is MR-172304,1,20.23,True
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,2,accept,MR-172304,1,19.55,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,3,review,,3,59.23,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,4,accept,MR-172304,0,0.0,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,5,accept,MR-172304,1,19.55,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,6,accept,MR-172304,1,19.55,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,7,accept,MR-172304,2,25.67,False
+F057B,57,code,,False,small,two_up,tinos,,,MR-172304,8,accept,MR-172304,6,44.4,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,1,accept,GN-94G071,1,19.5,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,2,accept,GN-94G071,1,19.69,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,3,accept,GN-94G071,3,59.15,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,4,accept,GN-94G071,0,0.0,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,5,accept,GN-94G071,1,19.69,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,6,review,,1,19.69,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,7,review,,2,25.81,False
+F058A,58,code,,False,blur,form,tinos,,,GN-94G071,8,review,,8,94.1,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,1,accept,GN-946071,1,19.42,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,2,accept,GN-946071,1,19.74,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,3,accept,GN-946071,3,58.85,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,4,accept,GN-946071,0,0.0,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,5,accept,GN-946071,1,19.74,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,6,accept,GN-946071,1,19.74,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,7,review,,2,25.86,False
+F058B,58,code,,False,blur,form,tinos,,,GN-946071,8,review,,8,97.3,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,1,accept,06/07/1995,1,19.57,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,2,accept,06/07/1995,1,20.0,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,3,accept,06/07/1995,3,59.33,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,4,accept,06/07/1995,0,0.0,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,5,accept,06/07/1995,1,20.0,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,6,accept,06/07/1995,1,20.0,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,7,accept,06/07/1995,2,26.24,False
+F059A,59,date,,False,scan,table,tinos,,,06/07/1995,8,accept,06/07/1995,6,45.01,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,1,accept,05/07/1995,1,19.73,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,2,accept,05/07/1995,1,20.05,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,3,accept,05/07/1995,3,59.48,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,4,accept,05/07/1995,0,0.0,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,5,accept,05/07/1995,1,20.05,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,6,accept,05/07/1995,1,20.05,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,7,accept,05/07/1995,2,26.39,False
+F059B,59,date,,False,scan,table,tinos,,,05/07/1995,8,accept,05/07/1995,6,45.18,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,1,accept,13/06/2004,1,19.98,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,2,accept,13/06/2004,1,19.95,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,3,accept,13/06/2004,3,59.94,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,4,abstain,,0,0.0,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,5,review,,1,19.95,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,6,review,,1,19.95,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,7,review,,1,19.95,False
+F060A,60,date,,False,photo_sim,two_up,tinos,,,13/06/2004,8,review,,1,19.95,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,1,accept,18/06/2004,1,19.8,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,2,accept,18/06/2004,1,19.87,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,3,accept,18/06/2004,3,59.58,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,4,abstain,,0,0.0,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,5,review,,1,19.87,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,6,review,,1,19.87,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,7,review,,1,19.87,False
+F060B,60,date,,False,photo_sim,two_up,tinos,,,18/06/2004,8,review,,1,19.87,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,1,accept,15/12/1986,1,20.8,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,2,accept,15/12/1986,1,19.99,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,3,accept,15/12/1986,3,60.68,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,4,accept,15/12/1986,0,0.0,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,5,accept,15/12/1986,1,19.99,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,6,accept,15/12/1986,1,19.99,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,7,accept,15/12/1986,2,26.19,False
+F061A,61,date,,False,clean,form,carlito,,,15/12/1986,8,accept,15/12/1986,6,44.86,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,1,accept,15/12/1936,1,20.56,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,2,accept,15/12/1936,1,19.89,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,3,accept,15/12/1936,3,60.2,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,4,accept,15/12/1936,0,0.0,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,5,accept,15/12/1936,1,19.89,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,6,accept,15/12/1936,1,19.89,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,7,accept,15/12/1936,2,26.21,False
+F061B,61,date,,False,clean,form,carlito,,,15/12/1936,8,accept,15/12/1936,6,45.02,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,1,accept,08/10/2002,1,20.33,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,2,accept,08/10/2002,1,19.72,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,3,accept,08/10/2002,3,59.57,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,4,accept,08/10/2002,0,0.0,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,5,accept,08/10/2002,1,19.72,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,6,accept,08/10/2002,1,19.72,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,7,accept,08/10/2002,2,26.01,False
+F062A,62,date,,False,small,table,carlito,,,08/10/2002,8,accept,08/10/2002,6,44.99,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,1,accept,09/10/2002,1,19.77,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,2,accept,09/10/2002,1,19.75,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,3,accept,09/10/2002,3,59.15,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,4,accept,09/10/2002,0,0.0,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,5,accept,09/10/2002,1,19.75,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,6,accept,09/10/2002,1,19.75,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,7,accept,09/10/2002,2,26.0,False
+F062B,62,date,,False,small,table,carlito,,,09/10/2002,8,accept,09/10/2002,6,44.97,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,1,accept,Aparna Sule,1,19.83,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,2,accept,Aparna Sule,1,19.96,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,3,accept,Aparna Sule,3,59.49,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,4,abstain,,0,0.0,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,5,review,,1,19.96,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,6,review,,1,19.96,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,7,review,,1,19.96,False
+F063A,63,swap,,False,blur,two_up,carlito,,,Aparna Sule,8,review,,1,19.96,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,1,accept,Mohit Sule,1,19.48,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,2,accept,Mohit Sule,1,19.79,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,3,accept,Mohit Sule,3,59.0,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,4,abstain,,0,0.0,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,5,review,,1,19.79,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,6,review,,1,19.79,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,7,review,,1,19.79,False
+F063B,63,swap,,False,blur,two_up,carlito,,,Mohit Sule,8,review,,1,19.79,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,1,accept,TS-50D962,1,19.55,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,2,accept,TS-50D962,1,19.55,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,3,accept,TS-50D962,3,58.89,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,4,accept,TS-50D962,0,0.0,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,5,accept,TS-50D962,1,19.55,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,6,review,,1,19.55,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,7,accept,TS-50D962,2,25.64,False
+F064A,64,code,,False,scan,form,carlito,,,TS-50D962,8,accept,TS-50D962,6,44.48,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,1,accept,TS-500962,1,19.37,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,2,accept,TS-500962,1,19.64,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,3,accept,TS-500962,3,58.64,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,4,accept,TS-500962,0,0.0,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,5,accept,TS-500962,1,19.64,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,6,accept,TS-500962,1,19.64,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,7,accept,TS-500962,2,25.71,False
+F064B,64,code,,False,scan,form,carlito,,,TS-500962,8,accept,TS-500962,5,39.77,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,1,accept,AP-6S2185,1,19.58,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,2,accept,AP-6S2185,1,19.82,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,3,accept,AP-6S2185,3,59.17,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,4,accept,AP-6S2185,0,0.0,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,5,accept,AP-6S2185,1,19.82,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,6,accept,AP-6S2185,1,19.82,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,7,accept,AP-6S2185,2,26.1,False
+F065A,65,code,,False,photo_sim,table,carlito,,,AP-6S2185,8,accept,AP-6S2185,6,44.89,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,1,accept,AP-652185,1,19.38,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,2,accept,AP-652185,1,19.57,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,3,accept,AP-652185,3,58.4,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,4,accept,AP-652185,0,0.0,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,5,accept,AP-652185,1,19.57,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,6,accept,AP-652185,1,19.57,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,7,accept,AP-652185,2,25.7,False
+F065B,65,code,,False,photo_sim,table,carlito,,,AP-652185,8,accept,AP-652185,6,44.55,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,1,accept,12/08/2003,1,21.93,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,2,accept,12/08/2003,1,19.79,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,3,accept,12/08/2003,3,61.33,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,4,accept,12/08/2003,0,0.0,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,5,accept,12/08/2003,1,19.79,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,6,accept,12/08/2003,1,19.79,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,7,accept,12/08/2003,2,26.07,False
+F066A,66,missing,,False,clean,two_up,courier,,,12/08/2003,8,accept,12/08/2003,6,45.23,False
+F066B,66,missing,,False,clean,two_up,courier,,,,1,accept,15/03/2005,1,21.99,True
+F066B,66,missing,,False,clean,two_up,courier,,,,2,abstain,,1,19.35,False
+F066B,66,missing,,False,clean,two_up,courier,,,,3,review,,3,60.82,False
+F066B,66,missing,,False,clean,two_up,courier,,,,4,abstain,,0,0.0,False
+F066B,66,missing,,False,clean,two_up,courier,,,,5,abstain,,1,19.35,False
+F066B,66,missing,,False,clean,two_up,courier,,,,6,abstain,,1,19.35,False
+F066B,66,missing,,False,clean,two_up,courier,,,,7,abstain,,1,19.35,False
+F066B,66,missing,,False,clean,two_up,courier,,,,8,abstain,,1,19.35,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,1,accept,27/01/1999,1,21.92,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,2,accept,27/01/1999,1,19.64,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,3,accept,27/01/1999,3,61.31,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,4,accept,27/01/1999,0,0.0,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,5,accept,27/01/1999,1,19.64,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,6,accept,27/01/1999,1,19.64,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,7,accept,27/01/1999,2,25.89,False
+F067A,67,date,,False,small,form,courier,,,27/01/1999,8,accept,27/01/1999,6,44.82,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,1,accept,21/01/1999,1,21.15,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,2,accept,21/01/1999,1,19.69,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,3,accept,21/01/1999,3,60.69,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,4,accept,21/01/1999,0,0.0,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,5,accept,21/01/1999,1,19.69,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,6,accept,21/01/1999,1,19.69,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,7,accept,21/01/1999,2,25.97,False
+F067B,67,date,,False,small,form,courier,,,21/01/1999,8,accept,21/01/1999,6,45.01,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,1,accept,04/02/2000,1,19.63,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,2,accept,04/02/2000,1,19.72,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,3,accept,04/02/2000,3,59.04,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,4,accept,04/02/2000,0,0.0,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,5,accept,04/02/2000,1,19.72,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,6,accept,04/02/2000,1,19.72,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,7,accept,04/02/2000,2,25.98,False
+F068A,68,date,,False,blur,table,courier,,,04/02/2000,8,accept,04/02/2000,6,44.75,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,1,accept,01/02/2000,1,19.56,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,2,accept,01/02/2000,1,19.85,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,3,accept,01/02/2000,3,58.9,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,4,accept,01/02/2000,0,0.0,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,5,accept,01/02/2000,1,19.85,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,6,accept,01/02/2000,1,19.85,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,7,accept,01/02/2000,2,26.15,False
+F068B,68,date,,False,blur,table,courier,,,01/02/2000,8,accept,01/02/2000,6,45.01,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,1,accept,Vasudha Wagh,1,19.51,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,2,accept,Vasudha Wagh,1,20.23,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,3,accept,Vasudha Wagh,3,59.52,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,4,accept,Vasudha Wagh,0,0.0,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,5,accept,Vasudha Wagh,1,20.23,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,6,accept,Vasudha Wagh,1,20.23,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,7,review,,2,27.65,False
+F069A,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,8,review,,7,50.93,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,1,accept,Vasudha Wagh,1,19.87,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,2,accept,Vasudha Wagh,1,20.26,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,3,accept,Vasudha Wagh,3,59.88,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,4,accept,Vasudha Wagh,0,0.0,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,5,accept,Vasudha Wagh,1,20.26,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,6,accept,Vasudha Wagh,1,20.26,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,7,review,,2,27.68,False
+F069B,69,decoy,,False,scan,two_up,courier,,,Vasudha Wagh,8,review,,7,50.96,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,1,accept,KV-83B417,1,19.39,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,2,accept,KV-83B417,1,19.69,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,3,accept,KV-83B417,3,58.77,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,4,accept,KV-83B417,0,0.0,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,5,accept,KV-83B417,1,19.69,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,6,accept,KV-83B417,1,19.69,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,7,accept,KV-83B417,2,27.35,False
+F070A,70,code,,False,photo_sim,form,courier,,,KV-83B417,8,review,,6,46.24,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,1,accept,KV-88B417,1,19.48,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,2,accept,KV-88B417,1,19.71,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,3,accept,KV-88B417,3,58.59,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,4,accept,KV-88B417,0,0.0,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,5,accept,KV-88B417,1,19.71,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,6,accept,KV-88B417,1,19.71,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,7,review,,2,27.35,False
+F070B,70,code,,False,photo_sim,form,courier,,,KV-88B417,8,review,,6,46.47,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,1,accept,Bhumika Sood,1,20.13,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,2,accept,Bhumika Sood,1,20.1,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,3,accept,Bhumika Sood,3,59.83,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,4,accept,Bhumika Sood,0,0.0,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,5,accept,Bhumika Sood,1,20.1,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,6,accept,Bhumika Sood,1,20.1,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,7,accept,Bhumika Sood,2,27.45,False
+F071A,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,8,review,,7,50.78,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,1,accept,Bhumika Sood,1,19.68,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,2,accept,Bhumika Sood,1,20.04,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,3,accept,Bhumika Sood,3,59.31,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,4,accept,Bhumika Sood,0,0.0,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,5,accept,Bhumika Sood,1,20.04,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,6,accept,Bhumika Sood,1,20.04,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,7,accept,Bhumika Sood,2,27.39,False
+F071B,71,decoy,,False,clean,table,garamond,,,Bhumika Sood,8,review,,7,50.72,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,1,accept,23/09/2001,1,20.62,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,2,accept,23/09/2001,1,19.71,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,3,accept,23/09/2001,3,59.93,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,4,accept,23/09/2001,0,0.0,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,5,accept,23/09/2001,1,19.71,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,6,accept,23/09/2001,1,19.71,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,7,accept,23/09/2001,2,25.97,False
+F072A,72,date,,False,small,two_up,garamond,,,23/09/2001,8,accept,23/09/2001,6,44.84,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,1,accept,23/09/2007,1,19.72,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,2,accept,23/09/2007,1,19.82,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,3,accept,23/09/2007,3,59.15,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,4,accept,23/09/2007,0,0.0,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,5,accept,23/09/2007,1,19.82,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,6,accept,23/09/2007,1,19.82,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,7,accept,23/09/2007,2,26.12,False
+F072B,72,date,,False,small,two_up,garamond,,,23/09/2007,8,accept,23/09/2007,6,45.0,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,1,accept,26/04/1997,1,19.59,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,2,accept,26/04/1997,1,19.7,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,3,accept,26/04/1997,3,59.27,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,4,accept,26/04/1997,0,0.0,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,5,accept,26/04/1997,1,19.7,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,6,accept,26/04/1997,1,19.7,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,7,review,,2,25.96,False
+F073A,73,missing,,False,blur,form,garamond,,,26/04/1997,8,review,,8,92.32,False
+F073B,73,missing,,False,blur,form,garamond,,,,1,abstain,,1,21.39,False
+F073B,73,missing,,False,blur,form,garamond,,,,2,abstain,,1,19.42,False
+F073B,73,missing,,False,blur,form,garamond,,,,3,abstain,,3,60.28,False
+F073B,73,missing,,False,blur,form,garamond,,,,4,abstain,,0,0.0,False
+F073B,73,missing,,False,blur,form,garamond,,,,5,abstain,,1,19.42,False
+F073B,73,missing,,False,blur,form,garamond,,,,6,abstain,,1,19.42,False
+F073B,73,missing,,False,blur,form,garamond,,,,7,abstain,,1,19.42,False
+F073B,73,missing,,False,blur,form,garamond,,,,8,abstain,,1,19.42,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,1,accept,Dev Pingle,1,19.36,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,2,accept,Dev Pingle,1,19.84,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,3,accept,Dev Pingle,3,58.76,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,4,accept,Dev Pingle,0,0.0,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,5,accept,Dev Pingle,1,19.84,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,6,accept,Dev Pingle,1,19.84,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,7,accept,Dev Pingle,2,24.63,False
+F074A,74,swap,,False,scan,table,garamond,,,Dev Pingle,8,review,,6,43.28,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,1,accept,Rohini Pingle,1,19.38,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,2,accept,Rohini Pingle,1,20.13,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,3,accept,Rohini Pingle,3,59.17,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,4,accept,Rohini Pingle,0,0.0,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,5,accept,Rohini Pingle,1,20.13,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,6,accept,Rohini Pingle,1,20.13,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,7,accept,Rohini Pingle,2,26.33,False
+F074B,74,swap,,False,scan,table,garamond,,,Rohini Pingle,8,accept,Rohini Pingle,7,49.8,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,1,accept,Leena Mathur,1,19.7,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,2,accept,Leena Mathur,1,20.01,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,3,accept,Leena Mathur,3,59.35,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,4,abstain,,0,0.0,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,5,review,,1,20.01,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,6,review,,1,20.01,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,7,review,,1,20.01,False
+F075A,75,missing,,False,photo_sim,two_up,garamond,,,Leena Mathur,8,review,,1,20.01,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,1,accept,Raghav Nanda,1,20.41,True
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,2,abstain,,1,19.71,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,3,review,,3,59.63,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,4,abstain,,0,0.0,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,5,abstain,,1,19.71,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,6,abstain,,1,19.71,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,7,abstain,,1,19.71,False
+F075B,75,missing,,False,photo_sim,two_up,garamond,,,,8,abstain,,1,19.71,False

@@ -1,0 +1,4957 @@
+[
+ {
+  "page_id": "381",
+  "image": "images/381.png",
+  "ocr_ans": "vith",
+  "origin_ans": "with",
+  "bbox": [
+   49,
+   473,
+   89,
+   493
+  ],
+  "page": "with",
+  "location": "found",
+  "box": [
+   24,
+   363,
+   45,
+   379
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "with",
+  "ocr": "vith",
+  "ocr_score": null,
+  "second": "vith",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "vit",
+   "ith",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "with",
+   "exact": "with",
+   "again": "with"
+  }
+ },
+ {
+  "page_id": "128",
+  "image": "images/128.png",
+  "ocr_ans": "Bafore",
+  "origin_ans": "Before",
+  "bbox": [
+   228,
+   766,
+   286,
+   782
+  ],
+  "page": "Before",
+  "location": "found",
+  "box": [
+   127,
+   625,
+   160,
+   639
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 Before 1",
+  "ocr": "Bafore 1",
+  "ocr_score": null,
+  "second": "Before",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1 Ba",
+   "Bafe",
+   "3afore",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Before",
+   "exact": "Before",
+   "again": "Before"
+  }
+ },
+ {
+  "page_id": "089",
+  "image": "images/089.png",
+  "ocr_ans": "oxperiments.",
+  "origin_ans": "experiments.",
+  "bbox": [
+   674,
+   435,
+   778,
+   452
+  ],
+  "page": "experiments",
+  "location": "found",
+  "box": [
+   432,
+   387,
+   499,
+   403
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "experiments",
+  "ocr": "oxperiments",
+  "ocr_score": null,
+  "second": "oxperiments",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "3",
+   "oxp",
+   "peri",
+   "2rin",
+   "mei",
+   "ents",
+   "nts"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "experiments",
+   "exact": "experiments",
+   "again": "experiments"
+  }
+ },
+ {
+  "page_id": "401",
+  "image": "images/401.png",
+  "ocr_ans": "unchangcd",
+  "origin_ans": "unchanged",
+  "bbox": [
+   789,
+   944,
+   887,
+   963
+  ],
+  "page": "unchanged",
+  "location": "found",
+  "box": [
+   441,
+   761,
+   497,
+   777
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 unchanged",
+  "ocr": "1 unchanged",
+  "ocr_score": null,
+  "second": "unchanged",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "unc",
+   "ich",
+   "har",
+   "ang",
+   "1gc",
+   "cd"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "unchanged",
+   "exact": "unchanged",
+   "again": "unchanged"
+  }
+ },
+ {
+  "page_id": "067",
+  "image": "images/067.png",
+  "ocr_ans": "mcbility",
+  "origin_ans": "mobility",
+  "bbox": [
+   482,
+   51,
+   566,
+   70
+  ],
+  "page": "mcbility",
+  "location": "found",
+  "box": [
+   285,
+   39,
+   335,
+   54
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "mability",
+  "ocr": "mcbility",
+  "ocr_score": null,
+  "second": "mobility",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "mct",
+   "cbi",
+   "bili",
+   "lit",
+   "ity"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "mability",
+   "exact": "mcbility",
+   "again": "mability"
+  }
+ },
+ {
+  "page_id": "283",
+  "image": "images/283.png",
+  "ocr_ans": "datasot.",
+  "origin_ans": "dataset.",
+  "bbox": [
+   740,
+   368,
+   811,
+   386
+  ],
+  "page": "datasot",
+  "location": "found",
+  "box": [
+   410,
+   302,
+   450,
+   317
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "| 'datasot",
+  "ocr": "I datasot",
+  "ocr_score": null,
+  "second": "| datasot",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "|",
+   "datasc",
+   "ataso",
+   "asot"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "datasot",
+   "exact": "datasot",
+   "again": "datasot"
+  }
+ },
+ {
+  "page_id": "119",
+  "image": "images/119.png",
+  "ocr_ans": "crvcial",
+  "origin_ans": "crucial",
+  "bbox": [
+   137,
+   945,
+   198,
+   969
+  ],
+  "page": "crvcial",
+  "location": "found",
+  "box": [
+   100,
+   844,
+   146,
+   866
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "crvcial",
+  "ocr": "crvcial",
+  "ocr_score": null,
+  "second": "crvcial",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "crvc",
+   "vcia",
+   "cial"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "crvcial",
+   "exact": "crvcial",
+   "again": "crvcial"
+  }
+ },
+ {
+  "page_id": "135",
+  "image": "images/135.png",
+  "ocr_ans": "Charecteristics",
+  "origin_ans": "Characteristics",
+  "bbox": [
+   259,
+   25,
+   395,
+   48
+  ],
+  "page": "Characteristics",
+  "location": "found",
+  "box": [
+   165,
+   19,
+   252,
+   38
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 Characteristics",
+  "ocr": "I Charecteristies",
+  "ocr_score": null,
+  "second": "| Charecteristics",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "Char",
+   "arecte",
+   "ecteris",
+   "risti",
+   "istics",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Characteristics",
+   "exact": "Characteristics",
+   "again": "Characteristics"
+  }
+ },
+ {
+  "page_id": "402",
+  "image": "images/402.png",
+  "ocr_ans": "detailcd",
+  "origin_ans": "detailed",
+  "bbox": [
+   278,
+   949,
+   352,
+   967
+  ],
+  "page": "detailcd",
+  "location": "found",
+  "box": [
+   169,
+   707,
+   214,
+   720
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "detailcd",
+  "ocr": "detailcd",
+  "ocr_score": null,
+  "second": "detailed",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "data",
+   "tail",
+   "ilcd"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "detailcd",
+   "exact": "detailcd",
+   "again": "detailcd"
+  }
+ },
+ {
+  "page_id": "102",
+  "image": "images/102.png",
+  "ocr_ans": "oniy",
+  "origin_ans": "only",
+  "bbox": [
+   518,
+   924,
+   556,
+   940
+  ],
+  "page": "only",
+  "location": "found",
+  "box": [
+   348,
+   813,
+   374,
+   827
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "only",
+  "ocr": "oniy",
+  "ocr_score": null,
+  "second": "oniy",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "oni",
+   "niy"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "only",
+   "exact": "only",
+   "again": "only"
+  }
+ },
+ {
+  "page_id": "438",
+  "image": "images/438.png",
+  "ocr_ans": "curwes",
+  "origin_ans": "curves",
+  "bbox": [
+   355,
+   522,
+   413,
+   535
+  ],
+  "page": "curves",
+  "location": "found",
+  "box": [
+   226,
+   465,
+   264,
+   477
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "curves",
+  "ocr": "curwes",
+  "ocr_score": null,
+  "second": "curwes",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "curv",
+   "TW",
+   "ves"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "curves",
+   "exact": "curves",
+   "again": "curves"
+  }
+ },
+ {
+  "page_id": "284",
+  "image": "images/284.png",
+  "ocr_ans": "Eurcpean",
+  "origin_ans": "European",
+  "bbox": [
+   404,
+   833,
+   510,
+   858
+  ],
+  "page": "Eurpean",
+  "location": "found",
+  "box": [
+   231,
+   687,
+   292,
+   708
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "European",
+  "ocr": "Eurcpean",
+  "ocr_score": null,
+  "second": "Eurcpean",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "Eurcp",
+   "rcpear",
+   "pean"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "European",
+   "exact": "Eurpean",
+   "again": "European"
+  }
+ },
+ {
+  "page_id": "125",
+  "image": "images/125.png",
+  "ocr_ans": "hybtid",
+  "origin_ans": "hybrid",
+  "bbox": [
+   143,
+   379,
+   191,
+   395
+  ],
+  "page": "hybtid",
+  "location": "found",
+  "box": [
+   97,
+   325,
+   130,
+   339
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "hybtid",
+  "ocr": "hybtid",
+  "ocr_score": null,
+  "second": "hybtid",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "hybti",
+   "btid"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "hybtid",
+   "exact": "hybtid",
+   "again": "hybtid"
+  }
+ },
+ {
+  "page_id": "111",
+  "image": "images/111.png",
+  "ocr_ans": "digitiscr",
+  "origin_ans": "digitiser",
+  "bbox": [
+   731,
+   614,
+   818,
+   637
+  ],
+  "page": "digitiscr",
+  "location": "found",
+  "box": [
+   434,
+   506,
+   487,
+   526
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "- digitiscr",
+  "ocr": "- digitiiscr",
+  "ocr_score": null,
+  "second": "- digitiscr",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   null,
+   "dig",
+   "igi",
+   "giti",
+   "tis",
+   "SC",
+   "CR",
+   "x"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "digitiscr",
+   "exact": "digitiscr",
+   "again": "digitiscr"
+  }
+ },
+ {
+  "page_id": "477",
+  "image": "images/477.png",
+  "ocr_ans": "ccrrection",
+  "origin_ans": "corrction",
+  "bbox": [
+   229,
+   534,
+   338,
+   548
+  ],
+  "page": "ccrection",
+  "location": "found",
+  "box": [
+   119,
+   414,
+   177,
+   425
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "ccrection",
+  "ocr": "ccrrection",
+  "ocr_score": null,
+  "second": "ccrrection",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   null,
+   "cc",
+   "cr",
+   "10",
+   "re",
+   "ect",
+   "ctic",
+   "101",
+   "11",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "ccrection",
+   "exact": "ccrection",
+   "again": "ccrection"
+  }
+ },
+ {
+  "page_id": "302",
+  "image": "images/302.png",
+  "ocr_ans": "optimizad",
+  "origin_ans": "optimized",
+  "bbox": [
+   570,
+   550,
+   647,
+   568
+  ],
+  "page": "optimizad",
+  "location": "found",
+  "box": [
+   369,
+   462,
+   420,
+   478
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "optimizad",
+  "ocr": "optimizad",
+  "ocr_score": null,
+  "second": "optimized",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "2",
+   "op",
+   "pti",
+   "tim",
+   "miz",
+   "izac",
+   "zad",
+   "1 1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "optimizad",
+   "exact": "optimizad",
+   "again": "optimizad"
+  }
+ },
+ {
+  "page_id": "085",
+  "image": "images/085.png",
+  "ocr_ans": "algcrithm",
+  "origin_ans": "algorithm",
+  "bbox": [
+   345,
+   869,
+   432,
+   895
+  ],
+  "page": "algorithm",
+  "location": "found",
+  "box": [
+   253,
+   776,
+   318,
+   800
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 algrithm",
+  "ocr": "1 algcrithm",
+  "ocr_score": null,
+  "second": "valgcrithm",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "algcri",
+   "crith",
+   "thm",
+   "hm"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "algorithm",
+   "exact": "algorithm",
+   "again": "algorithm"
+  }
+ },
+ {
+  "page_id": "115",
+  "image": "images/115.png",
+  "ocr_ans": "startlng",
+  "origin_ans": "starting",
+  "bbox": [
+   268,
+   607,
+   338,
+   630
+  ],
+  "page": "startlng",
+  "location": "found",
+  "box": [
+   196,
+   542,
+   248,
+   563
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "startlng",
+  "ocr": "starlig",
+  "ocr_score": null,
+  "second": "startIng",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "7",
+   "sta",
+   "art",
+   "rtli",
+   "ln",
+   "1g"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "startng",
+   "exact": "startlng",
+   "again": "startlng"
+  }
+ },
+ {
+  "page_id": "403",
+  "image": "images/403.png",
+  "ocr_ans": "anisotropie",
+  "origin_ans": "anisotropic",
+  "bbox": [
+   125,
+   683,
+   214,
+   705
+  ],
+  "page": "anisotropie",
+  "location": "found",
+  "box": [
+   77,
+   585,
+   133,
+   604
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "anisotropie f",
+  "ocr": "anisotropie 1",
+  "ocr_score": null,
+  "second": "anisotropie 1",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "an",
+   "nis",
+   "iso",
+   "%ot1",
+   "tro",
+   "op",
+   "pie",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "anisotropie",
+   "exact": "anisotropie",
+   "again": "anisotropie"
+  }
+ },
+ {
+  "page_id": "433",
+  "image": "images/433.png",
+  "ocr_ans": "robost,",
+  "origin_ans": "robust,",
+  "bbox": [
+   349,
+   857,
+   408,
+   879
+  ],
+  "page": "robost",
+  "location": "found",
+  "box": [
+   220,
+   767,
+   258,
+   787
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "robust",
+  "ocr": "robost",
+  "ocr_score": null,
+  "second": "robost",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "3",
+   "robo",
+   "ost",
+   "ost"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "robust",
+   "exact": "robost",
+   "again": "robust"
+  }
+ },
+ {
+  "page_id": "498",
+  "image": "images/498.png",
+  "ocr_ans": "expeoted",
+  "origin_ans": "expected",
+  "bbox": [
+   139,
+   932,
+   218,
+   953
+  ],
+  "page": "expected",
+  "location": "found",
+  "box": [
+   102,
+   833,
+   160,
+   852
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "expected",
+  "ocr": "expeoted",
+  "ocr_score": null,
+  "second": "expeoted",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "exp",
+   "peo",
+   "ote",
+   "oted",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "expected",
+   "exact": "expected",
+   "again": "expected"
+  }
+ },
+ {
+  "page_id": "398",
+  "image": "images/398.png",
+  "ocr_ans": "fcatures.",
+  "origin_ans": "features.",
+  "bbox": [
+   81,
+   953,
+   169,
+   978
+  ],
+  "page": "features",
+  "location": "found",
+  "box": [
+   49,
+   689,
+   104,
+   707
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "features",
+  "ocr": "fcatures",
+  "ocr_score": null,
+  "second": "features",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "fcatur",
+   "ures"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "features",
+   "exact": "features",
+   "again": "features"
+  }
+ },
+ {
+  "page_id": "304",
+  "image": "images/304.png",
+  "ocr_ans": "featuras",
+  "origin_ans": "features",
+  "bbox": [
+   590,
+   506,
+   649,
+   522
+  ],
+  "page": "features",
+  "location": "found",
+  "box": [
+   387,
+   425,
+   426,
+   439
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "featuras",
+  "ocr": "featuras",
+  "ocr_score": null,
+  "second": "> featuras",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "2 featu",
+   "-features- features",
+   "— uras"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is features",
+   "exact": "features",
+   "again": "features"
+  }
+ },
+ {
+  "page_id": "340",
+  "image": "images/340.png",
+  "ocr_ans": "autocorrclation",
+  "origin_ans": "autocorrelation",
+  "bbox": [
+   363,
+   688,
+   521,
+   705
+  ],
+  "page": "autocorrelation",
+  "location": "found",
+  "box": [
+   194,
+   574,
+   279,
+   589
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "autocorrelation",
+  "ocr": "autocorrrcllation",
+  "ocr_score": null,
+  "second": "* autocorrclation",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "au",
+   "utc",
+   "tox",
+   "202",
+   "cor",
+   "error",
+   "rcl",
+   "2la",
+   "ati",
+   "tio",
+   "on"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "autocorrelation",
+   "exact": "autocorrelation",
+   "again": "autocorrelation"
+  }
+ },
+ {
+  "page_id": "218",
+  "image": "images/218.png",
+  "ocr_ans": "mimimized.",
+  "origin_ans": "minimized.",
+  "bbox": [
+   694,
+   629,
+   794,
+   653
+  ],
+  "page": "mimimized",
+  "location": "found",
+  "box": [
+   531,
+   464,
+   608,
+   482
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "minimized",
+  "ocr": "mimimized",
+  "ocr_score": null,
+  "second": "mimimized",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "5",
+   "min",
+   "imi",
+   "im",
+   "miz",
+   "ized",
+   "zed"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "minimized",
+   "exact": "mimimized",
+   "again": "mimimized"
+  }
+ },
+ {
+  "page_id": "295",
+  "image": "images/295.png",
+  "ocr_ans": "Thamks",
+  "origin_ans": "Thanks",
+  "bbox": [
+   68,
+   72,
+   158,
+   94
+  ],
+  "page": "Thamks",
+  "location": "found",
+  "box": [
+   34,
+   55,
+   79,
+   73
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Thamks t",
+  "ocr": "Thamks t",
+  "ocr_score": null,
+  "second": "Thamks t",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "Tham",
+   "iamks",
+   "t"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Thamks",
+   "exact": "Thamks",
+   "again": "Thamks"
+  }
+ },
+ {
+  "page_id": "213",
+  "image": "images/213.png",
+  "ocr_ans": "cutperformance.",
+  "origin_ans": "outperformance.",
+  "bbox": [
+   276,
+   494,
+   441,
+   513
+  ],
+  "page": "cutperformance",
+  "location": "found",
+  "box": [
+   161,
+   399,
+   258,
+   415
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "cutperformance",
+  "ocr": "cutperformace",
+  "ocr_score": null,
+  "second": "cutperformance",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   null,
+   "— cu",
+   "utj",
+   "tpc",
+   "per",
+   "erfe",
+   "for",
+   "DRN",
+   "ma",
+   "1a1",
+   "and",
+   "1C6",
+   "ce"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "cutperformance",
+   "exact": "cutperformance",
+   "again": "cutperformance"
+  }
+ },
+ {
+  "page_id": "485",
+  "image": "images/485.png",
+  "ocr_ans": "fcllowing",
+  "origin_ans": "following",
+  "bbox": [
+   79,
+   197,
+   171,
+   220
+  ],
+  "page": "following",
+  "location": "found",
+  "box": [
+   40,
+   151,
+   88,
+   169
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "following 1",
+  "ocr": "I fllowing 1",
+  "ocr_score": null,
+  "second": "fcllowing |",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "3",
+   "fcllc",
+   "low",
+   "own",
+   "wing",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is following",
+   "exact": "following",
+   "again": "following"
+  }
+ },
+ {
+  "page_id": "297",
+  "image": "images/297.png",
+  "ocr_ans": "emough",
+  "origin_ans": "enough",
+  "bbox": [
+   127,
+   77,
+   205,
+   93
+  ],
+  "page": "enough",
+  "location": "found",
+  "box": [
+   65,
+   59,
+   105,
+   72
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "emough",
+  "ocr": "i emough",
+  "ocr_score": null,
+  "second": "semough",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "en",
+   "moi",
+   "noug",
+   "ugh",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "enough",
+   "exact": "enough",
+   "again": "enough"
+  }
+ },
+ {
+  "page_id": "160",
+  "image": "images/160.png",
+  "ocr_ans": "tieatment",
+  "origin_ans": "treatment",
+  "bbox": [
+   164,
+   386,
+   240,
+   401
+  ],
+  "page": "tieatment",
+  "location": "found",
+  "box": [
+   107,
+   319,
+   158,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "tieatment",
+  "ocr": "tieatment 1",
+  "ocr_score": null,
+  "second": "tieatment1",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "2",
+   "tieat",
+   "atn",
+   "me",
+   "ent",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "tieatment",
+   "exact": "tieatment",
+   "again": "tieatment"
+  }
+ },
+ {
+  "page_id": "361",
+  "image": "images/361.png",
+  "ocr_ans": "ccmprehension",
+  "origin_ans": "comprehension",
+  "bbox": [
+   226,
+   465,
+   364,
+   483
+  ],
+  "page": "ccmprehension",
+  "location": "found",
+  "box": [
+   132,
+   354,
+   213,
+   368
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "ccmprehension",
+  "ocr": "cmprehension",
+  "ocr_score": null,
+  "second": "ccmprehension",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "ccm",
+   "mpr",
+   "prel",
+   "eh",
+   "nens",
+   "nsion"
+  ],
+  "misfits": [
+   2,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "ccmprehension",
+   "exact": "ccmprehension",
+   "again": "ccmprehension"
+  }
+ },
+ {
+  "page_id": "191",
+  "image": "images/191.png",
+  "ocr_ans": "freedon",
+  "origin_ans": "freedom",
+  "bbox": [
+   438,
+   233,
+   504,
+   253
+  ],
+  "page": "freedom",
+  "location": "found",
+  "box": [
+   274,
+   207,
+   316,
+   226
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "freedom",
+  "ocr": "fredonl",
+  "ocr_score": null,
+  "second": "2 freedon|",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "free",
+   "eedi",
+   "lon",
+   "on"
+  ],
+  "misfits": [
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "freedon",
+   "exact": "freedom",
+   "again": "freedom"
+  }
+ },
+ {
+  "page_id": "271",
+  "image": "images/271.png",
+  "ocr_ans": "eptimum.",
+  "origin_ans": "optimum.",
+  "bbox": [
+   778,
+   965,
+   853,
+   986
+  ],
+  "page": "epitimum",
+  "location": "found",
+  "box": [
+   528,
+   836,
+   579,
+   855
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "eptimum",
+  "ocr": "eptimum",
+  "ocr_score": null,
+  "second": "eptimum",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "eptin",
+   "imum"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "epitimum",
+   "exact": "epitimum",
+   "again": "epitimum"
+  }
+ },
+ {
+  "page_id": "195",
+  "image": "images/195.png",
+  "ocr_ans": "aweraged",
+  "origin_ans": "averaged",
+  "bbox": [
+   691,
+   657,
+   768,
+   675
+  ],
+  "page": "averaged",
+  "location": "found",
+  "box": [
+   439,
+   585,
+   488,
+   601
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "averaged",
+  "ocr": "aweraged",
+  "ocr_score": null,
+  "second": "aweraged",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "awer",
+   "werage",
+   "raged"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "averaged",
+   "exact": "averaged",
+   "again": "averaged"
+  }
+ },
+ {
+  "page_id": "235",
+  "image": "images/235.png",
+  "ocr_ans": "diagrans",
+  "origin_ans": "diagrams",
+  "bbox": [
+   281,
+   195,
+   347,
+   209
+  ],
+  "page": "diagrams",
+  "location": "found",
+  "box": [
+   190,
+   165,
+   235,
+   178
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "diagrams",
+  "ocr": "i diagrans",
+  "ocr_score": null,
+  "second": "\\diagrans",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "1 dia",
+   "iagrans",
+   "- ... agrans"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "diagrams",
+   "exact": "diagrams",
+   "again": "diagrams"
+  }
+ },
+ {
+  "page_id": "038",
+  "image": "images/038.png",
+  "ocr_ans": "thcy",
+  "origin_ans": "they",
+  "bbox": [
+   56,
+   562,
+   101,
+   583
+  ],
+  "page": "thcy",
+  "location": "found",
+  "box": [
+   35,
+   452,
+   65,
+   469
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "they",
+  "ocr": "thcy",
+  "ocr_score": null,
+  "second": "they",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "thc",
+   "hcy"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "thcy",
+   "exact": "thcy",
+   "again": "thcy"
+  }
+ },
+ {
+  "page_id": "337",
+  "image": "images/337.png",
+  "ocr_ans": "examplcs",
+  "origin_ans": "examples",
+  "bbox": [
+   860,
+   744,
+   924,
+   761
+  ],
+  "page": "examples",
+  "location": "found",
+  "box": [
+   566,
+   617,
+   609,
+   632
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "examples",
+  "ocr": "examples",
+  "ocr_score": null,
+  "second": "=",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "example",
+   "examples",
+   "mple",
+   "§"
+  ],
+  "misfits": [
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "examples",
+   "exact": "examples",
+   "again": "examples"
+  }
+ },
+ {
+  "page_id": "224",
+  "image": "images/224.png",
+  "ocr_ans": "sanple.",
+  "origin_ans": "sample.",
+  "bbox": [
+   153,
+   909,
+   223,
+   934
+  ],
+  "page": "sample",
+  "location": "found",
+  "box": [
+   94,
+   737,
+   138,
+   757
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 sample",
+  "ocr": "i sanple",
+  "ocr_score": null,
+  "second": "1 sanple",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "1 samp",
+   "sample",
+   "iple"
+  ],
+  "misfits": [
+   0,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "sample",
+   "exact": "sample",
+   "again": "sample"
+  }
+ },
+ {
+  "page_id": "478",
+  "image": "images/478.png",
+  "ocr_ans": "damand",
+  "origin_ans": "demand",
+  "bbox": [
+   309,
+   491,
+   390,
+   511
+  ],
+  "page": "demand",
+  "location": "found",
+  "box": [
+   175,
+   377,
+   221,
+   393
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "damand",
+  "ocr": "damand",
+  "ocr_score": null,
+  "second": "damand",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "7",
+   "da",
+   "an",
+   "m",
+   "1a1",
+   "3116",
+   "1d",
+   "d"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "demand",
+   "exact": "demand",
+   "again": "demand"
+  }
+ },
+ {
+  "page_id": "105",
+  "image": "images/105.png",
+  "ocr_ans": "ewaluate",
+  "origin_ans": "evaluate",
+  "bbox": [
+   157,
+   699,
+   228,
+   712
+  ],
+  "page": "ewaluate",
+  "location": "found",
+  "box": [
+   95,
+   591,
+   139,
+   602
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "evaluate",
+  "ocr": "ewaluate",
+  "ocr_score": null,
+  "second": "ewaluate",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "ewa",
+   "valu",
+   "luate"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is ewaluate",
+   "exact": "ewaluate",
+   "again": "ewaluate"
+  }
+ },
+ {
+  "page_id": "430",
+  "image": "images/430.png",
+  "ocr_ans": "Probabllity",
+  "origin_ans": "Probability",
+  "bbox": [
+   187,
+   544,
+   274,
+   560
+  ],
+  "page": "Probability",
+  "location": "found",
+  "box": [
+   117,
+   482,
+   173,
+   497
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Probability",
+  "ocr": "Probabllity",
+  "ocr_score": null,
+  "second": "Probabllity",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "Proc",
+   "rol",
+   "obj",
+   "oat",
+   "abl",
+   "lli",
+   "lity",
+   "ity",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Probability",
+   "exact": "Probability",
+   "again": "Probability"
+  }
+ },
+ {
+  "page_id": "273",
+  "image": "images/273.png",
+  "ocr_ans": "seloction",
+  "origin_ans": "selection",
+  "bbox": [
+   291,
+   790,
+   376,
+   805
+  ],
+  "page": "selection",
+  "location": "found",
+  "box": [
+   158,
+   645,
+   205,
+   658
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "r selection",
+  "ocr": "r eloction",
+  "ocr_score": null,
+  "second": "seloction",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "sel",
+   "210",
+   "oct",
+   "ctic",
+   "ion",
+   "on"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "selection",
+   "exact": "selection",
+   "again": "selection"
+  }
+ },
+ {
+  "page_id": "171",
+  "image": "images/171.png",
+  "ocr_ans": "lmplementation",
+  "origin_ans": "Implementation",
+  "bbox": [
+   99,
+   443,
+   251,
+   463
+  ],
+  "page": "Implementation",
+  "location": "found",
+  "box": [
+   64,
+   352,
+   163,
+   369
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Implementation",
+  "ocr": "Implementation",
+  "ocr_score": null,
+  "second": "Implementation",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "imple",
+   "pleme",
+   "menta",
+   "ntatio",
+   "ation"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Implementation",
+   "exact": "Implementation",
+   "again": "Implementation"
+  }
+ },
+ {
+  "page_id": "370",
+  "image": "images/370.png",
+  "ocr_ans": "sinilarity",
+  "origin_ans": "similarity",
+  "bbox": [
+   255,
+   616,
+   332,
+   636
+  ],
+  "page": "similarity",
+  "location": "found",
+  "box": [
+   179,
+   523,
+   233,
+   541
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "similarity",
+  "ocr": "sinilarrity",
+  "ocr_score": null,
+  "second": "sinilarity H",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "sin",
+   "nil",
+   "- ilar",
+   "arit",
+   "ity",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "similarity",
+   "exact": "similarity",
+   "again": "similarity"
+  }
+ },
+ {
+  "page_id": "082",
+  "image": "images/082.png",
+  "ocr_ans": "diffusicn",
+  "origin_ans": "diffusion",
+  "bbox": [
+   67,
+   678,
+   154,
+   696
+  ],
+  "page": "diffuscin",
+  "location": "found",
+  "box": [
+   41,
+   551,
+   95,
+   567
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "diffusicn",
+  "ocr": "diffussicn",
+  "ocr_score": null,
+  "second": "diffusien",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "diffus",
+   "ffusic",
+   "1s1cn"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "diffuscin",
+   "exact": "diffuscin",
+   "again": "diffuscin"
+  }
+ },
+ {
+  "page_id": "494",
+  "image": "images/494.png",
+  "ocr_ans": "Tetal",
+  "origin_ans": "Total",
+  "bbox": [
+   493,
+   711,
+   538,
+   727
+  ],
+  "page": "Tetal",
+  "location": "found",
+  "box": [
+   298,
+   600,
+   326,
+   614
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "e Tetal",
+  "ocr": "Tetal",
+  "ocr_score": null,
+  "second": "2 Tetal |",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "2",
+   "Tel",
+   "eta",
+   "al",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Tetal",
+   "exact": "Tetal",
+   "again": "Tetal"
+  }
+ },
+ {
+  "page_id": "015",
+  "image": "images/015.png",
+  "ocr_ans": "inscripticns",
+  "origin_ans": "inscriptions",
+  "bbox": [
+   669,
+   942,
+   780,
+   964
+  ],
+  "page": "inscripticns",
+  "location": "found",
+  "box": [
+   387,
+   710,
+   452,
+   727
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "inscripticns",
+  "ocr": "inscripicns",
+  "ocr_score": null,
+  "second": "inscripticns",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "insc",
+   "scrt",
+   "ript",
+   "ptic",
+   "icns"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "inscriptions",
+   "exact": "inscripticns",
+   "again": "inscriptions"
+  }
+ },
+ {
+  "page_id": "214",
+  "image": "images/214.png",
+  "ocr_ans": "bascline.",
+  "origin_ans": "baseline.",
+  "bbox": [
+   598,
+   941,
+   684,
+   967
+  ],
+  "page": "baseline",
+  "location": "found",
+  "box": [
+   358,
+   725,
+   410,
+   746
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "baseline",
+  "ocr": "bascline",
+  "ocr_score": null,
+  "second": "baseline",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "b",
+   "ba",
+   "as",
+   "SC",
+   "cl",
+   "lin",
+   "ne",
+   "e",
+   "1. M 2. D of"
+  ],
+  "misfits": [
+   3,
+   4,
+   8
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "baseline",
+   "exact": "baseline",
+   "again": "baseline"
+  }
+ },
+ {
+  "page_id": "123",
+  "image": "images/123.png",
+  "ocr_ans": "camparative",
+  "origin_ans": "comparative",
+  "bbox": [
+   130,
+   344,
+   218,
+   360
+  ],
+  "page": "camparative",
+  "location": "found",
+  "box": [
+   88,
+   291,
+   148,
+   305
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "comparative",
+  "ocr": "camparattive",
+  "ocr_score": null,
+  "second": "camparative",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   null,
+   "cam",
+   "mp",
+   "par",
+   "arat",
+   "ativ",
+   "tive",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is camparative",
+   "exact": "camparative",
+   "again": "camparative"
+  }
+ },
+ {
+  "page_id": "311",
+  "image": "images/311.png",
+  "ocr_ans": "judgc",
+  "origin_ans": "judge",
+  "bbox": [
+   637,
+   815,
+   682,
+   836
+  ],
+  "page": "judge",
+  "location": "found",
+  "box": [
+   486,
+   704,
+   521,
+   722
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "| judgc",
+  "ocr": "I judgc",
+  "ocr_score": null,
+  "second": "| judge",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "jud",
+   "udgc"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "judge",
+   "exact": "judge",
+   "again": "judge"
+  }
+ },
+ {
+  "page_id": "310",
+  "image": "images/310.png",
+  "ocr_ans": "accelaration",
+  "origin_ans": "acceleration",
+  "bbox": [
+   40,
+   619,
+   127,
+   632
+  ],
+  "page": "acceleration",
+  "location": "found",
+  "box": [
+   26,
+   526,
+   86,
+   537
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "acceleration",
+  "ocr": "accelaation 1",
+  "ocr_score": null,
+  "second": "accelaration 1",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "ace",
+   "cela",
+   "lara",
+   "rati",
+   "tion",
+   "ion",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "acceleration",
+   "exact": "acceleration",
+   "again": "acceleration"
+  }
+ },
+ {
+  "page_id": "428",
+  "image": "images/428.png",
+  "ocr_ans": "betveen",
+  "origin_ans": "between",
+  "bbox": [
+   481,
+   536,
+   541,
+   550
+  ],
+  "page": "between",
+  "location": "found",
+  "box": [
+   305,
+   478,
+   344,
+   491
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "t between",
+  "ocr": "t betveen",
+  "ocr_score": null,
+  "second": "t betveen",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "between",
+   "tween"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "between",
+   "exact": "between",
+   "again": "between"
+  }
+ },
+ {
+  "page_id": "301",
+  "image": "images/301.png",
+  "ocr_ans": "Efacac,",
+  "origin_ans": "Efacec,",
+  "bbox": [
+   112,
+   537,
+   187,
+   562
+  ],
+  "page": "Efacac",
+  "location": "found",
+  "box": [
+   69,
+   438,
+   116,
+   459
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Efacac",
+  "ocr": "Efacac",
+  "ocr_score": null,
+  "second": "Efacac",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "Efacac",
+   "cac"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Efacac",
+   "exact": "Efacac",
+   "again": "Efacac"
+  }
+ },
+ {
+  "page_id": "350",
+  "image": "images/350.png",
+  "ocr_ans": "resecrch",
+  "origin_ans": "research",
+  "bbox": [
+   696,
+   128,
+   768,
+   144
+  ],
+  "page": "reseerch",
+  "location": "found",
+  "box": [
+   417,
+   96,
+   461,
+   109
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "resecrch",
+  "ocr": "resecrch",
+  "ocr_score": null,
+  "second": "*resecrch",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   null,
+   "res",
+   "2sec",
+   "ecr",
+   "circ",
+   "ch",
+   "ch"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "research",
+   "exact": "reseerch",
+   "again": "reseerch"
+  }
+ },
+ {
+  "page_id": "137",
+  "image": "images/137.png",
+  "ocr_ans": "evaluotion",
+  "origin_ans": "evaluation",
+  "bbox": [
+   207,
+   446,
+   298,
+   461
+  ],
+  "page": "evaluation",
+  "location": "found",
+  "box": [
+   128,
+   399,
+   184,
+   413
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 evaluation 1",
+  "ocr": "l evaluotion 1",
+  "ocr_score": null,
+  "second": "levaluotion 1",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "eval",
+   "aluo",
+   "uotio",
+   "tion",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "evaluation",
+   "exact": "evaluation",
+   "again": "evaluation"
+  }
+ },
+ {
+  "page_id": "210",
+  "image": "images/210.png",
+  "ocr_ans": "dopth.",
+  "origin_ans": "depth.",
+  "bbox": [
+   193,
+   606,
+   244,
+   622
+  ],
+  "page": "depth",
+  "location": "found",
+  "box": [
+   122,
+   485,
+   155,
+   498
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 dopth",
+  "ocr": "dopth",
+  "ocr_score": null,
+  "second": "t dopth",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "dopt",
+   "opt",
+   "pth"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "depth",
+   "exact": "depth",
+   "again": "depth"
+  }
+ },
+ {
+  "page_id": "299",
+  "image": "images/299.png",
+  "ocr_ans": "requiremants",
+  "origin_ans": "requirements",
+  "bbox": [
+   528,
+   63,
+   627,
+   78
+  ],
+  "page": "requirments",
+  "location": "found",
+  "box": [
+   311,
+   50,
+   370,
+   62
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "requirements",
+  "ocr": "requiremants",
+  "ocr_score": null,
+  "second": "requiremants",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "requi",
+   "uiren",
+   "reman",
+   "iants"
+  ],
+  "misfits": [
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is requirements",
+   "exact": "requirments",
+   "again": "requirements"
+  }
+ },
+ {
+  "page_id": "288",
+  "image": "images/288.png",
+  "ocr_ans": "trarslation",
+  "origin_ans": "translation",
+  "bbox": [
+   596,
+   490,
+   688,
+   506
+  ],
+  "page": "translation",
+  "location": "found",
+  "box": [
+   334,
+   400,
+   387,
+   414
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "translation",
+  "ocr": "I trarsltion",
+  "ocr_score": null,
+  "second": "trarslation ¢",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "2",
+   "trans",
+   "arslat",
+   "latio",
+   "ation",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "translation",
+   "exact": "translation",
+   "again": "translation"
+  }
+ },
+ {
+  "page_id": "248",
+  "image": "images/248.png",
+  "ocr_ans": "noighbor",
+  "origin_ans": "neighbor",
+  "bbox": [
+   420,
+   738,
+   501,
+   758
+  ],
+  "page": "noighbor",
+  "location": "found",
+  "box": [
+   239,
+   531,
+   286,
+   546
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "noighbor",
+  "ocr": "noighbor",
+  "ocr_score": null,
+  "second": "noighbor",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   null,
+   "no",
+   "oig",
+   "igl",
+   "ghl",
+   "1bc",
+   "DOI"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "neighbor",
+   "exact": "noighbor",
+   "again": "noighbor"
+  }
+ },
+ {
+  "page_id": "448",
+  "image": "images/448.png",
+  "ocr_ans": "presont",
+  "origin_ans": "present",
+  "bbox": [
+   117,
+   779,
+   180,
+   796
+  ],
+  "page": "presont",
+  "location": "found",
+  "box": [
+   69,
+   653,
+   107,
+   668
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "present",
+  "ocr": "presont",
+  "ocr_score": null,
+  "second": "presont",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "pre",
+   "preso",
+   "sont"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "present",
+   "exact": "presont",
+   "again": "present"
+  }
+ },
+ {
+  "page_id": "489",
+  "image": "images/489.png",
+  "ocr_ans": "cbjects",
+  "origin_ans": "objects",
+  "bbox": [
+   259,
+   629,
+   320,
+   655
+  ],
+  "page": "objects",
+  "location": "found",
+  "box": [
+   166,
+   525,
+   205,
+   548
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 objects",
+  "ocr": "I cbjects",
+  "ocr_score": null,
+  "second": "1 ebjects",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "cbje",
+   "jects",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "objects",
+   "exact": "objects",
+   "again": "objects"
+  }
+ },
+ {
+  "page_id": "367",
+  "image": "images/367.png",
+  "ocr_ans": "countrics",
+  "origin_ans": "countries",
+  "bbox": [
+   477,
+   290,
+   560,
+   313
+  ],
+  "page": "countrics",
+  "location": "found",
+  "box": [
+   298,
+   162,
+   351,
+   175
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "countries",
+  "ocr": "countrics",
+  "ocr_score": null,
+  "second": "* countrics",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   null,
+   "col",
+   "our",
+   "111",
+   "1tr",
+   "tric",
+   "rics"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "countries",
+   "exact": "countrics",
+   "again": "countries"
+  }
+ },
+ {
+  "page_id": "070",
+  "image": "images/070.png",
+  "ocr_ans": "Oescent",
+  "origin_ans": "Descent",
+  "bbox": [
+   62,
+   208,
+   136,
+   231
+  ],
+  "page": "Oescent",
+  "location": "found",
+  "box": [
+   33,
+   143,
+   74,
+   160
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Oescent",
+  "ocr": "Oescent",
+  "ocr_score": null,
+  "second": "Oescent",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "Oesc",
+   "escent",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Oescent",
+   "exact": "Oescent",
+   "again": "Oescent"
+  }
+ },
+ {
+  "page_id": "445",
+  "image": "images/445.png",
+  "ocr_ans": "snow",
+  "origin_ans": "show",
+  "bbox": [
+   350,
+   697,
+   397,
+   707
+  ],
+  "page": "snow",
+  "location": "found",
+  "box": [
+   222,
+   621,
+   252,
+   631
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "snow |",
+  "ocr": "snow",
+  "ocr_score": null,
+  "second": "snow",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "",
+   "sno",
+   "now",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "snow",
+   "exact": "snow",
+   "again": "snow"
+  }
+ },
+ {
+  "page_id": "054",
+  "image": "images/054.png",
+  "ocr_ans": "acress",
+  "origin_ans": "across",
+  "bbox": [
+   512,
+   813,
+   562,
+   833
+  ],
+  "page": "across",
+  "location": "found",
+  "box": [
+   327,
+   678,
+   360,
+   696
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "access 1",
+  "ocr": "acress1",
+  "ocr_score": null,
+  "second": "a",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "acres",
+   "ess",
+   "ss 1 ---"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "across",
+   "exact": "across",
+   "again": "across"
+  }
+ },
+ {
+  "page_id": "251",
+  "image": "images/251.png",
+  "ocr_ans": "inereases.",
+  "origin_ans": "increases.",
+  "bbox": [
+   519,
+   581,
+   598,
+   596
+  ],
+  "page": "increases",
+  "location": "found",
+  "box": [
+   348,
+   489,
+   401,
+   502
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "increases",
+  "ocr": "inereases",
+  "ocr_score": null,
+  "second": "inereases",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "inere",
+   "erease",
+   "ases"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "increases",
+   "exact": "increases",
+   "again": "increases"
+  }
+ },
+ {
+  "page_id": "091",
+  "image": "images/091.png",
+  "ocr_ans": "Whare",
+  "origin_ans": "Where",
+  "bbox": [
+   53,
+   703,
+   125,
+   725
+  ],
+  "page": "Whare",
+  "location": "found",
+  "box": [
+   28,
+   554,
+   68,
+   572
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Whare",
+  "ocr": "Whare",
+  "ocr_score": null,
+  "second": "hare",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "Wha",
+   "hare"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Whare",
+   "exact": "Whare",
+   "again": "Whare"
+  }
+ },
+ {
+  "page_id": "380",
+  "image": "images/380.png",
+  "ocr_ans": "wnere",
+  "origin_ans": "where",
+  "bbox": [
+   116,
+   486,
+   168,
+   500
+  ],
+  "page": "wHere",
+  "location": "found",
+  "box": [
+   73,
+   416,
+   106,
+   428
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "where",
+  "ocr": "wnere",
+  "ocr_score": null,
+  "second": "wnere",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "w11",
+   "Ter",
+   "here"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is where",
+   "exact": "wHere",
+   "again": "wHere"
+  }
+ },
+ {
+  "page_id": "095",
+  "image": "images/095.png",
+  "ocr_ans": "overaged",
+  "origin_ans": "averaged",
+  "bbox": [
+   575,
+   697,
+   664,
+   712
+  ],
+  "page": "overaged",
+  "location": "found",
+  "box": [
+   327,
+   566,
+   378,
+   579
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "overaged",
+  "ocr": "overaged",
+  "ocr_score": null,
+  "second": "overaged",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "over",
+   "erag",
+   "agec",
+   "ged"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "overaged",
+   "exact": "overaged",
+   "again": "overaged"
+  }
+ },
+ {
+  "page_id": "474",
+  "image": "images/474.png",
+  "ocr_ans": "ganeration",
+  "origin_ans": "generation",
+  "bbox": [
+   451,
+   257,
+   558,
+   276
+  ],
+  "page": "ganeration",
+  "location": "found",
+  "box": [
+   282,
+   213,
+   350,
+   229
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "ganeration",
+  "ocr": "ganeration",
+  "ocr_score": null,
+  "second": "ganeration",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "gan",
+   "aner",
+   "erat",
+   "atio",
+   "tion"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "ganeration",
+   "exact": "ganeration",
+   "again": "ganeration"
+  }
+ },
+ {
+  "page_id": "175",
+  "image": "images/175.png",
+  "ocr_ans": "Persenal",
+  "origin_ans": "Personal",
+  "bbox": [
+   199,
+   641,
+   261,
+   656
+  ],
+  "page": "personal",
+  "location": "found",
+  "box": [
+   125,
+   511,
+   164,
+   523
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "2 personal",
+  "ocr": "persenal",
+  "ocr_score": null,
+  "second": "> persenal",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "2",
+   "pers",
+   "rsen",
+   "enal",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "personal",
+   "exact": "personal",
+   "again": "personal"
+  }
+ },
+ {
+  "page_id": "170",
+  "image": "images/170.png",
+  "ocr_ans": "arohitectures",
+  "origin_ans": "architectures",
+  "bbox": [
+   222,
+   373,
+   319,
+   387
+  ],
+  "page": "arohitectures",
+  "location": "found",
+  "box": [
+   142,
+   301,
+   205,
+   313
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "arohitectures",
+  "ocr": "arohitectures",
+  "ocr_score": null,
+  "second": "arohitectures +",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "aro",
+   "rohi",
+   "hite",
+   "tect",
+   "ctur",
+   "ures",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is arohitectures",
+   "exact": "arohitectures",
+   "again": "arohitectures"
+  }
+ },
+ {
+  "page_id": "099",
+  "image": "images/099.png",
+  "ocr_ans": "discrepanay",
+  "origin_ans": "discrepancy",
+  "bbox": [
+   401,
+   242,
+   506,
+   269
+  ],
+  "page": "discrepanay",
+  "location": "found",
+  "box": [
+   285,
+   200,
+   360,
+   223
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "discrepanay",
+  "ocr": "discrepanay",
+  "ocr_score": null,
+  "second": "discrepanay",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "dis",
+   "isc",
+   "cre",
+   "rep",
+   "pa",
+   "an",
+   "nay",
+   "1ay"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "discrepanay",
+   "exact": "discrepanay",
+   "again": "discrepanay"
+  }
+ },
+ {
+  "page_id": "237",
+  "image": "images/237.png",
+  "ocr_ans": "functicning",
+  "origin_ans": "functioning",
+  "bbox": [
+   650,
+   786,
+   766,
+   812
+  ],
+  "page": "functioning",
+  "location": "found",
+  "box": [
+   412,
+   626,
+   486,
+   647
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 functioning",
+  "ocr": "functicning",
+  "ocr_score": null,
+  "second": "| functicning",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "1",
+   "fun",
+   "inct",
+   "ctic",
+   "icni",
+   "ning",
+   "ng"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is functioning",
+   "exact": "functioning",
+   "again": "functioning"
+  }
+ },
+ {
+  "page_id": "473",
+  "image": "images/473.png",
+  "ocr_ans": "hove",
+  "origin_ans": "have",
+  "bbox": [
+   117,
+   340,
+   152,
+   356
+  ],
+  "page": "hove",
+  "location": "found",
+  "box": [
+   84,
+   287,
+   109,
+   302
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "e hove",
+  "ocr": "hove",
+  "ocr_score": null,
+  "second": "thove",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "hove",
+   "hove"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "hove",
+   "exact": "hove",
+   "again": "hove"
+  }
+ },
+ {
+  "page_id": "037",
+  "image": "images/037.png",
+  "ocr_ans": "thetmal",
+  "origin_ans": "thermal",
+  "bbox": [
+   176,
+   342,
+   240,
+   360
+  ],
+  "page": "thetmal",
+  "location": "found",
+  "box": [
+   113,
+   268,
+   154,
+   283
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "thetmal",
+  "ocr": "thetmal",
+  "ocr_score": null,
+  "second": "thetmal",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "e thet",
+   "hetmal",
+   "mal"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "thetmal",
+   "exact": "thetmal",
+   "again": "thetmal"
+  }
+ },
+ {
+  "page_id": "488",
+  "image": "images/488.png",
+  "ocr_ans": "pemetration",
+  "origin_ans": "penetration",
+  "bbox": [
+   50,
+   275,
+   166,
+   302
+  ],
+  "page": "penetration",
+  "location": "found",
+  "box": [
+   30,
+   219,
+   102,
+   241
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "pemetrati",
+  "ocr": "pemetration",
+  "ocr_score": null,
+  "second": "pemetration",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "pemetr",
+   "1etrat",
+   "ation"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "penetration",
+   "exact": "penetration",
+   "again": "penetration"
+  }
+ },
+ {
+  "page_id": "225",
+  "image": "images/225.png",
+  "ocr_ans": "redueing",
+  "origin_ans": "reducing",
+  "bbox": [
+   47,
+   330,
+   136,
+   352
+  ],
+  "page": "reducing",
+  "location": "found",
+  "box": [
+   30,
+   277,
+   89,
+   296
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "reducing",
+  "ocr": "redueing",
+  "ocr_score": null,
+  "second": "redueing",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "redu",
+   "duei",
+   "eing"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "reducing",
+   "exact": "reducing",
+   "again": "reducing"
+  }
+ },
+ {
+  "page_id": "429",
+  "image": "images/429.png",
+  "ocr_ans": "nomentum",
+  "origin_ans": "momentum",
+  "bbox": [
+   374,
+   786,
+   466,
+   800
+  ],
+  "page": "nomentum",
+  "location": "found",
+  "box": [
+   234,
+   699,
+   292,
+   712
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "nomentum |",
+  "ocr": "nomentum",
+  "ocr_score": null,
+  "second": "nomentum |",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "3",
+   "nome",
+   "ment",
+   "ntum",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "nomentum",
+   "exact": "nomentum",
+   "again": "momentum"
+  }
+ },
+ {
+  "page_id": "055",
+  "image": "images/055.png",
+  "ocr_ans": "prempt",
+  "origin_ans": "prompt",
+  "bbox": [
+   223,
+   79,
+   316,
+   106
+  ],
+  "page": "Prompt",
+  "location": "found",
+  "box": [
+   134,
+   59,
+   191,
+   80
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 Preempt f",
+  "ocr": "1 Prempt f",
+  "ocr_score": null,
+  "second": "1Premptf",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "Prem",
+   "empt",
+   "f"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Prompt",
+   "exact": "Prompt",
+   "again": "Prompt"
+  }
+ },
+ {
+  "page_id": "221",
+  "image": "images/221.png",
+  "ocr_ans": "intcractions.",
+  "origin_ans": "interactions.",
+  "bbox": [
+   193,
+   642,
+   315,
+   658
+  ],
+  "page": "interactions",
+  "location": "found",
+  "box": [
+   115,
+   546,
+   189,
+   560
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "interactions",
+  "ocr": "interactions",
+  "ocr_score": null,
+  "second": "intcract ions",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   null,
+   "intc",
+   "tcrac",
+   "racti",
+   "tion",
+   "- ons"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "interactions",
+   "exact": "interactions",
+   "again": "interactions"
+  }
+ },
+ {
+  "page_id": "162",
+  "image": "images/162.png",
+  "ocr_ans": "latgest",
+  "origin_ans": "largest",
+  "bbox": [
+   273,
+   662,
+   327,
+   682
+  ],
+  "page": "latgest",
+  "location": "found",
+  "box": [
+   177,
+   544,
+   213,
+   561
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "latgest",
+  "ocr": "latgest",
+  "ocr_score": null,
+  "second": "lnigest",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "latg",
+   "igest",
+   "est"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "latgest",
+   "exact": "latgest",
+   "again": "latgest"
+  }
+ },
+ {
+  "page_id": "045",
+  "image": "images/045.png",
+  "ocr_ans": "genetation",
+  "origin_ans": "genertation",
+  "bbox": [
+   555,
+   523,
+   652,
+   539
+  ],
+  "page": "genetation",
+  "location": "found",
+  "box": [
+   316,
+   452,
+   372,
+   466
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "genetation",
+  "ocr": "genetation",
+  "ocr_score": null,
+  "second": "genetation",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "genetat",
+   "etatio",
+   "tation"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is genetation",
+   "exact": "genetation",
+   "again": "genetation"
+  }
+ },
+ {
+  "page_id": "017",
+  "image": "images/017.png",
+  "ocr_ans": "couariate",
+  "origin_ans": "covariate",
+  "bbox": [
+   853,
+   955,
+   934,
+   973
+  ],
+  "page": "conariate",
+  "location": "found",
+  "box": [
+   528,
+   788,
+   578,
+   804
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "couariate",
+  "ocr": "couariate",
+  "ocr_score": null,
+  "second": "couariate",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "coua",
+   "iari",
+   "riat",
+   "iate"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "conariate",
+   "exact": "conariate",
+   "again": "conariate"
+  }
+ },
+ {
+  "page_id": "098",
+  "image": "images/098.png",
+  "ocr_ans": "remein",
+  "origin_ans": "remain",
+  "bbox": [
+   310,
+   311,
+   391,
+   331
+  ],
+  "page": "remèin",
+  "location": "found",
+  "box": [
+   169,
+   208,
+   213,
+   222
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "reméin",
+  "ocr": "remein",
+  "ocr_score": null,
+  "second": "remein",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "rem",
+   "mei",
+   "nein"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is remin",
+   "exact": "remèin",
+   "again": "remain"
+  }
+ },
+ {
+  "page_id": "172",
+  "image": "images/172.png",
+  "ocr_ans": "pracess",
+  "origin_ans": "process",
+  "bbox": [
+   279,
+   325,
+   338,
+   336
+  ],
+  "page": "pracess",
+  "location": "found",
+  "box": [
+   168,
+   280,
+   204,
+   290
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "process",
+  "ocr": "pracess",
+  "ocr_score": null,
+  "second": "pracess",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "prac",
+   "races",
+   "access"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "pracess",
+   "exact": "pracess",
+   "again": "pracess"
+  }
+ },
+ {
+  "page_id": "291",
+  "image": "images/291.png",
+  "ocr_ans": "Effeotive",
+  "origin_ans": "Effective",
+  "bbox": [
+   99,
+   67,
+   222,
+   94
+  ],
+  "page": "Effective",
+  "location": "found",
+  "box": [
+   50,
+   51,
+   113,
+   72
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Effective",
+  "ocr": "Effeotive",
+  "ocr_score": null,
+  "second": "Effeotive |",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "Effeo",
+   "ieoti",
+   "tiv",
+   "ive",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Effective",
+   "exact": "Effective",
+   "again": "Effective"
+  }
+ },
+ {
+  "page_id": "243",
+  "image": "images/243.png",
+  "ocr_ans": "wavclength",
+  "origin_ans": "wavelength",
+  "bbox": [
+   392,
+   142,
+   510,
+   159
+  ],
+  "page": "wavelength",
+  "location": "found",
+  "box": [
+   227,
+   122,
+   296,
+   138
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "wavelength",
+  "ocr": "wavclength",
+  "ocr_score": null,
+  "second": "wavclength 5",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "wav",
+   "avcl",
+   "clen",
+   "engt",
+   "- gth"
+  ],
+  "misfits": [
+   1,
+   2,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "wavelength",
+   "exact": "wavelength",
+   "again": "wavelength"
+  }
+ },
+ {
+  "page_id": "328",
+  "image": "images/328.png",
+  "ocr_ans": "distributicns",
+  "origin_ans": "distributions",
+  "bbox": [
+   303,
+   190,
+   405,
+   206
+  ],
+  "page": "distributions",
+  "location": "found",
+  "box": [
+   179,
+   164,
+   241,
+   178
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 distributions",
+  "ocr": "iditribticns",
+  "ocr_score": null,
+  "second": "\\distributiens",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "1 distrib",
+   "istributi",
+   "uticns"
+  ],
+  "misfits": [
+   0,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "The word inside the red box is distributions",
+   "exact": "distributions",
+   "again": "distributions"
+  }
+ },
+ {
+  "page_id": "005",
+  "image": "images/005.png",
+  "ocr_ans": "architecturcs",
+  "origin_ans": "architectures",
+  "bbox": [
+   186,
+   943,
+   311,
+   964
+  ],
+  "page": "architectures",
+  "location": "found",
+  "box": [
+   108,
+   763,
+   182,
+   781
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "| architectures",
+  "ocr": "I architectures",
+  "ocr_score": null,
+  "second": "| architectures",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "archi",
+   "hite",
+   "tect",
+   "ctur",
+   "urcs",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "architectures",
+   "exact": "architectures",
+   "again": "architectures"
+  }
+ },
+ {
+  "page_id": "303",
+  "image": "images/303.png",
+  "ocr_ans": "problam",
+  "origin_ans": "problem",
+  "bbox": [
+   40,
+   333,
+   100,
+   349
+  ],
+  "page": "problem",
+  "location": "found",
+  "box": [
+   26,
+   278,
+   67,
+   292
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "problem",
+  "ocr": "problam",
+  "ocr_score": null,
+  "second": "problem",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "probla",
+   "blam"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "problem",
+   "exact": "problem",
+   "again": "problem"
+  }
+ },
+ {
+  "page_id": "166",
+  "image": "images/166.png",
+  "ocr_ans": "assessmant",
+  "origin_ans": "assessment",
+  "bbox": [
+   382,
+   489,
+   477,
+   505
+  ],
+  "page": "assessmant",
+  "location": "found",
+  "box": [
+   234,
+   406,
+   293,
+   420
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "2 assessmant",
+  "ocr": "assemant",
+  "ocr_score": null,
+  "second": "2 assessmant «",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "19",
+   "asse",
+   "sess",
+   "ssm",
+   "man",
+   "nant",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "assessmant",
+   "exact": "assessmant",
+   "again": "assessmant"
+  }
+ },
+ {
+  "page_id": "143",
+  "image": "images/143.png",
+  "ocr_ans": "scicntific",
+  "origin_ans": "scientific",
+  "bbox": [
+   266,
+   389,
+   338,
+   403
+  ],
+  "page": "scientific",
+  "location": "found",
+  "box": [
+   164,
+   348,
+   209,
+   361
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "1 scientific 1",
+  "ocr": "I scicntific",
+  "ocr_score": null,
+  "second": "1 scientific 1",
+  "quality": null,
+  "words": 3,
+  "piece_reads": [
+   "1",
+   "scicn",
+   "identifi",
+   "ntific",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "scientific",
+   "exact": "scientific",
+   "again": "scientific"
+  }
+ },
+ {
+  "page_id": "481",
+  "image": "images/481.png",
+  "ocr_ans": "evailable",
+  "origin_ans": "available",
+  "bbox": [
+   78,
+   213,
+   175,
+   232
+  ],
+  "page": "available",
+  "location": "found",
+  "box": [
+   42,
+   129,
+   95,
+   141
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "available",
+  "ocr": "evailable",
+  "ocr_score": null,
+  "second": "evailable",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "evail",
+   "ailab",
+   "able"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "available",
+   "exact": "available",
+   "again": "available"
+  }
+ },
+ {
+  "page_id": "083",
+  "image": "images/083.png",
+  "ocr_ans": "Figvre",
+  "origin_ans": "Figure",
+  "bbox": [
+   92,
+   796,
+   158,
+   820
+  ],
+  "page": "Figvre",
+  "location": "found",
+  "box": [
+   65,
+   674,
+   112,
+   695
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Figvre",
+  "ocr": "Figvre",
+  "ocr_score": null,
+  "second": "Figvre",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "Figv",
+   "igvre"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Figvre",
+   "exact": "Figvre",
+   "again": "Figvre"
+  }
+ },
+ {
+  "page_id": "320",
+  "image": "images/320.png",
+  "ocr_ans": "Althcugh",
+  "origin_ans": "Although",
+  "bbox": [
+   548,
+   803,
+   621,
+   824
+  ],
+  "page": "Althcugh",
+  "location": "found",
+  "box": [
+   424,
+   679,
+   481,
+   697
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Althcugh",
+  "ocr": "Altheugh",
+  "ocr_score": null,
+  "second": "Although 1",
+  "quality": null,
+  "words": 2,
+  "piece_reads": [
+   "Althc",
+   "thcugh",
+   "1"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Although",
+   "exact": "Althcugh",
+   "again": "Althcugh"
+  }
+ },
+ {
+  "page_id": "357",
+  "image": "images/357.png",
+  "ocr_ans": "Tcurism",
+  "origin_ans": "Tourism",
+  "bbox": [
+   94,
+   610,
+   167,
+   629
+  ],
+  "page": "Tcurism",
+  "location": "found",
+  "box": [
+   56,
+   431,
+   100,
+   445
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Tourism",
+  "ocr": "Tcurism",
+  "ocr_score": null,
+  "second": "Tecurism",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "Tcuri",
+   "urism"
+  ],
+  "misfits": [],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "Tcursim",
+   "exact": "Tcurism",
+   "again": "Tcursim"
+  }
+ },
+ {
+  "page_id": "107",
+  "image": "images/107.png",
+  "ocr_ans": "bottem",
+  "origin_ans": "bottom",
+  "bbox": [
+   599,
+   665,
+   657,
+   684
+  ],
+  "page": "bottom",
+  "location": "found",
+  "box": [
+   435,
+   540,
+   478,
+   556
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "bottom",
+  "ocr": "bottem",
+  "ocr_score": null,
+  "second": "bottem",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "bot",
+   "botte",
+   "tem"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "bottom",
+   "exact": "bottom",
+   "again": "bottom"
+  }
+ },
+ {
+  "page_id": "364",
+  "image": "images/364.png",
+  "ocr_ans": "kermel",
+  "origin_ans": "kemel",
+  "bbox": [
+   218,
+   672,
+   282,
+   696
+  ],
+  "page": "kernel",
+  "location": "found",
+  "box": [
+   134,
+   537,
+   173,
+   557
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "kernel",
+  "ocr": "kermel",
+  "ocr_score": null,
+  "second": "kermel",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "kern",
+   "ermel"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "kernel",
+   "exact": "kernel",
+   "again": "kernel"
+  }
+ },
+ {
+  "page_id": "388",
+  "image": "images/388.png",
+  "ocr_ans": "traincd",
+  "origin_ans": "trained",
+  "bbox": [
+   112,
+   839,
+   179,
+   858
+  ],
+  "page": "trained",
+  "location": "found",
+  "box": [
+   73,
+   698,
+   117,
+   714
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "trained",
+  "ocr": "trained",
+  "ocr_score": null,
+  "second": "trained",
+  "quality": null,
+  "words": 1,
+  "piece_reads": [
+   "train",
+   "incd"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 0,
+  "seconds": 0.0,
+  "piece_seconds": 0.0,
+  "errors": [],
+  "reads": {
+   "plain": "trained",
+   "exact": "trained",
+   "again": "trained"
+  }
+ }
+]

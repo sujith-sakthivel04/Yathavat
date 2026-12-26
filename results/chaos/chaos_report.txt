@@ -1,0 +1,14 @@
+CHAOS-BENCH, FIXED SAMPLE: 100 misspelled words, position given (boxes: corners in thousandths)
+Left out, box unusable: none
+
+System                              Copied  Quietly fixed  Other error  Held or none
+1. Plain Patram                         29             52           19             0
+2. Patram told to copy exactly          42             49            9             0
+3. Three prompts must agree             27             43            5            25
+4. OCR reader alone                     60              3           37             0
+5. Version 1: Patram and OCR agree      30              3            0            67
+6. Yathavat 2 (final)                   30              3            0            67
+7. Read alone, no OCR                   23             25            2            50
+8. Hide-and-ask, no OCR                  5              0            0            95
+
+The photo quality check is off here because the scans can't be retaken. It would have asked for a new photo of 28 words.

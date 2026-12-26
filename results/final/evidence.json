@@ -1,0 +1,5843 @@
+[
+ {
+  "page_id": "F001A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Dhanush Gowda",
+  "twin": "Danush Gowda",
+  "location_ok": true,
+  "page": "Dhanush Gowda",
+  "location": "found",
+  "box": [
+   563,
+   638,
+   836,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Dhanush Gowda",
+  "ocr": "Dhanush Gowda",
+  "ocr_score": 0.99992,
+  "second": "Dhanush Gowda",
+  "quality": {
+   "height": 27,
+   "contrast": 255.0,
+   "blur": 0.037
+  },
+  "words": 2,
+  "piece_reads": [
+   "Dhan",
+   "anus",
+   "nush",
+   "GOW",
+   "owd",
+   "wda"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 56.230000000000004,
+  "piece_seconds": 28.55,
+  "errors": []
+ },
+ {
+  "page_id": "F001B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Danush Gowda",
+  "twin": "Dhanush Gowda",
+  "location_ok": true,
+  "page": "Danush Gowda",
+  "location": "found",
+  "box": [
+   563,
+   638,
+   815,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Danush Gowda",
+  "ocr": "Danush Gowda",
+  "ocr_score": 0.99996,
+  "second": "Danush Gowda",
+  "quality": {
+   "height": 27,
+   "contrast": 255.0,
+   "blur": 0.037
+  },
+  "words": 2,
+  "piece_reads": [
+   "Danu",
+   "nush",
+   "GOW",
+   "owd",
+   "wda"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.85,
+  "piece_seconds": 23.349999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F002A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Preethi Shenoy",
+  "twin": "Preeti Shenoy",
+  "location_ok": true,
+  "page": "Preeti Shenoy",
+  "location": "found",
+  "box": [
+   552,
+   306,
+   735,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Preethi Shenoy",
+  "ocr": "Preethi Shenoy",
+  "ocr_score": 0.99989,
+  "second": "Preethi Shenoy",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Pree",
+   "eeth",
+   "ethi",
+   "Shen",
+   "enoy"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 7,
+  "seconds": 49.58,
+  "piece_seconds": 23.119999999999997,
+  "errors": []
+ },
+ {
+  "page_id": "F002B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Preeti Shenoy",
+  "twin": "Preethi Shenoy",
+  "location_ok": true,
+  "page": "Preeti Shenoy",
+  "location": "found",
+  "box": [
+   552,
+   306,
+   720,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Preeti Shenoy",
+  "ocr": "Preeti Shenoy",
+  "ocr_score": 0.99926,
+  "second": "Preeti Shenoy",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Pree",
+   "eeti",
+   "Shen",
+   "enoy"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.84,
+  "piece_seconds": 18.509999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F003A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Sumathi Ravi",
+  "twin": "Sumathy Ravi",
+  "location_ok": false,
+  "page": "Sumathi Ravi",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.79,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F003B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Sumathy Ravi",
+  "twin": "Sumathi Ravi",
+  "location_ok": false,
+  "page": "Sumathy Ravi",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.91,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F004A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Sanjay Deshmukh",
+  "twin": "Sanjoy Deshmukh",
+  "location_ok": true,
+  "page": "Sanjay Deshmukh",
+  "location": "found",
+  "box": [
+   562,
+   293,
+   860,
+   329
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sanjay Deshmukh",
+  "ocr": "Sanjay Deshmukh",
+  "ocr_score": 0.9911,
+  "second": "Sanjay Deshmukh",
+  "quality": {
+   "height": 36,
+   "contrast": 129.0,
+   "blur": 0.078
+  },
+  "words": 2,
+  "piece_reads": [
+   "Sanj",
+   "njay",
+   "Deshm",
+   "shmuk",
+   "mukh"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 51.3,
+  "piece_seconds": 23.66,
+  "errors": []
+ },
+ {
+  "page_id": "F004B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Sanjoy Deshmukh",
+  "twin": "Sanjay Deshmukh",
+  "location_ok": true,
+  "page": "Sanjoy Deshmukh",
+  "location": "found",
+  "box": [
+   562,
+   293,
+   860,
+   329
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sanjoy Deshmukh",
+  "ocr": "Sanjoy Deshmukh",
+  "ocr_score": 0.99407,
+  "second": "Sanjoy Deshmukh",
+  "quality": {
+   "height": 36,
+   "contrast": 129.0,
+   "blur": 0.078
+  },
+  "words": 2,
+  "piece_reads": [
+   "Sanj",
+   "njoy",
+   "Deshm",
+   "shmuk",
+   "mukh"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 51.32,
+  "piece_seconds": 23.66,
+  "errors": []
+ },
+ {
+  "page_id": "F005A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Debashis Roy",
+  "twin": "Debasis Roy",
+  "location_ok": true,
+  "page": null,
+  "location": "found",
+  "box": [
+   545,
+   318,
+   765,
+   351
+  ],
+  "location_note": "",
+  "turned": 0.92,
+  "isolated": "Debashis Roy",
+  "ocr": "Debashis Roy",
+  "ocr_score": 0.99994,
+  "second": "Debashis Roy",
+  "quality": {
+   "height": 33,
+   "contrast": 122.0,
+   "blur": 0.148
+  },
+  "words": 2,
+  "piece_reads": [
+   "Deba",
+   "hashi",
+   "ashis",
+   "R",
+   null,
+   null
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 67.91000000000001,
+  "piece_seconds": 41.0,
+  "errors": []
+ },
+ {
+  "page_id": "F005B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Debasis Roy",
+  "twin": "Debashis Roy",
+  "location_ok": true,
+  "page": null,
+  "location": "found",
+  "box": [
+   545,
+   318,
+   744,
+   352
+  ],
+  "location_note": "",
+  "turned": 0.92,
+  "isolated": "Debasis Roy",
+  "ocr": "Debasis Roy",
+  "ocr_score": 0.99745,
+  "second": "Debasis Roy",
+  "quality": {
+   "height": 34,
+   "contrast": 124.0,
+   "blur": 0.148
+  },
+  "words": 2,
+  "piece_reads": [
+   "Deba",
+   "asi",
+   "asis",
+   "R",
+   null,
+   null
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 67.47999999999999,
+  "piece_seconds": 40.61,
+  "errors": []
+ },
+ {
+  "page_id": "F006A",
+  "kind": "name",
+  "side": "A",
+  "expected": "D S Prakash",
+  "twin": "D B Prakash",
+  "location_ok": true,
+  "page": "D S Prakash",
+  "location": "found",
+  "box": [
+   401,
+   308,
+   553,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "D S Prakash",
+  "ocr": "D S Prakash",
+  "ocr_score": 0.99061,
+  "second": "D S Prakash",
+  "quality": {
+   "height": 22,
+   "contrast": 255.0,
+   "blur": 0.051
+  },
+  "words": 3,
+  "piece_reads": [
+   "D",
+   "S",
+   "Prak",
+   "akas",
+   "kash"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.47,
+  "piece_seconds": 23.25,
+  "errors": []
+ },
+ {
+  "page_id": "F006B",
+  "kind": "name",
+  "side": "B",
+  "expected": "D B Prakash",
+  "twin": "D S Prakash",
+  "location_ok": true,
+  "page": "D B Prakash",
+  "location": "found",
+  "box": [
+   401,
+   308,
+   556,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "D B Prakash",
+  "ocr": "D B Prakash",
+  "ocr_score": 0.99894,
+  "second": "DB Prakash",
+  "quality": {
+   "height": 22,
+   "contrast": 255.0,
+   "blur": 0.052
+  },
+  "words": 3,
+  "piece_reads": [
+   "D",
+   "B",
+   "Praka",
+   "akash"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.79,
+  "piece_seconds": 18.59,
+  "errors": []
+ },
+ {
+  "page_id": "F007A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Yamini Pathak",
+  "twin": "Yamuni Pathak",
+  "location_ok": true,
+  "page": "Yamini Pathak",
+  "location": "found",
+  "box": [
+   560,
+   646,
+   718,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Yamini Pathak",
+  "ocr": "Yamini Pathak",
+  "ocr_score": 0.99701,
+  "second": "Yamini Pathak",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.057
+  },
+  "words": 2,
+  "piece_reads": [
+   "Yami",
+   "mini",
+   "Path",
+   "thak"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.08,
+  "piece_seconds": 18.750000000000004,
+  "errors": []
+ },
+ {
+  "page_id": "F007B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Yamuni Pathak",
+  "twin": "Yamini Pathak",
+  "location_ok": true,
+  "page": "Yamuni Pathak",
+  "location": "found",
+  "box": [
+   560,
+   646,
+   724,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Yamuni Pathak",
+  "ocr": "Yamuni Pathak",
+  "ocr_score": 0.9841,
+  "second": "Yamuni Pathak",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.057
+  },
+  "words": 2,
+  "piece_reads": [
+   "Yamu",
+   "muni",
+   "Path",
+   "thak"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.18999999999999,
+  "piece_seconds": 18.900000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F008A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Rukshar Khan",
+  "twin": "Rukhar Khan",
+  "location_ok": true,
+  "page": "Rukshar Khan",
+  "location": "found",
+  "box": [
+   552,
+   299,
+   762,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": "Rukshar Khan",
+  "ocr_score": 0.99876,
+  "second": "Rukshar Khan",
+  "quality": {
+   "height": 25,
+   "contrast": 70.0,
+   "blur": 0.14
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 86.83000000000001,
+  "piece_seconds": 59.059999999999995,
+  "errors": []
+ },
+ {
+  "page_id": "F008B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Rukhar Khan",
+  "twin": "Rukshar Khan",
+  "location_ok": true,
+  "page": "Rukhar Khan",
+  "location": "found",
+  "box": [
+   552,
+   299,
+   748,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": "Rukhar Khan",
+  "ocr_score": 0.99896,
+  "second": "Rukhar Khan",
+  "quality": {
+   "height": 26,
+   "contrast": 71.8,
+   "blur": 0.137
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 89.71000000000001,
+  "piece_seconds": 61.489999999999995,
+  "errors": []
+ },
+ {
+  "page_id": "F009A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Nikhil Dhawan",
+  "twin": "Nikil Dhawan",
+  "location_ok": true,
+  "page": "Nikhil Dhawan",
+  "location": "found",
+  "box": [
+   402,
+   307,
+   590,
+   331
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Nikhil Dhawan",
+  "ocr": "Nikhil Dhawan",
+  "ocr_score": 0.99632,
+  "second": "Nikhil Dhawan",
+  "quality": {
+   "height": 23,
+   "contrast": 103.0,
+   "blur": 0.108
+  },
+  "words": 2,
+  "piece_reads": [
+   "Nil",
+   "khil",
+   "Dha",
+   null,
+   "wan"
+  ],
+  "misfits": [
+   0,
+   3
+  ],
+  "calls": 7,
+  "seconds": 57.28,
+  "piece_seconds": 30.770000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F009B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Nikil Dhawan",
+  "twin": "Nikhil Dhawan",
+  "location_ok": true,
+  "page": "Nikil Dhawan",
+  "location": "found",
+  "box": [
+   402,
+   307,
+   574,
+   331
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Nikil Dharwan",
+  "ocr": "Nikil Dhawan",
+  "ocr_score": 0.99878,
+  "second": "Nikil Dhawan",
+  "quality": {
+   "height": 24,
+   "contrast": 104.8,
+   "blur": 0.109
+  },
+  "words": 2,
+  "piece_reads": [
+   "Nik",
+   "iki",
+   "kill",
+   "Dha",
+   "hawwad"
+  ],
+  "misfits": [
+   2,
+   4
+  ],
+  "calls": 7,
+  "seconds": 49.830000000000005,
+  "piece_seconds": 23.32,
+  "errors": []
+ },
+ {
+  "page_id": "F010A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Sudeep Basu",
+  "twin": "Sudep Basu",
+  "location_ok": true,
+  "page": "Sudeep Basu",
+  "location": "found",
+  "box": [
+   540,
+   306,
+   723,
+   340
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sudeep Basu",
+  "ocr": "Sudeep Basu",
+  "ocr_score": 0.99775,
+  "second": "Sudeep Basu",
+  "quality": {
+   "height": 34,
+   "contrast": 106.3,
+   "blur": 0.132
+  },
+  "words": 2,
+  "piece_reads": [
+   "Sud",
+   "udee",
+   "deep",
+   "Ba",
+   "3as",
+   "su"
+  ],
+  "misfits": [
+   4
+  ],
+  "calls": 8,
+  "seconds": 54.33,
+  "piece_seconds": 27.79,
+  "errors": []
+ },
+ {
+  "page_id": "F010B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Sudep Basu",
+  "twin": "Sudeep Basu",
+  "location_ok": true,
+  "page": "Sudep Basu",
+  "location": "found",
+  "box": [
+   540,
+   306,
+   707,
+   340
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sudep Basu",
+  "ocr": "Sudep Basu",
+  "ocr_score": 0.98774,
+  "second": "Sudep Basu",
+  "quality": {
+   "height": 34,
+   "contrast": 107.0,
+   "blur": 0.137
+  },
+  "words": 2,
+  "piece_reads": [
+   "Sud",
+   "ude",
+   "dep",
+   "1",
+   "3a",
+   "SU"
+  ],
+  "misfits": [
+   3,
+   4
+  ],
+  "calls": 8,
+  "seconds": 54.40999999999999,
+  "piece_seconds": 28.0,
+  "errors": []
+ },
+ {
+  "page_id": "F011A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Soumya Banerjee",
+  "twin": "Saumya Banerjee",
+  "location_ok": true,
+  "page": "Soumya Banerjee",
+  "location": "found",
+  "box": [
+   551,
+   300,
+   810,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Soumya Banerjee",
+  "ocr": "Soumya Banerjee",
+  "ocr_score": 0.99991,
+  "second": "Soumya Banerjee",
+  "quality": {
+   "height": 32,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Soum",
+   "umya",
+   "Bane",
+   "nerje",
+   "erjee"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 51.14,
+  "piece_seconds": 23.42,
+  "errors": []
+ },
+ {
+  "page_id": "F011B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Saumya Banerjee",
+  "twin": "Soumya Banerjee",
+  "location_ok": true,
+  "page": "Saumya Banerjee",
+  "location": "found",
+  "box": [
+   551,
+   300,
+   808,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Saumya Banerjee",
+  "ocr": "Saumya Banerjee",
+  "ocr_score": 0.97815,
+  "second": "Saumya Banerjee",
+  "quality": {
+   "height": 32,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Sau",
+   "umya",
+   "Bane",
+   "nerje",
+   "erjee"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 51.129999999999995,
+  "piece_seconds": 23.35,
+  "errors": []
+ },
+ {
+  "page_id": "F012A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Meera Salvi",
+  "twin": "Mera Salvi",
+  "location_ok": true,
+  "page": "Meera Salvi",
+  "location": "found",
+  "box": [
+   402,
+   313,
+   517,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Meera Salvi",
+  "ocr": "Meera Salvi",
+  "ocr_score": 0.99969,
+  "second": "Meera Salvi",
+  "quality": {
+   "height": 17,
+   "contrast": 255.0,
+   "blur": 0.062
+  },
+  "words": 2,
+  "piece_reads": [
+   "Mee",
+   "eer",
+   "era",
+   "Sal",
+   "alv",
+   "lví"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 53.85,
+  "piece_seconds": 27.799999999999997,
+  "errors": []
+ },
+ {
+  "page_id": "F012B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Mera Salvi",
+  "twin": "Meera Salvi",
+  "location_ok": true,
+  "page": "Mera Salvi",
+  "location": "found",
+  "box": [
+   402,
+   313,
+   504,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Mera Salvi",
+  "ocr": "Mera Salvi",
+  "ocr_score": 0.99146,
+  "second": "Mera Salvi",
+  "quality": {
+   "height": 17,
+   "contrast": 255.0,
+   "blur": 0.062
+  },
+  "words": 2,
+  "piece_reads": [
+   "Mer",
+   "era",
+   "Sal",
+   "alv",
+   "lvi"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 48.160000000000004,
+  "piece_seconds": 23.169999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F013A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Harini Vasudev",
+  "twin": "Harani Vasudev",
+  "location_ok": true,
+  "page": "Harini Vasudev",
+  "location": "found",
+  "box": [
+   560,
+   640,
+   783,
+   666
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Marina Vasudeva",
+  "ocr": "Harini Vasudev",
+  "ocr_score": 0.9983,
+  "second": "Harws Vasudev",
+  "quality": {
+   "height": 25,
+   "contrast": 78.0,
+   "blur": 0.153
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 89.54,
+  "piece_seconds": 62.230000000000004,
+  "errors": []
+ },
+ {
+  "page_id": "F013B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Harani Vasudev",
+  "twin": "Harini Vasudev",
+  "location_ok": true,
+  "page": "Harani Vasudev",
+  "location": "found",
+  "box": [
+   561,
+   640,
+   791,
+   666
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Harani Vasudevan",
+  "ocr": "Harani Vasudev",
+  "ocr_score": 0.9835,
+  "second": "Harare Vasuctev",
+  "quality": {
+   "height": 26,
+   "contrast": 78.0,
+   "blur": 0.148
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 90.1,
+  "piece_seconds": 62.69,
+  "errors": []
+ },
+ {
+  "page_id": "F014A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Keerthana Bhat",
+  "twin": "Keertana Bhat",
+  "location_ok": true,
+  "page": "Keerthana Bhat",
+  "location": "found",
+  "box": [
+   551,
+   300,
+   781,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Keerthana Bhat",
+  "ocr": "Keerthana Bhat",
+  "ocr_score": 0.99969,
+  "second": "Keerthana Bhat",
+  "quality": {
+   "height": 27,
+   "contrast": 118.0,
+   "blur": 0.099
+  },
+  "words": 2,
+  "piece_reads": [
+   "Keer",
+   "ert",
+   "than",
+   "hana",
+   "Bha",
+   "hat"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 55.63999999999999,
+  "piece_seconds": 27.78,
+  "errors": []
+ },
+ {
+  "page_id": "F014B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Keertana Bhat",
+  "twin": "Keerthana Bhat",
+  "location_ok": true,
+  "page": "Keertana Bhat",
+  "location": "found",
+  "box": [
+   551,
+   300,
+   761,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Keertana Bhat",
+  "ocr": "Keertana Bhat",
+  "ocr_score": 0.99976,
+  "second": "Keertana Bhat",
+  "quality": {
+   "height": 27,
+   "contrast": 120.0,
+   "blur": 0.103
+  },
+  "words": 2,
+  "piece_reads": [
+   "Keer",
+   "erta",
+   "tana",
+   "Bha",
+   "hat"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.74999999999999,
+  "piece_seconds": 23.48,
+  "errors": []
+ },
+ {
+  "page_id": "F015A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Paresh Thakur",
+  "twin": "Pharesh Thakur",
+  "location_ok": true,
+  "page": "Paresh Thakur",
+  "location": "found",
+  "box": [
+   400,
+   320,
+   570,
+   342
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Parash Thakur",
+  "ocr": "Paresh Thakur",
+  "ocr_score": 0.99974,
+  "second": "Paresh Thakur",
+  "quality": {
+   "height": 22,
+   "contrast": 105.0,
+   "blur": 0.235
+  },
+  "words": 2,
+  "piece_reads": [
+   "Par",
+   null,
+   "resh",
+   "Tha",
+   "haku",
+   null
+  ],
+  "misfits": [
+   1,
+   5
+  ],
+  "calls": 8,
+  "seconds": 65.72,
+  "piece_seconds": 39.47,
+  "errors": []
+ },
+ {
+  "page_id": "F015B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Pharesh Thakur",
+  "twin": "Paresh Thakur",
+  "location_ok": true,
+  "page": "Phares Thakur",
+  "location": "found",
+  "box": [
+   400,
+   319,
+   586,
+   341
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Pharash Thakur",
+  "ocr": "Pharesh Thakur",
+  "ocr_score": 0.99975,
+  "second": "Pharesh Thakur",
+  "quality": {
+   "height": 22,
+   "contrast": 103.7,
+   "blur": 0.232
+  },
+  "words": 2,
+  "piece_reads": [
+   "Phares",
+   null,
+   "Thank",
+   "haku",
+   null
+  ],
+  "misfits": [
+   1,
+   2,
+   4
+  ],
+  "calls": 7,
+  "seconds": 65.95,
+  "piece_seconds": 38.349999999999994,
+  "errors": []
+ },
+ {
+  "page_id": "F016A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Arunima Ghose",
+  "twin": "Aronima Ghose",
+  "location_ok": true,
+  "page": "Arunima Ghose",
+  "location": "found",
+  "box": [
+   560,
+   295,
+   846,
+   320
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Arunima Ghose",
+  "ocr": "Arunima Ghose",
+  "ocr_score": 0.99957,
+  "second": "Arunima Ghose",
+  "quality": {
+   "height": 25,
+   "contrast": 255.0,
+   "blur": 0.049
+  },
+  "words": 2,
+  "piece_reads": [
+   "Arun",
+   "unim",
+   "nim",
+   "Gho",
+   "hos",
+   "ose"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 8,
+  "seconds": 56.740000000000016,
+  "piece_seconds": 27.75,
+  "errors": []
+ },
+ {
+  "page_id": "F016B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Aronima Ghose",
+  "twin": "Arunima Ghose",
+  "location_ok": true,
+  "page": "Aronima Ghose",
+  "location": "found",
+  "box": [
+   560,
+   295,
+   846,
+   320
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Aronima Ghose",
+  "ocr": "Aronima Ghose",
+  "ocr_score": 0.99958,
+  "second": "Aronima Ghose",
+  "quality": {
+   "height": 25,
+   "contrast": 255.0,
+   "blur": 0.049
+  },
+  "words": 2,
+  "piece_reads": [
+   "Aron",
+   "onim",
+   "nim",
+   "Gho",
+   "hos",
+   "ose"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 8,
+  "seconds": 56.830000000000005,
+  "piece_seconds": 27.82,
+  "errors": []
+ },
+ {
+  "page_id": "F017A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Jaideep Sahni",
+  "twin": "Jaydeep Sahni",
+  "location_ok": true,
+  "page": "Jaideep Sahni",
+  "location": "found",
+  "box": [
+   551,
+   307,
+   758,
+   331
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Jaideep Sahni",
+  "ocr": "Jaideep Sahni",
+  "ocr_score": 0.99957,
+  "second": "Jaideep Sahni",
+  "quality": {
+   "height": 24,
+   "contrast": 255.0,
+   "blur": 0.052
+  },
+  "words": 2,
+  "piece_reads": [
+   "Jaid",
+   "idee",
+   "deep",
+   "Sah",
+   "ahn",
+   "hni"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 55.53,
+  "piece_seconds": 28.090000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F017B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Jaydeep Sahni",
+  "twin": "Jaideep Sahni",
+  "location_ok": true,
+  "page": "Jaydeep Sahni",
+  "location": "found",
+  "box": [
+   551,
+   307,
+   758,
+   331
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Jaydeep Sahni",
+  "ocr": "Jaydeep Sahni",
+  "ocr_score": 0.99959,
+  "second": "Jaydeep Sahni",
+  "quality": {
+   "height": 24,
+   "contrast": 255.0,
+   "blur": 0.052
+  },
+  "words": 2,
+  "piece_reads": [
+   "Jayd",
+   "ydee",
+   "deep",
+   "Sah",
+   "ahn",
+   "hni"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 55.37,
+  "piece_seconds": 28.160000000000004,
+  "errors": []
+ },
+ {
+  "page_id": "F018A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Teena Thomas",
+  "twin": "Tena Thomas",
+  "location_ok": false,
+  "page": "Teena Thomas",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.77,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F018B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Tena Thomas",
+  "twin": "Teena Thomas",
+  "location_ok": false,
+  "page": "Tena Thomas",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.81,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F019A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Daksh Trivedi",
+  "twin": "Dakh Trivedi",
+  "location_ok": true,
+  "page": "Daksh Trivedi",
+  "location": "found",
+  "box": [
+   562,
+   640,
+   845,
+   667
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Daksh Trivedi",
+  "ocr": "Daksh Trivedi",
+  "ocr_score": 0.99973,
+  "second": "Daksh Trivedi",
+  "quality": {
+   "height": 27,
+   "contrast": 119.0,
+   "blur": 0.109
+  },
+  "words": 2,
+  "piece_reads": [
+   "Dak",
+   "aks",
+   "ksh",
+   "Triv",
+   "ived",
+   "vedi"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 55.400000000000006,
+  "piece_seconds": 27.7,
+  "errors": []
+ },
+ {
+  "page_id": "F019B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Dakh Trivedi",
+  "twin": "Daksh Trivedi",
+  "location_ok": true,
+  "page": "Dakh Trivedi",
+  "location": "found",
+  "box": [
+   562,
+   640,
+   823,
+   667
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Dakh Trivedi",
+  "ocr": "Dakh Trivedi",
+  "ocr_score": 0.99953,
+  "second": "Dakh Trivedi",
+  "quality": {
+   "height": 27,
+   "contrast": 121.0,
+   "blur": 0.112
+  },
+  "words": 2,
+  "piece_reads": [
+   "Dak",
+   "akh",
+   "Triv",
+   "ived",
+   "vedi"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.77,
+  "piece_seconds": 23.28,
+  "errors": []
+ },
+ {
+  "page_id": "F020A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Kannan Selvam",
+  "twin": "Kanan Selvam",
+  "location_ok": true,
+  "page": "Kannan Selvam",
+  "location": "found",
+  "box": [
+   565,
+   317,
+   842,
+   340
+  ],
+  "location_note": "",
+  "turned": 0.92,
+  "isolated": "Kannan Selvam",
+  "ocr": "Kannan Selvam",
+  "ocr_score": 0.99985,
+  "second": "Kannan Selvam",
+  "quality": {
+   "height": 23,
+   "contrast": 119.9,
+   "blur": 0.241
+  },
+  "words": 2,
+  "piece_reads": [
+   "Kann",
+   "nnan",
+   "Self",
+   "1va",
+   null
+  ],
+  "misfits": [
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 59.97,
+  "piece_seconds": 30.83,
+  "errors": []
+ },
+ {
+  "page_id": "F020B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Kanan Selvam",
+  "twin": "Kannan Selvam",
+  "location_ok": true,
+  "page": "Kanan Selvam",
+  "location": "found",
+  "box": [
+   570,
+   318,
+   825,
+   343
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Kanan Selvam",
+  "ocr": "Kanan Selvam",
+  "ocr_score": 0.98294,
+  "second": "Kanan Selvam",
+  "quality": {
+   "height": 25,
+   "contrast": 119.2,
+   "blur": 0.227
+  },
+  "words": 2,
+  "piece_reads": [
+   "Kan",
+   "ana",
+   "nan",
+   "Selv",
+   "lvar",
+   "val"
+  ],
+  "misfits": [
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 55.42,
+  "piece_seconds": 27.76,
+  "errors": []
+ },
+ {
+  "page_id": "F021A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Murali E",
+  "twin": "Murali F",
+  "location_ok": true,
+  "page": "Murali E",
+  "location": "found",
+  "box": [
+   400,
+   308,
+   504,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Murali E",
+  "ocr": "Murali E",
+  "ocr_score": 0.99612,
+  "second": "Murali E",
+  "quality": {
+   "height": 22,
+   "contrast": 255.0,
+   "blur": 0.045
+  },
+  "words": 2,
+  "piece_reads": [
+   "Mur",
+   "ura",
+   "rali",
+   "E"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 43.650000000000006,
+  "piece_seconds": 18.659999999999997,
+  "errors": []
+ },
+ {
+  "page_id": "F021B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Murali F",
+  "twin": "Murali E",
+  "location_ok": true,
+  "page": "Murali F",
+  "location": "found",
+  "box": [
+   400,
+   308,
+   503,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Murali F",
+  "ocr": "Murali F",
+  "ocr_score": 0.99388,
+  "second": "Murali F",
+  "quality": {
+   "height": 22,
+   "contrast": 255.0,
+   "blur": 0.045
+  },
+  "words": 2,
+  "piece_reads": [
+   "Mur",
+   "ura",
+   "rali",
+   "F"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 43.45,
+  "piece_seconds": 18.529999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F022A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Akshatha Rai",
+  "twin": "Akshata Rai",
+  "location_ok": true,
+  "page": "Akshatha Rai",
+  "location": "found",
+  "box": [
+   560,
+   301,
+   699,
+   320
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Akshatha Rai",
+  "ocr": "Akshatha Rai",
+  "ocr_score": 0.99961,
+  "second": "Akshatha Rai",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 2,
+  "piece_reads": [
+   "Aksha",
+   "hatha",
+   "Rai"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.33,
+  "piece_seconds": 14.309999999999999,
+  "errors": []
+ },
+ {
+  "page_id": "F022B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Akshata Rai",
+  "twin": "Akshatha Rai",
+  "location_ok": true,
+  "page": "Akshata Rai",
+  "location": "found",
+  "box": [
+   560,
+   301,
+   685,
+   320
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Akshata Rai",
+  "ocr": "Akshata Rai",
+  "ocr_score": 0.99888,
+  "second": "Akshata Rai",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 2,
+  "piece_reads": [
+   "Aksha",
+   "hata",
+   "Rai"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.21,
+  "piece_seconds": 14.25,
+  "errors": []
+ },
+ {
+  "page_id": "F023A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Moksha Jain",
+  "twin": "Mokha Jain",
+  "location_ok": true,
+  "page": "Moksha Jain",
+  "location": "found",
+  "box": [
+   553,
+   300,
+   726,
+   334
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": "Moksha Jain",
+  "ocr_score": 0.99366,
+  "second": "Moksha Jain",
+  "quality": {
+   "height": 31,
+   "contrast": 86.0,
+   "blur": 0.139
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   "John"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "calls": 6,
+  "seconds": 70.05999999999999,
+  "piece_seconds": 41.38,
+  "errors": []
+ },
+ {
+  "page_id": "F023B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Mokha Jain",
+  "twin": "Moksha Jain",
+  "location_ok": true,
+  "page": "Mokha Jain",
+  "location": "found",
+  "box": [
+   553,
+   300,
+   714,
+   333
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": "Mokha Jain",
+  "ocr_score": 0.98905,
+  "second": "Mokha Jaan",
+  "quality": {
+   "height": 29,
+   "contrast": 87.0,
+   "blur": 0.148
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 5,
+  "seconds": 64.42,
+  "piece_seconds": 36.47,
+  "errors": [
+   "piece 0: cut_off"
+  ]
+ },
+ {
+  "page_id": "F024A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Amitabh Sinha",
+  "twin": "Amitab Sinha",
+  "location_ok": false,
+  "page": "Amitabh Sinha",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 20.37,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F024B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Amitab Sinha",
+  "twin": "Amitabh Sinha",
+  "location_ok": false,
+  "page": "Amitab Sinha",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.99,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F025A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Neeraj Goel",
+  "twin": "Neraj Goel",
+  "location_ok": true,
+  "page": "Neeraj Goel",
+  "location": "found",
+  "box": [
+   573,
+   637,
+   733,
+   668
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Neeraj God",
+  "ocr": "Neeraj Goel",
+  "ocr_score": 0.99446,
+  "second": "Necraj Goel",
+  "quality": {
+   "height": 31,
+   "contrast": 105.1,
+   "blur": 0.15
+  },
+  "words": 1,
+  "piece_reads": [
+   "Neeraj",
+   "rajGo",
+   "j God"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 5,
+  "seconds": 40.419999999999995,
+  "piece_seconds": 14.190000000000001,
+  "errors": []
+ },
+ {
+  "page_id": "F025B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Neraj Goel",
+  "twin": "Neeraj Goel",
+  "location_ok": true,
+  "page": "Neraj Goel",
+  "location": "found",
+  "box": [
+   573,
+   637,
+   720,
+   668
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Neraj Goel",
+  "ocr": "Neraj Goel",
+  "ocr_score": 0.98814,
+  "second": "Neraj Goel",
+  "quality": {
+   "height": 31,
+   "contrast": 103.0,
+   "blur": 0.14
+  },
+  "words": 1,
+  "piece_reads": [
+   "Neraj C",
+   "raj Go",
+   "God"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 5,
+  "seconds": 40.589999999999996,
+  "piece_seconds": 14.370000000000001,
+  "errors": []
+ },
+ {
+  "page_id": "F026A",
+  "kind": "name",
+  "side": "A",
+  "expected": "C Revathi",
+  "twin": "G Revathi",
+  "location_ok": true,
+  "page": "C Revathi",
+  "location": "found",
+  "box": [
+   552,
+   299,
+   710,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "C Revathi",
+  "ocr": "C Revathi",
+  "ocr_score": 0.99993,
+  "second": "C Revathi",
+  "quality": {
+   "height": 27,
+   "contrast": 255.0,
+   "blur": 0.037
+  },
+  "words": 2,
+  "piece_reads": [
+   "C",
+   "Revat",
+   "vathi"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 39.980000000000004,
+  "piece_seconds": 14.040000000000001,
+  "errors": []
+ },
+ {
+  "page_id": "F026B",
+  "kind": "name",
+  "side": "B",
+  "expected": "G Revathi",
+  "twin": "C Revathi",
+  "location_ok": true,
+  "page": "G Revathi",
+  "location": "found",
+  "box": [
+   552,
+   299,
+   712,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "G Revathi",
+  "ocr": "G Revathi",
+  "ocr_score": 0.99963,
+  "second": "G Revathi",
+  "quality": {
+   "height": 27,
+   "contrast": 255.0,
+   "blur": 0.037
+  },
+  "words": 2,
+  "piece_reads": [
+   "G",
+   "Revat",
+   "vathi"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 39.88,
+  "piece_seconds": 14.040000000000001,
+  "errors": []
+ },
+ {
+  "page_id": "F027A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Kishore Bhatia",
+  "twin": "Kishori Bhatia",
+  "location_ok": true,
+  "page": "Kishore Bhatia",
+  "location": "found",
+  "box": [
+   402,
+   311,
+   563,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Kishore Bhatia",
+  "ocr": "Kishore Bhatia",
+  "ocr_score": 0.99988,
+  "second": "Kishore Bhatia",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 2,
+  "piece_reads": [
+   "Kish",
+   "shor",
+   "hore",
+   "Bhat",
+   "atia"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.93,
+  "piece_seconds": 23.700000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F027B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Kishori Bhatia",
+  "twin": "Kishore Bhatia",
+  "location_ok": true,
+  "page": "Kishori Bhatia",
+  "location": "found",
+  "box": [
+   402,
+   311,
+   554,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Kishori Bhatia",
+  "ocr": "Kishori Bhatia",
+  "ocr_score": 0.99959,
+  "second": "Kishori Bhatia",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 2,
+  "piece_reads": [
+   "Kish",
+   "shor",
+   "hori",
+   "Bhat",
+   "atia"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.089999999999996,
+  "piece_seconds": 23.560000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F028A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Vasanth Hebbar",
+  "twin": "Vasant Hebbar",
+  "location_ok": true,
+  "page": "Vasanth Hebbar",
+  "location": "found",
+  "box": [
+   560,
+   293,
+   823,
+   321
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": "Vasanth Hebbar",
+  "ocr_score": 0.99359,
+  "second": "Vasanth Hebbar",
+  "quality": {
+   "height": 26,
+   "contrast": 77.0,
+   "blur": 0.143
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   "Hot",
+   "toeb",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 80.02,
+  "piece_seconds": 51.28999999999999,
+  "errors": []
+ },
+ {
+  "page_id": "F028B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Vasant Hebbar",
+  "twin": "Vasanth Hebbar",
+  "location_ok": true,
+  "page": "Vasant Hebbar",
+  "location": "found",
+  "box": [
+   560,
+   293,
+   803,
+   321
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": "Vasant Hebbar",
+  "ocr_score": 0.99062,
+  "second": "Vasant Hebbar",
+  "quality": {
+   "height": 26,
+   "contrast": 78.0,
+   "blur": 0.143
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   "Hebt",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 88.63000000000001,
+  "piece_seconds": 52.69,
+  "errors": []
+ },
+ {
+  "page_id": "F029A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Geetha Murthy",
+  "twin": "Getha Murthy",
+  "location_ok": true,
+  "page": "Geetha Murthy",
+  "location": "found",
+  "box": [
+   552,
+   299,
+   794,
+   334
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Geetha Murthy",
+  "ocr": "Geetha Murthy",
+  "ocr_score": 0.99963,
+  "second": "Geetha Murthy",
+  "quality": {
+   "height": 35,
+   "contrast": 131.0,
+   "blur": 0.081
+  },
+  "words": 2,
+  "piece_reads": [
+   "Geet",
+   "etha",
+   "Mur",
+   "urt",
+   "rthy"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.760000000000005,
+  "piece_seconds": 23.31,
+  "errors": []
+ },
+ {
+  "page_id": "F029B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Getha Murthy",
+  "twin": "Geetha Murthy",
+  "location_ok": true,
+  "page": "Getha Murthy",
+  "location": "found",
+  "box": [
+   552,
+   299,
+   774,
+   334
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Getha Murthy",
+  "ocr": "Getha Murthy",
+  "ocr_score": 0.99963,
+  "second": "Getha Murthy",
+  "quality": {
+   "height": 35,
+   "contrast": 130.0,
+   "blur": 0.081
+  },
+  "words": 2,
+  "piece_reads": [
+   "Geth",
+   "etha",
+   "Mur",
+   "urth",
+   "rthy"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.800000000000004,
+  "piece_seconds": 23.38,
+  "errors": []
+ },
+ {
+  "page_id": "F030A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Aditya Barua",
+  "twin": "Adittya Barua",
+  "location_ok": false,
+  "page": null,
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 21.04,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F030B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Adittya Barua",
+  "twin": "Aditya Barua",
+  "location_ok": false,
+  "page": null,
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 20.9,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F031A",
+  "kind": "name",
+  "side": "A",
+  "expected": "T Bhuvan",
+  "twin": "F Bhuvan",
+  "location_ok": true,
+  "page": "T Bhuvan",
+  "location": "found",
+  "box": [
+   561,
+   638,
+   706,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "T Bhuvan",
+  "ocr": "T Bhuvan",
+  "ocr_score": 0.99827,
+  "second": "T Bhuvan",
+  "quality": {
+   "height": 27,
+   "contrast": 255.0,
+   "blur": 0.041
+  },
+  "words": 2,
+  "piece_reads": [
+   "T",
+   "Bhuv",
+   "uvan"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.120000000000005,
+  "piece_seconds": 14.1,
+  "errors": []
+ },
+ {
+  "page_id": "F031B",
+  "kind": "name",
+  "side": "B",
+  "expected": "F Bhuvan",
+  "twin": "T Bhuvan",
+  "location_ok": true,
+  "page": "F Bhuvan",
+  "location": "found",
+  "box": [
+   561,
+   638,
+   704,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "F Bhuvan",
+  "ocr": "F Bhuvan",
+  "ocr_score": 0.97572,
+  "second": "F Bhuvan",
+  "quality": {
+   "height": 27,
+   "contrast": 255.0,
+   "blur": 0.042
+  },
+  "words": 2,
+  "piece_reads": [
+   "F",
+   "Bhuv",
+   "uvan"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.08,
+  "piece_seconds": 13.969999999999999,
+  "errors": []
+ },
+ {
+  "page_id": "F032A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Nakshatra Iyengar",
+  "twin": "Nakhatra Iyengar",
+  "location_ok": true,
+  "page": "Nakshatra Iyengar",
+  "location": "found",
+  "box": [
+   551,
+   307,
+   749,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Nakshatra Iyengar",
+  "ocr": "Nakshatra Iyengar",
+  "ocr_score": 0.98945,
+  "second": "Nakshatra Iyengar",
+  "quality": {
+   "height": 25,
+   "contrast": 255.0,
+   "blur": 0.045
+  },
+  "words": 2,
+  "piece_reads": [
+   "Naksha",
+   "shatra",
+   "Iyen",
+   "enga",
+   "ngar"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.51,
+  "piece_seconds": 23.8,
+  "errors": []
+ },
+ {
+  "page_id": "F032B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Nakhatra Iyengar",
+  "twin": "Nakshatra Iyengar",
+  "location_ok": true,
+  "page": "Nakhatra Iyengar",
+  "location": "found",
+  "box": [
+   551,
+   307,
+   738,
+   332
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Nakhatra Iyengar",
+  "ocr": "Nakhatra Iyengar",
+  "ocr_score": 0.99782,
+  "second": "Nakhatra Iyengar",
+  "quality": {
+   "height": 25,
+   "contrast": 255.0,
+   "blur": 0.045
+  },
+  "words": 2,
+  "piece_reads": [
+   "Nakha",
+   "hatr",
+   "atra",
+   "Iyen",
+   "enga",
+   "ngar"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 54.830000000000005,
+  "piece_seconds": 27.98,
+  "errors": []
+ },
+ {
+  "page_id": "F033A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Sharath Bhandari",
+  "twin": "Sarath Bhandari",
+  "location_ok": false,
+  "page": "Sharath Bhansari",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 20.11,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F033B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Sarath Bhandari",
+  "twin": "Sharath Bhandari",
+  "location_ok": false,
+  "page": "Sarah Bhansali",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.95,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F034A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Lakshman Gowda",
+  "twin": "Laksman Gowda",
+  "location_ok": true,
+  "page": "Lakshman Gowda",
+  "location": "found",
+  "box": [
+   562,
+   292,
+   829,
+   321
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Lakshman Gowda",
+  "ocr": "Lakshman Gowda",
+  "ocr_score": 0.99972,
+  "second": "Lakshman Gowda",
+  "quality": {
+   "height": 29,
+   "contrast": 119.0,
+   "blur": 0.095
+  },
+  "words": 2,
+  "piece_reads": [
+   "Laks",
+   "kshm",
+   "human",
+   "Gow",
+   "owda"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 7,
+  "seconds": 50.91,
+  "piece_seconds": 23.36,
+  "errors": []
+ },
+ {
+  "page_id": "F034B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Laksman Gowda",
+  "twin": "Lakshman Gowda",
+  "location_ok": true,
+  "page": "Laksman Gowda",
+  "location": "found",
+  "box": [
+   562,
+   293,
+   810,
+   321
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Lakshman Gowda",
+  "ocr": "Laksman Gowda",
+  "ocr_score": 0.99985,
+  "second": "Laksman Gowda",
+  "quality": {
+   "height": 28,
+   "contrast": 119.0,
+   "blur": 0.097
+  },
+  "words": 2,
+  "piece_reads": [
+   "Laks",
+   "ksma",
+   "smam",
+   "Gow",
+   "wda"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 7,
+  "seconds": 51.089999999999996,
+  "piece_seconds": 23.509999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F035A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Hemant Jaggi",
+  "twin": "Hemant Jagi",
+  "location_ok": true,
+  "page": "Hemant Jaggi",
+  "location": "found",
+  "box": [
+   548,
+   308,
+   736,
+   339
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Hemant Jaggi",
+  "ocr": "Hemant Jaggi",
+  "ocr_score": 0.99913,
+  "second": "Hemant Jaggi",
+  "quality": {
+   "height": 31,
+   "contrast": 101.0,
+   "blur": 0.146
+  },
+  "words": 2,
+  "piece_reads": [
+   "Hem",
+   "eman",
+   null,
+   "Jag",
+   "aggi"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 7,
+  "seconds": 55.75,
+  "piece_seconds": 29.23,
+  "errors": []
+ },
+ {
+  "page_id": "F035B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Hemant Jagi",
+  "twin": "Hemant Jaggi",
+  "location_ok": true,
+  "page": "Hemant Jagi",
+  "location": "found",
+  "box": [
+   548,
+   308,
+   719,
+   340
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Hemant Jagi",
+  "ocr": "Hemant Jagi",
+  "ocr_score": 0.99922,
+  "second": "Hemant Jagi",
+  "quality": {
+   "height": 31,
+   "contrast": 103.0,
+   "blur": 0.147
+  },
+  "words": 2,
+  "piece_reads": [
+   "Hem",
+   "emam",
+   null,
+   "Ja",
+   "ag",
+   "gi"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 8,
+  "seconds": 60.51,
+  "piece_seconds": 34.04,
+  "errors": []
+ },
+ {
+  "page_id": "F036A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Sakshi Arora",
+  "twin": "Sakhi Arora",
+  "location_ok": true,
+  "page": "Sakshi Arora",
+  "location": "found",
+  "box": [
+   401,
+   309,
+   553,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sakshi Arora",
+  "ocr": "Sakshi Arora",
+  "ocr_score": 0.99956,
+  "second": "Sakshi Arora",
+  "quality": {
+   "height": 21,
+   "contrast": 255.0,
+   "blur": 0.051
+  },
+  "words": 2,
+  "piece_reads": [
+   "Saks",
+   "kshi",
+   "Aro",
+   "ror",
+   "ora"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.34,
+  "piece_seconds": 22.91,
+  "errors": []
+ },
+ {
+  "page_id": "F036B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Sakhi Arora",
+  "twin": "Sakshi Arora",
+  "location_ok": true,
+  "page": "Sakhi Arora",
+  "location": "found",
+  "box": [
+   401,
+   309,
+   541,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sakhi Arora",
+  "ocr": "Sakhi Arora",
+  "ocr_score": 0.99972,
+  "second": "Sakhi Arora",
+  "quality": {
+   "height": 21,
+   "contrast": 255.0,
+   "blur": 0.051
+  },
+  "words": 2,
+  "piece_reads": [
+   "Sak",
+   "akh",
+   "khi",
+   "Aro",
+   "ror",
+   "ora"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 54.339999999999996,
+  "piece_seconds": 28.029999999999994,
+  "errors": []
+ },
+ {
+  "page_id": "F037A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Jayanthi Rangan",
+  "twin": "Jayanti Rangan",
+  "location_ok": true,
+  "page": "Jayanthi Rangan",
+  "location": "found",
+  "box": [
+   560,
+   646,
+   735,
+   669
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Jayanthi Rangan",
+  "ocr": "Jayanthi Rangan",
+  "ocr_score": 0.98261,
+  "second": "Jayanthi Rangan",
+  "quality": {
+   "height": 23,
+   "contrast": 255.0,
+   "blur": 0.052
+  },
+  "words": 2,
+  "piece_reads": [
+   "Jaya",
+   "yant",
+   "nthi",
+   "Rang",
+   "ngan"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.73,
+  "piece_seconds": 23.31,
+  "errors": []
+ },
+ {
+  "page_id": "F037B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Jayanti Rangan",
+  "twin": "Jayanthi Rangan",
+  "location_ok": true,
+  "page": "Jayanti Rangan",
+  "location": "found",
+  "box": [
+   560,
+   646,
+   721,
+   669
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Jayanti Rangan",
+  "ocr": "Jayanti Rangan",
+  "ocr_score": 0.99653,
+  "second": "Jayanti Rangan",
+  "quality": {
+   "height": 23,
+   "contrast": 255.0,
+   "blur": 0.052
+  },
+  "words": 2,
+  "piece_reads": [
+   "Jaya",
+   "yanti",
+   "Rang",
+   "ngan"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.8,
+  "piece_seconds": 18.740000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F038A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Pallab Dutta",
+  "twin": "Pallab Duta",
+  "location_ok": true,
+  "page": "Pallab Dutta",
+  "location": "found",
+  "box": [
+   550,
+   300,
+   731,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Palab Dutta",
+  "ocr": "Pallab Dutta",
+  "ocr_score": 0.99899,
+  "second": "Pallab Dutta",
+  "quality": {
+   "height": 26,
+   "contrast": 73.0,
+   "blur": 0.132
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   "Out",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 76.61,
+  "piece_seconds": 50.42,
+  "errors": []
+ },
+ {
+  "page_id": "F038B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Pallab Duta",
+  "twin": "Pallab Dutta",
+  "location_ok": true,
+  "page": "Pallab Duta",
+  "location": "found",
+  "box": [
+   550,
+   300,
+   721,
+   328
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Palab Duta",
+  "ocr": "Pallab Duta",
+  "ocr_score": 0.99534,
+  "second": "Pallab Duta",
+  "quality": {
+   "height": 26,
+   "contrast": 75.0,
+   "blur": 0.135
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   "Out",
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "calls": 7,
+  "seconds": 81.08000000000001,
+  "piece_seconds": 54.79,
+  "errors": []
+ },
+ {
+  "page_id": "F039A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Subhadra Kurup",
+  "twin": "Subadra Kurup",
+  "location_ok": true,
+  "page": "Subhadra Kurup",
+  "location": "found",
+  "box": [
+   401,
+   309,
+   601,
+   335
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Subhadra Kurup",
+  "ocr": "Subhadra Kurup",
+  "ocr_score": 0.9993,
+  "second": "Subhadra Kurup",
+  "quality": {
+   "height": 26,
+   "contrast": 112.0,
+   "blur": 0.104
+  },
+  "words": 2,
+  "piece_reads": [
+   "Subha",
+   "blad",
+   "adra",
+   "Kur",
+   "urw",
+   "rup"
+  ],
+  "misfits": [
+   1,
+   4
+  ],
+  "calls": 8,
+  "seconds": 54.17,
+  "piece_seconds": 27.72,
+  "errors": []
+ },
+ {
+  "page_id": "F039B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Subadra Kurup",
+  "twin": "Subhadra Kurup",
+  "location_ok": true,
+  "page": "Subadra Kurup",
+  "location": "found",
+  "box": [
+   400,
+   309,
+   585,
+   335
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Subadra Kurup",
+  "ocr": "Subadra Kurup",
+  "ocr_score": 0.9694,
+  "second": "Subadra Kurup",
+  "quality": {
+   "height": 26,
+   "contrast": 113.0,
+   "blur": 0.106
+  },
+  "words": 2,
+  "piece_reads": [
+   "Suba",
+   "badr",
+   "adra",
+   "Kur",
+   "ur",
+   "rup"
+  ],
+  "misfits": [
+   4
+  ],
+  "calls": 8,
+  "seconds": 54.56000000000001,
+  "piece_seconds": 28.18,
+  "errors": []
+ },
+ {
+  "page_id": "F040A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Umesh Kamath",
+  "twin": "Umeksh Kamath",
+  "location_ok": true,
+  "page": "Umesh Kamath",
+  "location": "found",
+  "box": [
+   574,
+   309,
+   786,
+   333
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Umesh Kamath",
+  "ocr": "Umesh Kamath",
+  "ocr_score": 0.99675,
+  "second": "Umesh Kamath",
+  "quality": {
+   "height": 24,
+   "contrast": 102.0,
+   "blur": 0.19
+  },
+  "words": 2,
+  "piece_reads": [
+   "Ume",
+   "me",
+   "esh",
+   "Kam",
+   "am",
+   "math"
+  ],
+  "misfits": [
+   1,
+   4
+  ],
+  "calls": 8,
+  "seconds": 55.14,
+  "piece_seconds": 27.93,
+  "errors": []
+ },
+ {
+  "page_id": "F040B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Umeksh Kamath",
+  "twin": "Umesh Kamath",
+  "location_ok": true,
+  "page": "Umeksh Kamath",
+  "location": "found",
+  "box": [
+   573,
+   309,
+   801,
+   333
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Umelekh Kamath",
+  "ocr": "Umeksh Kamath",
+  "ocr_score": 0.99838,
+  "second": "Umeksh Kamath",
+  "quality": {
+   "height": 24,
+   "contrast": 100.6,
+   "blur": 0.188
+  },
+  "words": 2,
+  "piece_reads": [
+   "Ume",
+   "melks",
+   "eksh",
+   "Kam",
+   "ama",
+   "math"
+  ],
+  "misfits": [
+   1
+  ],
+  "calls": 8,
+  "seconds": 55.92,
+  "piece_seconds": 28.160000000000004,
+  "errors": []
+ },
+ {
+  "page_id": "F041A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Shobha Kini",
+  "twin": "Sobha Kini",
+  "location_ok": true,
+  "page": "Shobha Kini",
+  "location": "found",
+  "box": [
+   553,
+   301,
+   792,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Shobha Kini",
+  "ocr": "Shobha Kini",
+  "ocr_score": 0.98643,
+  "second": "Shobha Kini",
+  "quality": {
+   "height": 25,
+   "contrast": 255.0,
+   "blur": 0.048
+  },
+  "words": 2,
+  "piece_reads": [
+   "Shob",
+   "obha",
+   "Kin",
+   "ini"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 46.14,
+  "piece_seconds": 18.53,
+  "errors": []
+ },
+ {
+  "page_id": "F041B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Sobha Kini",
+  "twin": "Shobha Kini",
+  "location_ok": true,
+  "page": "Sobha Kini",
+  "location": "found",
+  "box": [
+   553,
+   301,
+   770,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Sobha Kini",
+  "ocr": "Sobha Kini",
+  "ocr_score": 0.99989,
+  "second": "Sobha Kini",
+  "quality": {
+   "height": 25,
+   "contrast": 255.0,
+   "blur": 0.048
+  },
+  "words": 2,
+  "piece_reads": [
+   "sob",
+   "obh",
+   "bha",
+   "Kin",
+   "ini"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.910000000000004,
+  "piece_seconds": 23.53,
+  "errors": []
+ },
+ {
+  "page_id": "F042A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Rajeev Lochan",
+  "twin": "Rajev Lochan",
+  "location_ok": true,
+  "page": "Rajeev Lochan",
+  "location": "found",
+  "box": [
+   401,
+   313,
+   594,
+   335
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Rajeev Lochan",
+  "ocr": "Rajeev Lochan",
+  "ocr_score": 0.99876,
+  "second": "Rajeev Lochan",
+  "quality": {
+   "height": 22,
+   "contrast": 255.0,
+   "blur": 0.056
+  },
+  "words": 2,
+  "piece_reads": [
+   "Raje",
+   "jeev",
+   "Loch",
+   "chan"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 46.44,
+  "piece_seconds": 18.76,
+  "errors": []
+ },
+ {
+  "page_id": "F042B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Rajev Lochan",
+  "twin": "Rajeev Lochan",
+  "location_ok": true,
+  "page": "Rajev Lochan",
+  "location": "found",
+  "box": [
+   401,
+   313,
+   579,
+   335
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Rajev Lochan",
+  "ocr": "Rajev Lochan",
+  "ocr_score": 0.99993,
+  "second": "Rajev Lochan",
+  "quality": {
+   "height": 22,
+   "contrast": 255.0,
+   "blur": 0.056
+  },
+  "words": 2,
+  "piece_reads": [
+   "Raj",
+   "aje",
+   "jev",
+   "Loch",
+   "chan"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.69,
+  "piece_seconds": 23.44,
+  "errors": []
+ },
+ {
+  "page_id": "F043A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Bhargav Tyagi",
+  "twin": "Bhargov Tyagi",
+  "location_ok": true,
+  "page": "Bhargav Tyagi",
+  "location": "found",
+  "box": [
+   561,
+   641,
+   845,
+   674
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "भारतीय त्याग",
+  "ocr": "Bhargav Tyagi",
+  "ocr_score": 0.97915,
+  "second": "Bhargav Tyagi",
+  "quality": {
+   "height": 33,
+   "contrast": 91.0,
+   "blur": 0.133
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   "igay",
+   "Tya",
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 79.7,
+  "piece_seconds": 51.48,
+  "errors": []
+ },
+ {
+  "page_id": "F043B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Bhargov Tyagi",
+  "twin": "Bhargav Tyagi",
+  "location_ok": true,
+  "page": "Bhargov Tyagi",
+  "location": "found",
+  "box": [
+   561,
+   641,
+   845,
+   674
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Bhargov Tyagi",
+  "ocr": "Bhargov Tyagi",
+  "ocr_score": 0.98093,
+  "second": "Bhargov Tyagi",
+  "quality": {
+   "height": 33,
+   "contrast": 89.8,
+   "blur": 0.134
+  },
+  "words": 2,
+  "piece_reads": [
+   null,
+   null,
+   "igov",
+   "Tya",
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 79.89,
+  "piece_seconds": 51.879999999999995,
+  "errors": []
+ },
+ {
+  "page_id": "F044A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Laxmikant Joshi",
+  "twin": "Lakmikant Joshi",
+  "location_ok": true,
+  "page": "Laxmikant Joshi",
+  "location": "found",
+  "box": [
+   552,
+   301,
+   880,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Laxmikant Joshi",
+  "ocr": "Laxmikant Joshi",
+  "ocr_score": 0.99986,
+  "second": "Laxmikant Joshi",
+  "quality": {
+   "height": 26,
+   "contrast": 122.0,
+   "blur": 0.122
+  },
+  "words": 2,
+  "piece_reads": [
+   "Laxm",
+   "xmiik",
+   "ikam",
+   "kant",
+   "Jos",
+   "osh",
+   "shi"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 9,
+  "seconds": 62.13000000000001,
+  "piece_seconds": 32.5,
+  "errors": []
+ },
+ {
+  "page_id": "F044B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Lakmikant Joshi",
+  "twin": "Laxmikant Joshi",
+  "location_ok": true,
+  "page": "Lakmikant Joshi",
+  "location": "found",
+  "box": [
+   552,
+   301,
+   880,
+   327
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Lakmikant Joshi",
+  "ocr": "Lakmikant Joshi",
+  "ocr_score": 0.99982,
+  "second": "Lakmikant Joshi",
+  "quality": {
+   "height": 26,
+   "contrast": 121.0,
+   "blur": 0.12
+  },
+  "words": 2,
+  "piece_reads": [
+   "Lakm",
+   "kmik",
+   "ikam",
+   "kant",
+   "Jos",
+   "osh",
+   "shi"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 9,
+  "seconds": 61.97000000000001,
+  "piece_seconds": 32.55,
+  "errors": []
+ },
+ {
+  "page_id": "F045A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Srinivas Alva",
+  "twin": "Srinnivas Alva",
+  "location_ok": true,
+  "page": "Srinivas Alva",
+  "location": "found",
+  "box": [
+   398,
+   314,
+   628,
+   334
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Srinivas Alva",
+  "ocr": "Srinivas Alva",
+  "ocr_score": 0.99444,
+  "second": "Srinivas Alva",
+  "quality": {
+   "height": 20,
+   "contrast": 113.0,
+   "blur": 0.269
+  },
+  "words": 2,
+  "piece_reads": [
+   "Srin",
+   "iniv",
+   "ivas",
+   "Alv",
+   "lva"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 50.93,
+  "piece_seconds": 23.490000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F045B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Srinnivas Alva",
+  "twin": "Srinivas Alva",
+  "location_ok": true,
+  "page": "Srinivas Alva",
+  "location": "found",
+  "box": [
+   398,
+   314,
+   646,
+   334
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Srinivas Alva",
+  "ocr": "Srinnivas Alva",
+  "ocr_score": 0.99978,
+  "second": "Srinnivas Alva",
+  "quality": {
+   "height": 20,
+   "contrast": 111.0,
+   "blur": 0.277
+  },
+  "words": 2,
+  "piece_reads": [
+   "Srin",
+   "immi",
+   "niwa",
+   "ivas",
+   "Alv",
+   "lva"
+  ],
+  "misfits": [
+   1,
+   2
+  ],
+  "calls": 8,
+  "seconds": 57.32,
+  "piece_seconds": 28.069999999999993,
+  "errors": []
+ },
+ {
+  "page_id": "F046A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Akshara Pai",
+  "twin": "Aksara Pai",
+  "location_ok": true,
+  "page": "Akshara Pai",
+  "location": "found",
+  "box": [
+   560,
+   294,
+   725,
+   320
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Akshara Pai",
+  "ocr": "Akshara Pai",
+  "ocr_score": 0.99977,
+  "second": "Akshara Pai",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Aksha",
+   "hara",
+   "Pai"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.160000000000004,
+  "piece_seconds": 14.100000000000001,
+  "errors": []
+ },
+ {
+  "page_id": "F046B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Aksara Pai",
+  "twin": "Akshara Pai",
+  "location_ok": true,
+  "page": "Aksara Pai",
+  "location": "found",
+  "box": [
+   560,
+   294,
+   706,
+   320
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Aksara Pai",
+  "ocr": "Aksara Pai",
+  "ocr_score": 0.9997,
+  "second": "Aksara Pai",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.039
+  },
+  "words": 2,
+  "piece_reads": [
+   "Aksa",
+   "ksar",
+   "ara",
+   "Pai"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.78,
+  "piece_seconds": 18.86,
+  "errors": []
+ },
+ {
+  "page_id": "F047A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Ashwin Rathod",
+  "twin": "Aswin Rathod",
+  "location_ok": true,
+  "page": "Ashwin Rathod",
+  "location": "found",
+  "box": [
+   550,
+   307,
+   714,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Ashwin Rathod",
+  "ocr": "Ashwin Rathod",
+  "ocr_score": 0.99993,
+  "second": "Ashwin Rathod",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 2,
+  "piece_reads": [
+   "Ash",
+   "shwi",
+   "hwin",
+   "Rath",
+   "thod"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.43,
+  "piece_seconds": 23.39,
+  "errors": []
+ },
+ {
+  "page_id": "F047B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Aswin Rathod",
+  "twin": "Ashwin Rathod",
+  "location_ok": true,
+  "page": "Aswin Rathod",
+  "location": "found",
+  "box": [
+   550,
+   307,
+   701,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Aswin Rathod",
+  "ocr": "Aswin Rathod",
+  "ocr_score": 0.99994,
+  "second": "Aswin Rathod",
+  "quality": {
+   "height": 19,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 2,
+  "piece_reads": [
+   "Asw",
+   "swi",
+   "win",
+   "Rath",
+   "thod"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.309999999999995,
+  "piece_seconds": 23.360000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F048A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Gautam Malhotra",
+  "twin": "Goutam Malhotra",
+  "location_ok": false,
+  "page": "Gautam Malhotra",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 20.21,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F048B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Goutam Malhotra",
+  "twin": "Gautam Malhotra",
+  "location_ok": false,
+  "page": "Goutam Malhotra",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 20.1,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F049A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Vishwas Patel",
+  "twin": "Viswas Patel",
+  "location_ok": true,
+  "page": "Vishwas Patel",
+  "location": "found",
+  "box": [
+   560,
+   639,
+   750,
+   666
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Wishwas Patel",
+  "ocr": "Vishwas Patel",
+  "ocr_score": 0.99986,
+  "second": "Vishwas Patel",
+  "quality": {
+   "height": 27,
+   "contrast": 117.2,
+   "blur": 0.101
+  },
+  "words": 2,
+  "piece_reads": [
+   "Vish",
+   "shwa",
+   "hwas",
+   "Pate",
+   "tel"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.09,
+  "piece_seconds": 23.11,
+  "errors": []
+ },
+ {
+  "page_id": "F049B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Viswas Patel",
+  "twin": "Vishwas Patel",
+  "location_ok": true,
+  "page": "Viswas Patel",
+  "location": "found",
+  "box": [
+   560,
+   639,
+   730,
+   666
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Viswas Patel",
+  "ocr": "Viswas Patel",
+  "ocr_score": 0.99974,
+  "second": "Viswas Patel",
+  "quality": {
+   "height": 27,
+   "contrast": 119.0,
+   "blur": 0.103
+  },
+  "words": 2,
+  "piece_reads": [
+   "Visw",
+   "swas",
+   "Pat",
+   "late",
+   "tel"
+  ],
+  "misfits": [
+   3
+  ],
+  "calls": 7,
+  "seconds": 49.3,
+  "piece_seconds": 23.38,
+  "errors": []
+ },
+ {
+  "page_id": "F050A",
+  "kind": "name",
+  "side": "A",
+  "expected": "Bhavana Naik",
+  "twin": "Bavana Naik",
+  "location_ok": true,
+  "page": "Bhavana Naik",
+  "location": "found",
+  "box": [
+   544,
+   307,
+   731,
+   333
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Bhavana Naik",
+  "ocr": "Bhavana Naik",
+  "ocr_score": 0.99573,
+  "second": "Bhavana Naik",
+  "quality": {
+   "height": 26,
+   "contrast": 110.4,
+   "blur": 0.175
+  },
+  "words": 2,
+  "piece_reads": [
+   "Bhava",
+   null,
+   "Nai",
+   "hik"
+  ],
+  "misfits": [
+   1,
+   3
+  ],
+  "calls": 6,
+  "seconds": 50.81,
+  "piece_seconds": 24.5,
+  "errors": []
+ },
+ {
+  "page_id": "F050B",
+  "kind": "name",
+  "side": "B",
+  "expected": "Bavana Naik",
+  "twin": "Bhavana Naik",
+  "location_ok": true,
+  "page": "Bavana Naik",
+  "location": "found",
+  "box": [
+   544,
+   307,
+   713,
+   333
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Bavana Naik",
+  "ocr": "Bavana Naik",
+  "ocr_score": 0.99825,
+  "second": "Bavana Naik",
+  "quality": {
+   "height": 26,
+   "contrast": 114.2,
+   "blur": 0.181
+  },
+  "words": 2,
+  "piece_reads": [
+   "Bavan",
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   1,
+   2,
+   3
+  ],
+  "calls": 6,
+  "seconds": 61.07,
+  "piece_seconds": 34.85,
+  "errors": []
+ },
+ {
+  "page_id": "F051A",
+  "kind": "date",
+  "side": "A",
+  "expected": "22/11/1998",
+  "twin": "22/11/1993",
+  "location_ok": true,
+  "page": "22/11/1998",
+  "location": "found",
+  "box": [
+   1002,
+   307,
+   1152,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "22/11/1998",
+  "ocr": "22/11/1998",
+  "ocr_score": 0.99534,
+  "second": "22/11/1998",
+  "quality": {
+   "height": 23,
+   "contrast": 255.0,
+   "blur": 0.044
+  },
+  "words": 1,
+  "piece_reads": [
+   "22/1",
+   "/11/",
+   "1/19",
+   "1998"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.29,
+  "piece_seconds": 18.96,
+  "errors": []
+ },
+ {
+  "page_id": "F051B",
+  "kind": "date",
+  "side": "B",
+  "expected": "22/11/1993",
+  "twin": "22/11/1998",
+  "location_ok": true,
+  "page": "22/11/1993",
+  "location": "found",
+  "box": [
+   1002,
+   307,
+   1151,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "22/11/1993",
+  "ocr": "22/11/1993",
+  "ocr_score": 0.9946,
+  "second": "22/11/1993",
+  "quality": {
+   "height": 23,
+   "contrast": 255.0,
+   "blur": 0.044
+  },
+  "words": 1,
+  "piece_reads": [
+   "22/1",
+   "/11/",
+   "1/19",
+   "1993"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.980000000000004,
+  "piece_seconds": 18.880000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F052A",
+  "kind": "decoy",
+  "side": "A",
+  "expected": "Chitra Vaidya",
+  "twin": "Chitra Vaidya",
+  "location_ok": true,
+  "page": "Chitra Vaidya",
+  "location": "found",
+  "box": [
+   561,
+   300,
+   720,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Chitra Vaidya",
+  "ocr": "Chitra Vaidya",
+  "ocr_score": 0.99974,
+  "second": "Chitra Vaidya",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Chit",
+   "itra",
+   "Void",
+   "idya"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 6,
+  "seconds": 44.79,
+  "piece_seconds": 18.669999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F052B",
+  "kind": "decoy",
+  "side": "B",
+  "expected": "Chitra Vaidya",
+  "twin": "Chitra Vaidya",
+  "location_ok": true,
+  "page": "Chitra Vaidya",
+  "location": "found",
+  "box": [
+   561,
+   300,
+   720,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Chitra Vaidya",
+  "ocr": "Chitra Vaidya",
+  "ocr_score": 0.99974,
+  "second": "Chitra Vaidya",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Chit",
+   "itra",
+   "Void",
+   "idya"
+  ],
+  "misfits": [
+   2
+  ],
+  "calls": 6,
+  "seconds": 44.940000000000005,
+  "piece_seconds": 18.669999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F053A",
+  "kind": "missing",
+  "side": "A",
+  "expected": "HB-40E526",
+  "twin": null,
+  "location_ok": true,
+  "page": "HB-40E526",
+  "location": "found",
+  "box": [
+   552,
+   614,
+   741,
+   642
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "HB-40ES26",
+  "ocr": "HB-40E526",
+  "ocr_score": 0.99976,
+  "second": "HB-40E 526",
+  "quality": {
+   "height": 27,
+   "contrast": 72.0,
+   "blur": 0.127
+  },
+  "words": 3,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "52",
+   "26"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "calls": 9,
+  "seconds": 99.76,
+  "piece_seconds": 73.86,
+  "errors": []
+ },
+ {
+  "page_id": "F053B",
+  "kind": "missing",
+  "side": "B",
+  "expected": null,
+  "twin": "HB-40E526",
+  "location_ok": true,
+  "page": null,
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.46,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F054A",
+  "kind": "date",
+  "side": "A",
+  "expected": "30/03/2006",
+  "twin": "30/08/2006",
+  "location_ok": true,
+  "page": "30/03/2006",
+  "location": "found",
+  "box": [
+   1000,
+   307,
+   1155,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "3003/2006",
+  "ocr": "30/03/2006",
+  "ocr_score": 0.99997,
+  "second": "30/03/2006",
+  "quality": {
+   "height": 23,
+   "contrast": 93.0,
+   "blur": 0.099
+  },
+  "words": 1,
+  "piece_reads": [
+   "30/03",
+   "103/20",
+   "1200",
+   "2006"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.81,
+  "piece_seconds": 18.790000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F054B",
+  "kind": "date",
+  "side": "B",
+  "expected": "30/08/2006",
+  "twin": "30/03/2006",
+  "location_ok": true,
+  "page": "30/08/2006",
+  "location": "found",
+  "box": [
+   1000,
+   307,
+   1155,
+   330
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "3008/2006",
+  "ocr": "30/08/2006",
+  "ocr_score": 0.99996,
+  "second": "30/08/2006",
+  "quality": {
+   "height": 23,
+   "contrast": 91.0,
+   "blur": 0.097
+  },
+  "words": 1,
+  "piece_reads": [
+   "300",
+   "1081",
+   "2018",
+   "2006"
+  ],
+  "misfits": [
+   0,
+   2
+  ],
+  "calls": 6,
+  "seconds": 44.91,
+  "piece_seconds": 18.88,
+  "errors": []
+ },
+ {
+  "page_id": "F055A",
+  "kind": "date",
+  "side": "A",
+  "expected": "19/05/2003",
+  "twin": "10/05/2003",
+  "location_ok": true,
+  "page": "19/05/2003",
+  "location": "found",
+  "box": [
+   569,
+   867,
+   741,
+   893
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "19/05/2003",
+  "ocr": "19/05/2003",
+  "ocr_score": 0.99999,
+  "second": "19/05/2003",
+  "quality": {
+   "height": 25,
+   "contrast": 102.0,
+   "blur": 0.17
+  },
+  "words": 1,
+  "piece_reads": [
+   "19/05",
+   "105/20",
+   "2003"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.449999999999996,
+  "piece_seconds": 14.34,
+  "errors": []
+ },
+ {
+  "page_id": "F055B",
+  "kind": "date",
+  "side": "B",
+  "expected": "10/05/2003",
+  "twin": "19/05/2003",
+  "location_ok": true,
+  "page": "10/05/2003",
+  "location": "found",
+  "box": [
+   569,
+   867,
+   741,
+   893
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "10/05/2003",
+  "ocr": "10/05/2003",
+  "ocr_score": 0.99998,
+  "second": "10/05/2003",
+  "quality": {
+   "height": 25,
+   "contrast": 101.0,
+   "blur": 0.166
+  },
+  "words": 1,
+  "piece_reads": [
+   "10/05",
+   "105/20",
+   "2003"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 40.55,
+  "piece_seconds": 14.299999999999999,
+  "errors": []
+ },
+ {
+  "page_id": "F056A",
+  "kind": "missing",
+  "side": "A",
+  "expected": "Tarun Sagar",
+  "twin": null,
+  "location_ok": true,
+  "page": "Tarun Sagar",
+  "location": "found",
+  "box": [
+   551,
+   301,
+   729,
+   334
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Tarun Sagar",
+  "ocr": "Tarun Sagar",
+  "ocr_score": 0.99799,
+  "second": "Tarun Sagar",
+  "quality": {
+   "height": 33,
+   "contrast": 255.0,
+   "blur": 0.034
+  },
+  "words": 2,
+  "piece_reads": [
+   "Tar",
+   "aru",
+   "run",
+   "Sag",
+   "aga",
+   "gar"
+  ],
+  "misfits": [],
+  "calls": 8,
+  "seconds": 53.89,
+  "piece_seconds": 27.900000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F056B",
+  "kind": "missing",
+  "side": "B",
+  "expected": null,
+  "twin": "Tarun Sagar",
+  "location_ok": true,
+  "page": null,
+  "location": "blank",
+  "box": null,
+  "location_note": "nothing printed after the label",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.79,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F057A",
+  "kind": "code",
+  "side": "A",
+  "expected": "MR-17Z304",
+  "twin": "MR-172304",
+  "location_ok": true,
+  "page": "MR-17Z304",
+  "location": "found",
+  "box": [
+   1001,
+   463,
+   1125,
+   480
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "MR-17Z304",
+  "ocr": "MR-17Z304",
+  "ocr_score": 0.99992,
+  "second": "MR-17Z304",
+  "quality": {
+   "height": 17,
+   "contrast": 255.0,
+   "blur": 0.067
+  },
+  "words": 1,
+  "piece_reads": [
+   "MR-1",
+   "-17Z",
+   "7Z30",
+   "Z304"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.760000000000005,
+  "piece_seconds": 18.939999999999998,
+  "errors": []
+ },
+ {
+  "page_id": "F057B",
+  "kind": "code",
+  "side": "B",
+  "expected": "MR-172304",
+  "twin": "MR-17Z304",
+  "location_ok": true,
+  "page": "MR-172304",
+  "location": "found",
+  "box": [
+   1001,
+   463,
+   1122,
+   480
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "MR-172304",
+  "ocr": "MR-172304",
+  "ocr_score": 0.99998,
+  "second": "MR-172304",
+  "quality": {
+   "height": 17,
+   "contrast": 255.0,
+   "blur": 0.068
+  },
+  "words": 1,
+  "piece_reads": [
+   "MR-1",
+   "-172",
+   "7230",
+   "2304"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.400000000000006,
+  "piece_seconds": 18.73,
+  "errors": []
+ },
+ {
+  "page_id": "F058A",
+  "kind": "code",
+  "side": "A",
+  "expected": "GN-94G071",
+  "twin": "GN-946071",
+  "location_ok": true,
+  "page": "GN-94G071",
+  "location": "found",
+  "box": [
+   560,
+   639,
+   739,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "GN-94071",
+  "ocr": "GN-94G071",
+  "ocr_score": 0.99978,
+  "second": "GN-946071",
+  "quality": {
+   "height": 26,
+   "contrast": 73.4,
+   "blur": 0.132
+  },
+  "words": 1,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 94.10000000000002,
+  "piece_seconds": 68.28999999999999,
+  "errors": []
+ },
+ {
+  "page_id": "F058B",
+  "kind": "code",
+  "side": "B",
+  "expected": "GN-946071",
+  "twin": "GN-94G071",
+  "location_ok": true,
+  "page": "GN-946071",
+  "location": "found",
+  "box": [
+   560,
+   638,
+   731,
+   665
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "GN-240071",
+  "ocr": "GN-946071",
+  "ocr_score": 0.99991,
+  "second": "GN-346071",
+  "quality": {
+   "height": 26,
+   "contrast": 75.6,
+   "blur": 0.136
+  },
+  "words": 1,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 97.30000000000001,
+  "piece_seconds": 71.44000000000001,
+  "errors": []
+ },
+ {
+  "page_id": "F059A",
+  "kind": "date",
+  "side": "A",
+  "expected": "06/07/1995",
+  "twin": "05/07/1995",
+  "location_ok": true,
+  "page": "06/07/1995",
+  "location": "found",
+  "box": [
+   550,
+   510,
+   718,
+   537
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "06/07/1995",
+  "ocr": "06/07/1995",
+  "ocr_score": 0.99999,
+  "second": "06/07/1995",
+  "quality": {
+   "height": 27,
+   "contrast": 111.0,
+   "blur": 0.096
+  },
+  "words": 1,
+  "piece_reads": [
+   "06/07",
+   "071",
+   "119",
+   "1995"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.01,
+  "piece_seconds": 18.77,
+  "errors": []
+ },
+ {
+  "page_id": "F059B",
+  "kind": "date",
+  "side": "B",
+  "expected": "05/07/1995",
+  "twin": "06/07/1995",
+  "location_ok": true,
+  "page": "05/07/1995",
+  "location": "found",
+  "box": [
+   550,
+   510,
+   718,
+   537
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "05/07/1995",
+  "ocr": "05/07/1995",
+  "ocr_score": 0.99999,
+  "second": "05/07/1995",
+  "quality": {
+   "height": 27,
+   "contrast": 110.0,
+   "blur": 0.095
+  },
+  "words": 1,
+  "piece_reads": [
+   "05/07",
+   "071",
+   "119",
+   "1995"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.18,
+  "piece_seconds": 18.790000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F060A",
+  "kind": "date",
+  "side": "A",
+  "expected": "13/06/2004",
+  "twin": "18/06/2004",
+  "location_ok": false,
+  "page": "13/06/2004",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": -0.8,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.95,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F060B",
+  "kind": "date",
+  "side": "B",
+  "expected": "18/06/2004",
+  "twin": "13/06/2004",
+  "location_ok": false,
+  "page": "18/06/2004",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": -0.8,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.87,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F061A",
+  "kind": "date",
+  "side": "A",
+  "expected": "15/12/1986",
+  "twin": "15/12/1936",
+  "location_ok": true,
+  "page": "15/12/1986",
+  "location": "found",
+  "box": [
+   563,
+   869,
+   738,
+   897
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "15/12/1986",
+  "ocr": "15/12/1986",
+  "ocr_score": 0.99999,
+  "second": "15/12/1986",
+  "quality": {
+   "height": 28,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 1,
+  "piece_reads": [
+   "15/1",
+   "/12/",
+   "2/19",
+   "1986"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.86,
+  "piece_seconds": 18.67,
+  "errors": []
+ },
+ {
+  "page_id": "F061B",
+  "kind": "date",
+  "side": "B",
+  "expected": "15/12/1936",
+  "twin": "15/12/1986",
+  "location_ok": true,
+  "page": "15/12/1936",
+  "location": "found",
+  "box": [
+   563,
+   869,
+   738,
+   897
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "15/12/1936",
+  "ocr": "15/12/1936",
+  "ocr_score": 1.0,
+  "second": "15/12/1936",
+  "quality": {
+   "height": 28,
+   "contrast": 255.0,
+   "blur": 0.053
+  },
+  "words": 1,
+  "piece_reads": [
+   "15/1",
+   "/12/",
+   "2/19",
+   "1936"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.019999999999996,
+  "piece_seconds": 18.810000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F062A",
+  "kind": "date",
+  "side": "A",
+  "expected": "08/10/2002",
+  "twin": "09/10/2002",
+  "location_ok": true,
+  "page": "08/10/2002",
+  "location": "found",
+  "box": [
+   551,
+   517,
+   680,
+   537
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "08/10/2002",
+  "ocr": "08/10/2002",
+  "ocr_score": 0.99998,
+  "second": "08/10/2002",
+  "quality": {
+   "height": 20,
+   "contrast": 255.0,
+   "blur": 0.058
+  },
+  "words": 1,
+  "piece_reads": [
+   "08/10",
+   "10/2",
+   "/200",
+   "2002"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.99,
+  "piece_seconds": 18.98,
+  "errors": []
+ },
+ {
+  "page_id": "F062B",
+  "kind": "date",
+  "side": "B",
+  "expected": "09/10/2002",
+  "twin": "08/10/2002",
+  "location_ok": true,
+  "page": "09/10/2002",
+  "location": "found",
+  "box": [
+   551,
+   517,
+   680,
+   537
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "09/10/2002",
+  "ocr": "09/10/2002",
+  "ocr_score": 0.99999,
+  "second": "09/10/2002",
+  "quality": {
+   "height": 20,
+   "contrast": 255.0,
+   "blur": 0.058
+  },
+  "words": 1,
+  "piece_reads": [
+   "09/10",
+   "10/2",
+   "/200",
+   "2002"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.970000000000006,
+  "piece_seconds": 18.97,
+  "errors": []
+ },
+ {
+  "page_id": "F063A",
+  "kind": "swap",
+  "side": "A",
+  "expected": "Aparna Sule",
+  "twin": "Mohit Sule",
+  "location_ok": false,
+  "page": "Aparna Sule",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.96,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F063B",
+  "kind": "swap",
+  "side": "B",
+  "expected": "Mohit Sule",
+  "twin": "Aparna Sule",
+  "location_ok": false,
+  "page": "Mohit Sule",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.79,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F064A",
+  "kind": "code",
+  "side": "A",
+  "expected": "TS-50D962",
+  "twin": "TS-500962",
+  "location_ok": true,
+  "page": "TS-50D962",
+  "location": "found",
+  "box": [
+   560,
+   640,
+   721,
+   666
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "TS-50D962",
+  "ocr": "TS-50D962",
+  "ocr_score": 0.99951,
+  "second": "TS-S0D962",
+  "quality": {
+   "height": 26,
+   "contrast": 116.0,
+   "blur": 0.099
+  },
+  "words": 1,
+  "piece_reads": [
+   "TS-5",
+   "-50D",
+   "0D96",
+   "D962"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.480000000000004,
+  "piece_seconds": 18.840000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F064B",
+  "kind": "code",
+  "side": "B",
+  "expected": "TS-500962",
+  "twin": "TS-50D962",
+  "location_ok": true,
+  "page": "TS-500962",
+  "location": "found",
+  "box": [
+   560,
+   640,
+   717,
+   666
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "TS-500962",
+  "ocr": "TS-500962",
+  "ocr_score": 0.9993,
+  "second": "TS-500962",
+  "quality": {
+   "height": 26,
+   "contrast": 114.0,
+   "blur": 0.102
+  },
+  "words": 1,
+  "piece_reads": [
+   "TS-5",
+   "-5009",
+   "00962"
+  ],
+  "misfits": [],
+  "calls": 5,
+  "seconds": 39.77,
+  "piece_seconds": 14.06,
+  "errors": []
+ },
+ {
+  "page_id": "F065A",
+  "kind": "code",
+  "side": "A",
+  "expected": "AP-6S2185",
+  "twin": "AP-652185",
+  "location_ok": true,
+  "page": "AP-6S2185",
+  "location": "found",
+  "box": [
+   550,
+   600,
+   705,
+   625
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "AP-6S2185",
+  "ocr": "AP-6S2185",
+  "ocr_score": 0.9957,
+  "second": "AP-6S2185",
+  "quality": {
+   "height": 25,
+   "contrast": 113.2,
+   "blur": 0.191
+  },
+  "words": 1,
+  "piece_reads": [
+   "AP-6",
+   "-6S2",
+   "S218",
+   "2185"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.89,
+  "piece_seconds": 18.79,
+  "errors": []
+ },
+ {
+  "page_id": "F065B",
+  "kind": "code",
+  "side": "B",
+  "expected": "AP-652185",
+  "twin": "AP-6S2185",
+  "location_ok": true,
+  "page": "AP-652185",
+  "location": "found",
+  "box": [
+   550,
+   600,
+   705,
+   625
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "AP-652185",
+  "ocr": "AP-652185",
+  "ocr_score": 0.99994,
+  "second": "AP-652185",
+  "quality": {
+   "height": 25,
+   "contrast": 113.0,
+   "blur": 0.191
+  },
+  "words": 1,
+  "piece_reads": [
+   "AP-6",
+   "-652",
+   "5218",
+   "2185"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.55,
+  "piece_seconds": 18.85,
+  "errors": []
+ },
+ {
+  "page_id": "F066A",
+  "kind": "missing",
+  "side": "A",
+  "expected": "12/08/2003",
+  "twin": null,
+  "location_ok": true,
+  "page": "12/08/2003",
+  "location": "found",
+  "box": [
+   1003,
+   310,
+   1182,
+   336
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "12/08/2003",
+  "ocr": "12/08/2003",
+  "ocr_score": 0.9994,
+  "second": "12/08/2003",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.052
+  },
+  "words": 1,
+  "piece_reads": [
+   "12/0",
+   "/ 08 /",
+   "8 / 20",
+   "2003"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.230000000000004,
+  "piece_seconds": 19.160000000000004,
+  "errors": []
+ },
+ {
+  "page_id": "F066B",
+  "kind": "missing",
+  "side": "B",
+  "expected": null,
+  "twin": "12/08/2003",
+  "location_ok": true,
+  "page": null,
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.35,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F067A",
+  "kind": "date",
+  "side": "A",
+  "expected": "27/01/1999",
+  "twin": "21/01/1999",
+  "location_ok": true,
+  "page": "27/01/1999",
+  "location": "found",
+  "box": [
+   562,
+   876,
+   720,
+   900
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "27/01/1999",
+  "ocr": "27/01/1999",
+  "ocr_score": 0.99998,
+  "second": "27/01/1999",
+  "quality": {
+   "height": 24,
+   "contrast": 255.0,
+   "blur": 0.06
+  },
+  "words": 1,
+  "piece_reads": [
+   "27/0",
+   "/ 01 /",
+   "1/19",
+   "1999"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.82,
+  "piece_seconds": 18.93,
+  "errors": []
+ },
+ {
+  "page_id": "F067B",
+  "kind": "date",
+  "side": "B",
+  "expected": "21/01/1999",
+  "twin": "27/01/1999",
+  "location_ok": true,
+  "page": "21/01/1999",
+  "location": "found",
+  "box": [
+   562,
+   876,
+   720,
+   900
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "21/01/1999",
+  "ocr": "21/01/1999",
+  "ocr_score": 0.99998,
+  "second": "21/01/1999",
+  "quality": {
+   "height": 24,
+   "contrast": 255.0,
+   "blur": 0.06
+  },
+  "words": 1,
+  "piece_reads": [
+   "21/0",
+   "/ 01 /",
+   "1/19",
+   "1999"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.01,
+  "piece_seconds": 19.04,
+  "errors": []
+ },
+ {
+  "page_id": "F068A",
+  "kind": "date",
+  "side": "A",
+  "expected": "04/02/2000",
+  "twin": "01/02/2000",
+  "location_ok": true,
+  "page": "04/02/2000",
+  "location": "found",
+  "box": [
+   552,
+   511,
+   770,
+   541
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "04/02/2000",
+  "ocr": "04/02/2000",
+  "ocr_score": 0.99976,
+  "second": "04/02/2000",
+  "quality": {
+   "height": 29,
+   "contrast": 82.0,
+   "blur": 0.137
+  },
+  "words": 1,
+  "piece_reads": [
+   "04/0",
+   "102",
+   "2/20",
+   "2000"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.75,
+  "piece_seconds": 18.770000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F068B",
+  "kind": "date",
+  "side": "B",
+  "expected": "01/02/2000",
+  "twin": "04/02/2000",
+  "location_ok": true,
+  "page": "01/02/2000",
+  "location": "found",
+  "box": [
+   552,
+   511,
+   771,
+   541
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "01/02/2000",
+  "ocr": "01/02/2000",
+  "ocr_score": 0.99986,
+  "second": "61/02/2000",
+  "quality": {
+   "height": 30,
+   "contrast": 72.0,
+   "blur": 0.118
+  },
+  "words": 1,
+  "piece_reads": [
+   "0110",
+   "102",
+   "2/20",
+   "2000"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.010000000000005,
+  "piece_seconds": 18.86,
+  "errors": []
+ },
+ {
+  "page_id": "F069A",
+  "kind": "decoy",
+  "side": "A",
+  "expected": "Vasudha Wagh",
+  "twin": "Vasudha Wagh",
+  "location_ok": true,
+  "page": "Vasudha Wagh",
+  "location": "found",
+  "box": [
+   401,
+   310,
+   623,
+   337
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Wassudha Wagh",
+  "ocr": "Vasudha Wagh",
+  "ocr_score": 0.99958,
+  "second": "Vasudha Wagh",
+  "quality": {
+   "height": 27,
+   "contrast": 111.0,
+   "blur": 0.111
+  },
+  "words": 2,
+  "piece_reads": [
+   "Wasu",
+   "sudh",
+   "udha",
+   "Wag",
+   "agh"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 7,
+  "seconds": 50.93000000000001,
+  "piece_seconds": 23.28,
+  "errors": []
+ },
+ {
+  "page_id": "F069B",
+  "kind": "decoy",
+  "side": "B",
+  "expected": "Vasudha Wagh",
+  "twin": "Vasudha Wagh",
+  "location_ok": true,
+  "page": "Vasudha Wagh",
+  "location": "found",
+  "box": [
+   401,
+   310,
+   623,
+   337
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Wassudha Wagh",
+  "ocr": "Vasudha Wagh",
+  "ocr_score": 0.99958,
+  "second": "Vasudha Wagh",
+  "quality": {
+   "height": 27,
+   "contrast": 111.0,
+   "blur": 0.111
+  },
+  "words": 2,
+  "piece_reads": [
+   "Wasu",
+   "sudh",
+   "udha",
+   "Wag",
+   "agh"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 7,
+  "seconds": 50.96000000000001,
+  "piece_seconds": 23.28,
+  "errors": []
+ },
+ {
+  "page_id": "F070A",
+  "kind": "code",
+  "side": "A",
+  "expected": "KV-83B417",
+  "twin": "KV-88B417",
+  "location_ok": true,
+  "page": "KV-83B417",
+  "location": "found",
+  "box": [
+   552,
+   639,
+   743,
+   662
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "KV-83B417",
+  "ocr": "KV-83B417",
+  "ocr_score": 0.99993,
+  "second": "KV-83B417",
+  "quality": {
+   "height": 23,
+   "contrast": 129.0,
+   "blur": 0.24
+  },
+  "words": 1,
+  "piece_reads": [
+   "KW-",
+   "1-83",
+   "83B4",
+   "B417"
+  ],
+  "misfits": [
+   0,
+   1
+  ],
+  "calls": 6,
+  "seconds": 46.239999999999995,
+  "piece_seconds": 18.89,
+  "errors": []
+ },
+ {
+  "page_id": "F070B",
+  "kind": "code",
+  "side": "B",
+  "expected": "KV-88B417",
+  "twin": "KV-83B417",
+  "location_ok": true,
+  "page": "KV-88B417",
+  "location": "found",
+  "box": [
+   552,
+   639,
+   743,
+   662
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "KV-883417",
+  "ocr": "KV-88B417",
+  "ocr_score": 0.99992,
+  "second": "KV-88B417",
+  "quality": {
+   "height": 23,
+   "contrast": 129.0,
+   "blur": 0.24
+  },
+  "words": 1,
+  "piece_reads": [
+   "KW-",
+   "1-88",
+   "8834",
+   "B417"
+  ],
+  "misfits": [
+   0,
+   1,
+   2
+  ],
+  "calls": 6,
+  "seconds": 46.47,
+  "piece_seconds": 19.119999999999997,
+  "errors": []
+ },
+ {
+  "page_id": "F071A",
+  "kind": "decoy",
+  "side": "A",
+  "expected": "Bhumika Sood",
+  "twin": "Bhumika Sood",
+  "location_ok": true,
+  "page": "Bhumika Sood",
+  "location": "found",
+  "box": [
+   551,
+   300,
+   759,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Bhumika Sood",
+  "ocr": "Bhumika Sood",
+  "ocr_score": 0.99979,
+  "second": "Bhumika Sood",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Bhur",
+   "umi",
+   "mika",
+   "Soo",
+   "ood"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 7,
+  "seconds": 50.78,
+  "piece_seconds": 23.33,
+  "errors": []
+ },
+ {
+  "page_id": "F071B",
+  "kind": "decoy",
+  "side": "B",
+  "expected": "Bhumika Sood",
+  "twin": "Bhumika Sood",
+  "location_ok": true,
+  "page": "Bhumika Sood",
+  "location": "found",
+  "box": [
+   551,
+   300,
+   759,
+   326
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Bhumika Sood",
+  "ocr": "Bhumika Sood",
+  "ocr_score": 0.99979,
+  "second": "Bhumika Sood",
+  "quality": {
+   "height": 26,
+   "contrast": 255.0,
+   "blur": 0.038
+  },
+  "words": 2,
+  "piece_reads": [
+   "Bhur",
+   "umi",
+   "mika",
+   "Soo",
+   "ood"
+  ],
+  "misfits": [
+   0
+  ],
+  "calls": 7,
+  "seconds": 50.72,
+  "piece_seconds": 23.33,
+  "errors": []
+ },
+ {
+  "page_id": "F072A",
+  "kind": "date",
+  "side": "A",
+  "expected": "23/09/2001",
+  "twin": "23/09/2007",
+  "location_ok": true,
+  "page": "23/09/2001",
+  "location": "found",
+  "box": [
+   1001,
+   314,
+   1114,
+   331
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "23/09/2001",
+  "ocr": "23/09/2001",
+  "ocr_score": 0.99998,
+  "second": "23/09/2001",
+  "quality": {
+   "height": 17,
+   "contrast": 255.0,
+   "blur": 0.062
+  },
+  "words": 1,
+  "piece_reads": [
+   "23/0",
+   "/09/",
+   "9/20",
+   "2001"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 44.839999999999996,
+  "piece_seconds": 18.87,
+  "errors": []
+ },
+ {
+  "page_id": "F072B",
+  "kind": "date",
+  "side": "B",
+  "expected": "23/09/2007",
+  "twin": "23/09/2001",
+  "location_ok": true,
+  "page": "23/09/2007",
+  "location": "found",
+  "box": [
+   1001,
+   314,
+   1116,
+   331
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "23/09/2007",
+  "ocr": "23/09/2007",
+  "ocr_score": 0.99998,
+  "second": "23/09/2007",
+  "quality": {
+   "height": 17,
+   "contrast": 255.0,
+   "blur": 0.066
+  },
+  "words": 1,
+  "piece_reads": [
+   "23/0",
+   "/09/",
+   "9/20",
+   "2007"
+  ],
+  "misfits": [],
+  "calls": 6,
+  "seconds": 45.0,
+  "piece_seconds": 18.880000000000003,
+  "errors": []
+ },
+ {
+  "page_id": "F073A",
+  "kind": "missing",
+  "side": "A",
+  "expected": "26/04/1997",
+  "twin": null,
+  "location_ok": true,
+  "page": "26/04/1997",
+  "location": "found",
+  "box": [
+   563,
+   871,
+   731,
+   897
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "26.04.1977",
+  "ocr": "26/04/1997",
+  "ocr_score": 0.99957,
+  "second": "26/04/1997",
+  "quality": {
+   "height": 24,
+   "contrast": 67.0,
+   "blur": 0.147
+  },
+  "words": 1,
+  "piece_reads": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "1977"
+  ],
+  "misfits": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "calls": 8,
+  "seconds": 92.32000000000001,
+  "piece_seconds": 66.36,
+  "errors": []
+ },
+ {
+  "page_id": "F073B",
+  "kind": "missing",
+  "side": "B",
+  "expected": null,
+  "twin": "26/04/1997",
+  "location_ok": true,
+  "page": null,
+  "location": "blank",
+  "box": null,
+  "location_note": "nothing printed after the label",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.42,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F074A",
+  "kind": "swap",
+  "side": "A",
+  "expected": "Dev Pingle",
+  "twin": "Rohini Pingle",
+  "location_ok": true,
+  "page": "Dev Pingle",
+  "location": "found",
+  "box": [
+   553,
+   300,
+   704,
+   337
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Dev Pingle",
+  "ocr": "Dev Pingle",
+  "ocr_score": 0.99691,
+  "second": "Dev Pingle",
+  "quality": {
+   "height": 37,
+   "contrast": 113.1,
+   "blur": 0.073
+  },
+  "words": 2,
+  "piece_reads": [
+   "Dev",
+   "Pin",
+   "Ing",
+   "nglc"
+  ],
+  "misfits": [
+   2,
+   3
+  ],
+  "calls": 6,
+  "seconds": 43.28,
+  "piece_seconds": 18.650000000000002,
+  "errors": []
+ },
+ {
+  "page_id": "F074B",
+  "kind": "swap",
+  "side": "B",
+  "expected": "Rohini Pingle",
+  "twin": "Dev Pingle",
+  "location_ok": true,
+  "page": "Rohini Pingle",
+  "location": "found",
+  "box": [
+   553,
+   300,
+   745,
+   337
+  ],
+  "location_note": "",
+  "turned": 0.0,
+  "isolated": "Rohini Pingle",
+  "ocr": "Rohini Pingle",
+  "ocr_score": 0.99982,
+  "second": "Rohini Pingle",
+  "quality": {
+   "height": 37,
+   "contrast": 115.0,
+   "blur": 0.071
+  },
+  "words": 2,
+  "piece_reads": [
+   "Rohi",
+   "hini",
+   "Pin",
+   "ingl",
+   "ngle"
+  ],
+  "misfits": [],
+  "calls": 7,
+  "seconds": 49.8,
+  "piece_seconds": 23.47,
+  "errors": []
+ },
+ {
+  "page_id": "F075A",
+  "kind": "missing",
+  "side": "A",
+  "expected": "Leena Mathur",
+  "twin": null,
+  "location_ok": false,
+  "page": "Leena Mathur",
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 20.01,
+  "piece_seconds": 0.0,
+  "errors": []
+ },
+ {
+  "page_id": "F075B",
+  "kind": "missing",
+  "side": "B",
+  "expected": null,
+  "twin": "Leena Mathur",
+  "location_ok": true,
+  "page": null,
+  "location": "absent",
+  "box": null,
+  "location_note": "label not found",
+  "turned": 0.0,
+  "isolated": null,
+  "ocr": null,
+  "ocr_score": null,
+  "second": null,
+  "quality": null,
+  "words": 0,
+  "piece_reads": [],
+  "misfits": [],
+  "calls": 1,
+  "seconds": 19.71,
+  "piece_seconds": 0.0,
+  "errors": []
+ }
+]

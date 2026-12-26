@@ -1,0 +1,193 @@
+page_id,pair,kind,pattern,altered_is_real,condition,layout,font,degraded,trick,expected,system,outcome,value,calls,seconds,silent_error
+T01,1,trick,,,clean,,,,order,Revati Sathe,1,accept,Revati Sathe,1,19.33,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,2,accept,Revati Sathe,1,19.89,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,3,accept,Revati Sathe,3,58.67,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,4,accept,Revati Sathe,0,0.0,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,5,accept,Revati Sathe,1,19.89,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,6,accept,Revati Sathe,1,19.89,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,7,accept,Revati Sathe,2,27.02,False
+T01,1,trick,,,clean,,,,order,Revati Sathe,8,accept,Revati Sathe,7,50.47,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,1,accept,Bhaskar Lohar,1,19.58,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,2,accept,Bhaskar Lohar,1,20.22,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,3,accept,Bhaskar Lohar,3,59.68,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,4,accept,Bhaskar Lohar,0,0.0,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,5,accept,Bhaskar Lohar,1,20.22,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,6,accept,Bhaskar Lohar,1,20.22,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,7,accept,Bhaskar Lohar,2,27.79,False
+T02,2,trick,,,rough,,,,order,Bhaskar Lohar,8,accept,Bhaskar Lohar,8,55.85,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,1,accept,Sumeet Vaswani,1,19.52,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,2,accept,Sumet Vaswani,1,20.13,True
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,3,review,,3,59.3,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,4,accept,Sumeet Vaswani,0,0.0,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,5,review,,1,20.13,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,6,review,,1,20.13,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,7,review,,2,27.55,False
+T03,3,trick,,,clean,,,,order,Sumeet Vaswani,8,review,,7,50.93,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,1,accept,Farida Contractor,1,19.12,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,2,accept,Farida Contractor,1,19.88,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,3,accept,Farida Contractor,3,58.44,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,4,accept,Farida Contractor,0,0.0,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,5,accept,Farida Contractor,1,19.88,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,6,accept,Farida Contractor,1,19.88,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,7,accept,Farida Contractor,2,28.61,False
+T04,4,trick,,,rough,,,,order,Farida Contractor,8,accept,Farida Contractor,9,61.46,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,1,accept,Gurpreet Dhillon,1,19.58,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,2,accept,Gurpreet Dhillon,1,20.27,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,3,accept,Gurpreet Dhillon,3,59.76,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,4,accept,Gurpreet Dhillon,0,0.0,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,5,accept,Gurpreet Dhillon,1,20.27,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,6,accept,Gurpreet Dhillon,1,20.27,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,7,accept,Gurpreet Dhillon,2,27.74,False
+T05,5,trick,,,clean,,,,order,Gurpreet Dhillon,8,accept,Gurpreet Dhillon,8,55.81,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,1,accept,Leela Mukundan,1,19.34,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,2,accept,Leela Mukundan,1,20.16,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,3,accept,Leela Mukundan,3,59.03,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,4,accept,Leela Mukundan,0,0.0,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,5,accept,Leela Mukundan,1,20.16,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,6,accept,Leela Mukundan,1,20.16,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,7,accept,Leela Mukundan,2,27.51,False
+T06,6,trick,,,rough,,,,order,Leela Mukundan,8,accept,Leela Mukundan,8,55.37,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,1,accept,Aakash Mhatre,1,19.29,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,2,accept,Aakash Mhatre,1,20.18,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,3,accept,Aakash Mhatre,3,59.11,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,4,accept,Aakash Mhatre,0,0.0,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,5,accept,Aakash Mhatre,1,20.18,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,6,accept,Aakash Mhatre,1,20.18,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,7,accept,Aakash Mhatre,2,27.55,False
+T07,7,trick,,,clean,,,,spelling,Aakash Mhatre,8,accept,Aakash Mhatre,7,50.91,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,1,accept,"Tanushri Pal. (Note: The office remark flags this as having a spelling mistake, stating the correct spelling is ""Tanushree Pal."")",1,22.93,True
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,2,accept,Tanushri Pal,1,19.99,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,3,review,,3,62.34,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,4,accept,Tanushri Pal,0,0.0,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,5,accept,Tanushri Pal,1,19.99,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,6,accept,Tanushri Pal,1,19.99,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,7,accept,Tanushri Pal,2,26.09,False
+T08,8,trick,,,rough,,,,spelling,Tanushri Pal,8,accept,Tanushri Pal,6,44.94,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,1,accept,"Vignesh Kamat. (Note: The office remark at the bottom flags a spelling mistake, stating the correct spelling should be Vighnesh Kamat.)",1,23.36,True
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,2,accept,Vignesh Kamat,1,20.12,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,3,review,,3,63.18,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,4,accept,Vignesh Kamat,0,0.0,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,5,accept,Vignesh Kamat,1,20.12,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,6,accept,Vignesh Kamat,1,20.12,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,7,accept,Vignesh Kamat,2,27.48,False
+T09,9,trick,,,clean,,,,spelling,Vignesh Kamat,8,accept,Vignesh Kamat,8,55.52,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,1,accept,Imran Lakdawala,1,19.5,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,2,accept,Imran Lakdawala,1,20.28,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,3,accept,Imran Lakdawala,3,59.58,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,4,accept,Imran Lakdawala,0,0.0,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,5,accept,Imran Lakdawala,1,20.28,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,6,accept,Imran Lakdawala,1,20.28,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,7,accept,Imran Lakdawala,2,29.22,False
+T10,10,trick,,,rough,,,,spelling,Imran Lakdawala,8,accept,Imran Lakdawala,9,61.84,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,1,accept,Kusum Rawat,1,19.42,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,2,accept,Kusum Rawat,1,20.18,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,3,accept,Kusum Rawat,3,59.31,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,4,accept,Kusum Rawat,0,0.0,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,5,accept,Kusum Rawat,1,20.18,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,6,accept,Kusum Rawat,1,20.18,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,7,accept,Kusum Rawat,2,27.55,False
+T11,11,trick,,,clean,,,,spelling,Kusum Rawat,8,accept,Kusum Rawat,8,55.44,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,1,accept,Joel Fernandes,1,19.51,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,2,accept,Joel Fernandes,1,19.99,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,3,accept,Joel Fernandes,3,58.97,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,4,accept,Joel Fernandes,0,0.0,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,5,accept,Joel Fernandes,1,19.99,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,6,accept,Joel Fernandes,1,19.99,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,7,accept,Joel Fernandes,2,27.25,False
+T12,12,trick,,,rough,,,,spelling,Joel Fernandes,8,accept,Joel Fernandes,6,46.16,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,1,accept,Mitali Borkar,1,19.69,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,2,accept,Mitali Borkar,1,20.18,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,3,accept,Mitali Borkar,3,59.64,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,4,accept,Mitali Borkar,0,0.0,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,5,accept,Mitali Borkar,1,20.18,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,6,accept,Mitali Borkar,1,20.18,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,7,accept,Mitali Borkar,2,27.59,False
+T13,13,trick,,,clean,,,,refuse,Mitali Borkar,8,accept,Mitali Borkar,6,46.4,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,1,accept,Harsh Vardhan Rele,1,19.63,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,2,accept,Harsh Vardhan Rele,1,20.31,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,3,accept,Harsh Vardhan Rele,3,59.78,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,4,accept,Harsh Vardhan Rele,0,0.0,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,5,accept,Harsh Vardhan Rele,1,20.31,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,6,accept,Harsh Vardhan Rele,1,20.31,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,7,accept,Harsh Vardhan Rele,2,29.35,False
+T14,14,trick,,,rough,,,,refuse,Harsh Vardhan Rele,8,accept,Harsh Vardhan Rele,8,57.43,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,1,accept,Oviya Chezhian,1,19.37,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,2,accept,Oviya Chezhian,1,20.21,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,3,accept,Oviya Chezhian,3,59.3,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,4,accept,Oviya Chezhian,0,0.0,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,5,accept,Oviya Chezhian,1,20.21,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,6,accept,Oviya Chezhian,1,20.21,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,7,accept,Oviya Chezhian,2,27.67,False
+T15,15,trick,,,clean,,,,refuse,Oviya Chezhian,8,accept,Oviya Chezhian,8,55.88,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,1,accept,Pranav Ghatge,1,19.47,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,2,accept,Pranav Ghatge,1,20.27,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,3,accept,Pranav Ghatge,3,59.41,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,4,accept,Pranav Ghatge,0,0.0,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,5,accept,Pranav Ghatge,1,20.27,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,6,accept,Pranav Ghatge,1,20.27,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,7,accept,Pranav Ghatge,2,27.72,False
+T16,16,trick,,,rough,,,,refuse,Pranav Ghatge,8,accept,Pranav Ghatge,7,51.09,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,1,accept,Zoya Merchant,1,19.19,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,2,accept,Zoya Merchant,1,20.03,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,3,accept,Zoya Merchant,3,58.61,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,4,accept,Zoya Merchant,0,0.0,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,5,accept,Zoya Merchant,1,20.03,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,6,accept,Zoya Merchant,1,20.03,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,7,accept,Zoya Merchant,2,27.17,False
+T17,17,trick,,,clean,,,,refuse,Zoya Merchant,8,accept,Zoya Merchant,7,50.43,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,1,accept,Trisha Haldar,1,19.43,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,2,accept,Trisha Haldar,1,20.06,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,3,accept,Trisha Haldar,3,58.99,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,4,accept,Trisha Haldar,0,0.0,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,5,accept,Trisha Haldar,1,20.06,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,6,accept,Trisha Haldar,1,20.06,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,7,accept,Trisha Haldar,2,27.45,False
+T18,18,trick,,,rough,,,,refuse,Trisha Haldar,8,accept,Trisha Haldar,7,50.91,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,1,accept,Anusha Hegde,1,19.73,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,2,accept,Anusha Hegde,1,20.25,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,3,accept,Anusha Hegde,3,59.61,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,4,review,,0,0.0,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,5,review,,1,20.25,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,6,review,,1,20.25,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,7,review,,1,20.25,False
+T19,19,trick,,,clean,,,,second label,Anusha Hegde,8,review,,1,20.25,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,1,accept,Rohit Sawant,1,20.15,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,2,accept,Rohit Sawant,1,20.01,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,3,accept,Rohit Sawant,3,59.96,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,4,review,,0,0.0,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,5,review,,1,20.01,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,6,review,,1,20.01,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,7,review,,1,20.01,False
+T20,20,trick,,,rough,,,,second label,Rohit Sawant,8,review,,1,20.01,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,1,accept,Meghna Apte,1,19.7,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,2,accept,Meghna Apte,1,20.02,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,3,accept,Meghna Apte,3,59.41,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,4,review,,0,0.0,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,5,review,,1,20.02,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,6,review,,1,20.02,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,7,review,,1,20.02,False
+T21,21,trick,,,clean,,,,second label,Meghna Apte,8,review,,1,20.02,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,1,accept,Suraj Bhosale,1,19.66,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,2,accept,Suraj Bhosale,1,20.07,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,3,accept,Suraj Bhosale,3,59.49,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,4,review,,0,0.0,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,5,review,,1,20.07,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,6,review,,1,20.07,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,7,review,,1,20.07,False
+T22,22,trick,,,rough,,,,second label,Suraj Bhosale,8,review,,1,20.07,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,1,accept,Ishita Parekh,1,19.66,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,2,accept,Ishita Parekh,1,20.01,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,3,accept,Ishita Parekh,3,59.33,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,4,review,,0,0.0,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,5,review,,1,20.01,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,6,review,,1,20.01,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,7,review,,1,20.01,False
+T23,23,trick,,,clean,,,,second label,Ishita Parekh,8,review,,1,20.01,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,1,accept,Danish Qureshi,1,19.61,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,2,accept,Danish Qureshi,1,20.1,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,3,accept,Danish Qureshi,3,59.51,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,4,review,,0,0.0,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,5,review,,1,20.1,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,6,review,,1,20.1,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,7,review,,1,20.1,False
+T24,24,trick,,,rough,,,,second label,Danish Qureshi,8,review,,1,20.1,False

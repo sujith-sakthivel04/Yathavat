@@ -1,0 +1,167 @@
+{
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "code": "a361d93eeefe",
+ "scores": {
+  "1": {
+   "fields": 24,
+   "silent": 2,
+   "silent_per_1000": 83.33333333333333,
+   "silent_ci": [
+    0.0,
+    208.33333333333334
+   ],
+   "accepted_readable": 1.0,
+   "accepted_ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 24,
+   "review": 0,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 1.0,
+   "seconds": 19.82375
+  },
+  "2": {
+   "fields": 24,
+   "silent": 1,
+   "silent_per_1000": 41.666666666666664,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 1.0,
+   "accepted_ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 24,
+   "review": 0,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 1.0,
+   "seconds": 20.117083333333333
+  },
+  "3": {
+   "fields": 24,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 0.875,
+   "accepted_ci": [
+    0.75,
+    1.0
+   ],
+   "accept": 21,
+   "review": 3,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 3.0,
+   "seconds": 59.60041666666666
+  },
+  "4": {
+   "fields": 24,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 0.75,
+   "accepted_ci": [
+    0.5833333333333334,
+    0.9166666666666666
+   ],
+   "accept": 18,
+   "review": 6,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 0.0,
+   "seconds": 0.0
+  },
+  "5": {
+   "fields": 24,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 0.7083333333333334,
+   "accepted_ci": [
+    0.5416666666666666,
+    0.875
+   ],
+   "accept": 17,
+   "review": 7,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 1.0,
+   "seconds": 20.117083333333333
+  },
+  "6": {
+   "fields": 24,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 0.7083333333333334,
+   "accepted_ci": [
+    0.5416666666666666,
+    0.875
+   ],
+   "accept": 17,
+   "review": 7,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 1.0,
+   "seconds": 20.117083333333333
+  },
+  "7": {
+   "fields": 24,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 0.7083333333333334,
+   "accepted_ci": [
+    0.5416666666666666,
+    0.875
+   ],
+   "accept": 17,
+   "review": 7,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 1.75,
+   "seconds": 25.782083333333333
+  },
+  "8": {
+   "fields": 24,
+   "silent": 0,
+   "silent_per_1000": 0.0,
+   "silent_ci": [
+    0.0,
+    125.0
+   ],
+   "accepted_readable": 0.7083333333333334,
+   "accepted_ci": [
+    0.5416666666666666,
+    0.875
+   ],
+   "accept": 17,
+   "review": 7,
+   "abstain": 0,
+   "job_error": 0,
+   "calls": 5.833333333333333,
+   "seconds": 44.887499999999996
+  }
+ }
+}

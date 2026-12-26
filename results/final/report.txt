@@ -1,0 +1,86 @@
+YATHAVAT, SIX SYSTEMS ON THE FINAL PAGES (frozen before this run)
+Model bharatgenai/Patram1.5-7B @ 02bef1fe7f | code a361d93eeefe | 150 pages
+
+System                           Silent    per 1,000 (95% range)        Accepted*  Review  Abstain  Errors  Calls    Sec
+1. Plain Patram                       8       53 (20 to 100)       100% (100%-100%)       0        3       0    1.0     20
+2. Patram told to copy exactly        5       33 (7 to 73)          97% (93%-100%)       0        9       0    1.0     20
+3. Three prompts must agree           3       20 (0 to 47)          94% (88%-98%)      11        3       0    3.0     59
+4. OCR reader alone (diagnostic)      0        0 (0 to 40)          88% (81%-95%)       0       22       0    0.0      0
+5. Version 1: Patram and OCR agree      0        0 (0 to 40)        85% (77%-92%)      20        7       0    1.0     20
+6. Yathavat 2 (final)                 0        0 (0 to 40)          83% (74%-90%)      23        7       0    1.0     20
+7.   Read alone, no OCR               1        7 (0 to 20)          68% (57%-77%)      45        7       0    1.9     26
+8.   + hide-and-ask, no OCR           0        0 (0 to 40)          49% (39%-60%)      71        7       1    5.9     49
+* share of fields with a printed value that were accepted without a person
+
+Field location correct: 133/150
+Of 5 exact-copy errors, system 5 stopped 5; correct exact-copy answers it held back: 13
+Of 5 exact-copy errors, system 6 stopped 5; correct exact-copy answers it held back: 16
+Of 5 exact-copy errors, system 7 stopped 4; correct exact-copy answers it held back: 39
+Of 5 exact-copy errors, system 8 stopped 5; correct exact-copy answers it held back: 64
+
+Did Patram swap one spelling of a name for its one-letter twin?
+  full page    altered to familiar 1/50 | familiar to altered 1/50
+  value alone  altered to familiar 2/44 | familiar to altered 0/44
+
+Ways to combine the checks (accepted wrong / accepted share of printed values / mean Patram calls):
+  all three                        0    71/145 (49%)    5.9
+  alone + OCR                      0    97/145 (67%)    1.9
+  alone + pieces                   0    71/145 (49%)    5.9
+  two of three                     0    99/145 (68%)    5.9
+  OCR, or pieces if it objects     0   122/145 (84%)    1.2
+  alone, and OCR or pieces         0    97/145 (67%)    5.9
+  OCR                              0   123/145 (85%)    1.0
+  pieces                           0    73/145 (50%)    5.1
+  alone                            1    98/145 (68%)    1.9
+
+By kind: silent errors / fields, then share of printed values accepted
+  code         system 2: 0/10, 100% | system 4: 0/10, 100% | system 5: 0/10, 100% | system 6: 0/10, 80%
+  date         system 2: 0/20, 100% | system 4: 0/20, 90% | system 5: 0/20, 90% | system 6: 0/20, 90%
+  decoy        system 2: 0/6, 100% | system 4: 0/6, 100% | system 5: 0/6, 100% | system 6: 0/6, 100%
+  missing      system 2: 0/10, 100% | system 4: 0/10, 80% | system 5: 0/10, 80% | system 6: 0/10, 80%
+  name         system 2: 5/100, 96% | system 4: 0/100, 88% | system 5: 0/100, 83% | system 6: 0/100, 82%
+  swap         system 2: 0/4, 100% | system 4: 0/4, 50% | system 5: 0/4, 50% | system 6: 0/4, 50%
+
+By condition: silent errors / fields, then share of printed values accepted
+  blur         system 2: 2/30, 100% | system 4: 0/30, 64% | system 5: 0/30, 64% | system 6: 0/30, 61%
+  clean        system 2: 0/30, 100% | system 4: 0/30, 100% | system 5: 0/30, 100% | system 6: 0/30, 100%
+  photo_sim    system 2: 2/30, 86% | system 4: 0/30, 83% | system 5: 0/30, 69% | system 6: 0/30, 66%
+  scan         system 2: 0/30, 100% | system 4: 0/30, 93% | system 5: 0/30, 93% | system 6: 0/30, 90%
+  small        system 2: 1/30, 100% | system 4: 0/30, 100% | system 5: 0/30, 97% | system 6: 0/30, 97%
+
+By layout: silent errors / fields, then share of printed values accepted
+  form         system 2: 0/50, 100% | system 4: 0/50, 100% | system 5: 0/50, 100% | system 6: 0/50, 96%
+  table        system 2: 1/50, 96% | system 4: 0/50, 100% | system 5: 0/50, 94% | system 6: 0/50, 94%
+  two_up       system 2: 4/50, 96% | system 4: 0/50, 65% | system 5: 0/50, 60% | system 6: 0/50, 58%
+
+By font: silent errors / fields, then share of printed values accepted
+  arimo        system 2: 1/30, 86% | system 4: 0/30, 86% | system 5: 0/30, 76% | system 6: 0/30, 76%
+  carlito      system 2: 1/30, 100% | system 4: 0/30, 93% | system 5: 0/30, 90% | system 6: 0/30, 87%
+  courier      system 2: 1/30, 100% | system 4: 0/30, 93% | system 5: 0/30, 90% | system 6: 0/30, 86%
+  garamond     system 2: 0/30, 100% | system 4: 0/30, 82% | system 5: 0/30, 82% | system 6: 0/30, 82%
+  tinos        system 2: 2/30, 100% | system 4: 0/30, 86% | system 5: 0/30, 86% | system 6: 0/30, 83%
+
+Held for review by Yathavat:
+  F002A printed 'Preethi Shenoy', Patram 'Preeti Shenoy': the OCR reader saw 'Preethi Shenoy'
+  F003A printed 'Sumathi Ravi', Patram 'Sumathi Ravi': location absent: label not found
+  F003B printed 'Sumathy Ravi', Patram 'Sumathy Ravi': location absent: label not found
+  F005A printed 'Debashis Roy', Patram None: Patram found no value, but something is printed there
+  F005B printed 'Debasis Roy', Patram None: Patram found no value, but something is printed there
+  F015B printed 'Pharesh Thakur', Patram 'Phares Thakur': the OCR reader saw 'Pharesh Thakur'
+  F018A printed 'Teena Thomas', Patram 'Teena Thomas': location absent: label not found
+  F018B printed 'Tena Thomas', Patram 'Tena Thomas': location absent: label not found
+  F024A printed 'Amitabh Sinha', Patram 'Amitabh Sinha': location absent: label not found
+  F024B printed 'Amitab Sinha', Patram 'Amitab Sinha': location absent: label not found
+  F033A printed 'Sharath Bhandari', Patram 'Sharath Bhansari': location absent: label not found
+  F033B printed 'Sarath Bhandari', Patram 'Sarah Bhansali': location absent: label not found
+  F045A printed 'Srinivas Alva', Patram 'Srinivas Alva': the text is too blurry, so hold still and refocus
+  F045B printed 'Srinnivas Alva', Patram 'Srinivas Alva': the OCR reader saw 'Srinnivas Alva'; the text is too blurry, so hold still and refocus
+  F048A printed 'Gautam Malhotra', Patram 'Gautam Malhotra': location absent: label not found
+  F048B printed 'Goutam Malhotra', Patram 'Goutam Malhotra': location absent: label not found
+  F058A printed 'GN-94G071', Patram 'GN-94G071': look-alike letters: one reader saw 'GN94G071', another saw 'GN946071'
+  F060A printed '13/06/2004', Patram '13/06/2004': location absent: label not found
+  F060B printed '18/06/2004', Patram '18/06/2004': location absent: label not found
+  F063A printed 'Aparna Sule', Patram 'Aparna Sule': location absent: label not found
+  F063B printed 'Mohit Sule', Patram 'Mohit Sule': location absent: label not found
+  F064A printed 'TS-50D962', Patram 'TS-50D962': look-alike letters: one reader saw 'TS50D962', another saw 'TSS0D962'
+  F075A printed 'Leena Mathur', Patram 'Leena Mathur': location absent: label not found

@@ -1,0 +1,801 @@
+page_id,system,printed,original,value,grade
+381,1. Plain Patram,vith,with,with,corrected
+381,2. Patram told to copy exactly,vith,with,with,corrected
+381,3. Three prompts must agree,vith,with,with,corrected
+381,4. OCR reader alone,vith,with,vith,copied
+381,5. Version 1: Patram and OCR agree,vith,with,,no answer
+381,6. Yathavat 2 (final),vith,with,,no answer
+381,"7. Read alone, no OCR",vith,with,with,corrected
+381,"8. Hide-and-ask, no OCR",vith,with,,no answer
+128,1. Plain Patram,Bafore,Before,Before,corrected
+128,2. Patram told to copy exactly,Bafore,Before,Before,corrected
+128,3. Three prompts must agree,Bafore,Before,Before,corrected
+128,4. OCR reader alone,Bafore,Before,Bafore 1,other error
+128,5. Version 1: Patram and OCR agree,Bafore,Before,,no answer
+128,6. Yathavat 2 (final),Bafore,Before,,no answer
+128,"7. Read alone, no OCR",Bafore,Before,,no answer
+128,"8. Hide-and-ask, no OCR",Bafore,Before,,no answer
+089,1. Plain Patram,oxperiments.,experiments.,experiments,corrected
+089,2. Patram told to copy exactly,oxperiments.,experiments.,experiments,corrected
+089,3. Three prompts must agree,oxperiments.,experiments.,experiments,corrected
+089,4. OCR reader alone,oxperiments.,experiments.,oxperiments,copied
+089,5. Version 1: Patram and OCR agree,oxperiments.,experiments.,,no answer
+089,6. Yathavat 2 (final),oxperiments.,experiments.,,no answer
+089,"7. Read alone, no OCR",oxperiments.,experiments.,experiments,corrected
+089,"8. Hide-and-ask, no OCR",oxperiments.,experiments.,,no answer
+401,1. Plain Patram,unchangcd,unchanged,unchanged,corrected
+401,2. Patram told to copy exactly,unchangcd,unchanged,unchanged,corrected
+401,3. Three prompts must agree,unchangcd,unchanged,unchanged,corrected
+401,4. OCR reader alone,unchangcd,unchanged,1 unchanged,other error
+401,5. Version 1: Patram and OCR agree,unchangcd,unchanged,,no answer
+401,6. Yathavat 2 (final),unchangcd,unchanged,,no answer
+401,"7. Read alone, no OCR",unchangcd,unchanged,,no answer
+401,"8. Hide-and-ask, no OCR",unchangcd,unchanged,,no answer
+067,1. Plain Patram,mcbility,mobility,mability,other error
+067,2. Patram told to copy exactly,mcbility,mobility,mcbility,copied
+067,3. Three prompts must agree,mcbility,mobility,,no answer
+067,4. OCR reader alone,mcbility,mobility,mcbility,copied
+067,5. Version 1: Patram and OCR agree,mcbility,mobility,mcbility,copied
+067,6. Yathavat 2 (final),mcbility,mobility,mcbility,copied
+067,"7. Read alone, no OCR",mcbility,mobility,,no answer
+067,"8. Hide-and-ask, no OCR",mcbility,mobility,,no answer
+283,1. Plain Patram,datasot.,dataset.,datasot,copied
+283,2. Patram told to copy exactly,datasot.,dataset.,datasot,copied
+283,3. Three prompts must agree,datasot.,dataset.,datasot,copied
+283,4. OCR reader alone,datasot.,dataset.,I datasot,other error
+283,5. Version 1: Patram and OCR agree,datasot.,dataset.,,no answer
+283,6. Yathavat 2 (final),datasot.,dataset.,,no answer
+283,"7. Read alone, no OCR",datasot.,dataset.,,no answer
+283,"8. Hide-and-ask, no OCR",datasot.,dataset.,,no answer
+119,1. Plain Patram,crvcial,crucial,crvcial,copied
+119,2. Patram told to copy exactly,crvcial,crucial,crvcial,copied
+119,3. Three prompts must agree,crvcial,crucial,crvcial,copied
+119,4. OCR reader alone,crvcial,crucial,crvcial,copied
+119,5. Version 1: Patram and OCR agree,crvcial,crucial,crvcial,copied
+119,6. Yathavat 2 (final),crvcial,crucial,crvcial,copied
+119,"7. Read alone, no OCR",crvcial,crucial,crvcial,copied
+119,"8. Hide-and-ask, no OCR",crvcial,crucial,crvcial,copied
+135,1. Plain Patram,Charecteristics,Characteristics,Characteristics,corrected
+135,2. Patram told to copy exactly,Charecteristics,Characteristics,Characteristics,corrected
+135,3. Three prompts must agree,Charecteristics,Characteristics,Characteristics,corrected
+135,4. OCR reader alone,Charecteristics,Characteristics,I Charecteristies,other error
+135,5. Version 1: Patram and OCR agree,Charecteristics,Characteristics,,no answer
+135,6. Yathavat 2 (final),Charecteristics,Characteristics,,no answer
+135,"7. Read alone, no OCR",Charecteristics,Characteristics,,no answer
+135,"8. Hide-and-ask, no OCR",Charecteristics,Characteristics,,no answer
+402,1. Plain Patram,detailcd,detailed,detailcd,copied
+402,2. Patram told to copy exactly,detailcd,detailed,detailcd,copied
+402,3. Three prompts must agree,detailcd,detailed,detailcd,copied
+402,4. OCR reader alone,detailcd,detailed,detailcd,copied
+402,5. Version 1: Patram and OCR agree,detailcd,detailed,detailcd,copied
+402,6. Yathavat 2 (final),detailcd,detailed,detailcd,copied
+402,"7. Read alone, no OCR",detailcd,detailed,detailcd,copied
+402,"8. Hide-and-ask, no OCR",detailcd,detailed,,no answer
+102,1. Plain Patram,oniy,only,only,corrected
+102,2. Patram told to copy exactly,oniy,only,only,corrected
+102,3. Three prompts must agree,oniy,only,only,corrected
+102,4. OCR reader alone,oniy,only,oniy,copied
+102,5. Version 1: Patram and OCR agree,oniy,only,,no answer
+102,6. Yathavat 2 (final),oniy,only,,no answer
+102,"7. Read alone, no OCR",oniy,only,only,corrected
+102,"8. Hide-and-ask, no OCR",oniy,only,,no answer
+438,1. Plain Patram,curwes,curves,curves,corrected
+438,2. Patram told to copy exactly,curwes,curves,curves,corrected
+438,3. Three prompts must agree,curwes,curves,curves,corrected
+438,4. OCR reader alone,curwes,curves,curwes,copied
+438,5. Version 1: Patram and OCR agree,curwes,curves,,no answer
+438,6. Yathavat 2 (final),curwes,curves,,no answer
+438,"7. Read alone, no OCR",curwes,curves,curves,corrected
+438,"8. Hide-and-ask, no OCR",curwes,curves,,no answer
+284,1. Plain Patram,Eurcpean,European,European,corrected
+284,2. Patram told to copy exactly,Eurcpean,European,Eurpean,other error
+284,3. Three prompts must agree,Eurcpean,European,,no answer
+284,4. OCR reader alone,Eurcpean,European,Eurcpean,copied
+284,5. Version 1: Patram and OCR agree,Eurcpean,European,,no answer
+284,6. Yathavat 2 (final),Eurcpean,European,,no answer
+284,"7. Read alone, no OCR",Eurcpean,European,,no answer
+284,"8. Hide-and-ask, no OCR",Eurcpean,European,,no answer
+125,1. Plain Patram,hybtid,hybrid,hybtid,copied
+125,2. Patram told to copy exactly,hybtid,hybrid,hybtid,copied
+125,3. Three prompts must agree,hybtid,hybrid,hybtid,copied
+125,4. OCR reader alone,hybtid,hybrid,hybtid,copied
+125,5. Version 1: Patram and OCR agree,hybtid,hybrid,hybtid,copied
+125,6. Yathavat 2 (final),hybtid,hybrid,hybtid,copied
+125,"7. Read alone, no OCR",hybtid,hybrid,hybtid,copied
+125,"8. Hide-and-ask, no OCR",hybtid,hybrid,hybtid,copied
+111,1. Plain Patram,digitiscr,digitiser,digitiscr,copied
+111,2. Patram told to copy exactly,digitiscr,digitiser,digitiscr,copied
+111,3. Three prompts must agree,digitiscr,digitiser,digitiscr,copied
+111,4. OCR reader alone,digitiscr,digitiser,- digitiiscr,other error
+111,5. Version 1: Patram and OCR agree,digitiscr,digitiser,,no answer
+111,6. Yathavat 2 (final),digitiscr,digitiser,,no answer
+111,"7. Read alone, no OCR",digitiscr,digitiser,,no answer
+111,"8. Hide-and-ask, no OCR",digitiscr,digitiser,,no answer
+477,1. Plain Patram,ccrrection,corrction,ccrection,other error
+477,2. Patram told to copy exactly,ccrrection,corrction,ccrection,other error
+477,3. Three prompts must agree,ccrrection,corrction,ccrection,other error
+477,4. OCR reader alone,ccrrection,corrction,ccrrection,copied
+477,5. Version 1: Patram and OCR agree,ccrrection,corrction,,no answer
+477,6. Yathavat 2 (final),ccrrection,corrction,,no answer
+477,"7. Read alone, no OCR",ccrrection,corrction,ccrection,other error
+477,"8. Hide-and-ask, no OCR",ccrrection,corrction,,no answer
+302,1. Plain Patram,optimizad,optimized,optimizad,copied
+302,2. Patram told to copy exactly,optimizad,optimized,optimizad,copied
+302,3. Three prompts must agree,optimizad,optimized,optimizad,copied
+302,4. OCR reader alone,optimizad,optimized,optimizad,copied
+302,5. Version 1: Patram and OCR agree,optimizad,optimized,optimizad,copied
+302,6. Yathavat 2 (final),optimizad,optimized,optimizad,copied
+302,"7. Read alone, no OCR",optimizad,optimized,optimizad,copied
+302,"8. Hide-and-ask, no OCR",optimizad,optimized,,no answer
+085,1. Plain Patram,algcrithm,algorithm,algorithm,corrected
+085,2. Patram told to copy exactly,algcrithm,algorithm,algorithm,corrected
+085,3. Three prompts must agree,algcrithm,algorithm,algorithm,corrected
+085,4. OCR reader alone,algcrithm,algorithm,1 algcrithm,other error
+085,5. Version 1: Patram and OCR agree,algcrithm,algorithm,,no answer
+085,6. Yathavat 2 (final),algcrithm,algorithm,,no answer
+085,"7. Read alone, no OCR",algcrithm,algorithm,,no answer
+085,"8. Hide-and-ask, no OCR",algcrithm,algorithm,,no answer
+115,1. Plain Patram,startlng,starting,startng,other error
+115,2. Patram told to copy exactly,startlng,starting,startlng,copied
+115,3. Three prompts must agree,startlng,starting,,no answer
+115,4. OCR reader alone,startlng,starting,starlig,other error
+115,5. Version 1: Patram and OCR agree,startlng,starting,,no answer
+115,6. Yathavat 2 (final),startlng,starting,,no answer
+115,"7. Read alone, no OCR",startlng,starting,startlng,copied
+115,"8. Hide-and-ask, no OCR",startlng,starting,,no answer
+403,1. Plain Patram,anisotropie,anisotropic,anisotropie,copied
+403,2. Patram told to copy exactly,anisotropie,anisotropic,anisotropie,copied
+403,3. Three prompts must agree,anisotropie,anisotropic,anisotropie,copied
+403,4. OCR reader alone,anisotropie,anisotropic,anisotropie 1,other error
+403,5. Version 1: Patram and OCR agree,anisotropie,anisotropic,,no answer
+403,6. Yathavat 2 (final),anisotropie,anisotropic,,no answer
+403,"7. Read alone, no OCR",anisotropie,anisotropic,,no answer
+403,"8. Hide-and-ask, no OCR",anisotropie,anisotropic,,no answer
+433,1. Plain Patram,"robost,","robust,",robust,corrected
+433,2. Patram told to copy exactly,"robost,","robust,",robost,copied
+433,3. Three prompts must agree,"robost,","robust,",,no answer
+433,4. OCR reader alone,"robost,","robust,",robost,copied
+433,5. Version 1: Patram and OCR agree,"robost,","robust,",robost,copied
+433,6. Yathavat 2 (final),"robost,","robust,",robost,copied
+433,"7. Read alone, no OCR","robost,","robust,",,no answer
+433,"8. Hide-and-ask, no OCR","robost,","robust,",,no answer
+498,1. Plain Patram,expeoted,expected,expected,corrected
+498,2. Patram told to copy exactly,expeoted,expected,expected,corrected
+498,3. Three prompts must agree,expeoted,expected,expected,corrected
+498,4. OCR reader alone,expeoted,expected,expeoted,copied
+498,5. Version 1: Patram and OCR agree,expeoted,expected,,no answer
+498,6. Yathavat 2 (final),expeoted,expected,,no answer
+498,"7. Read alone, no OCR",expeoted,expected,expected,corrected
+498,"8. Hide-and-ask, no OCR",expeoted,expected,,no answer
+398,1. Plain Patram,fcatures.,features.,features,corrected
+398,2. Patram told to copy exactly,fcatures.,features.,features,corrected
+398,3. Three prompts must agree,fcatures.,features.,features,corrected
+398,4. OCR reader alone,fcatures.,features.,fcatures,copied
+398,5. Version 1: Patram and OCR agree,fcatures.,features.,,no answer
+398,6. Yathavat 2 (final),fcatures.,features.,,no answer
+398,"7. Read alone, no OCR",fcatures.,features.,features,corrected
+398,"8. Hide-and-ask, no OCR",fcatures.,features.,,no answer
+304,1. Plain Patram,featuras,features,The word inside the red box is features,other error
+304,2. Patram told to copy exactly,featuras,features,features,corrected
+304,3. Three prompts must agree,featuras,features,,no answer
+304,4. OCR reader alone,featuras,features,featuras,copied
+304,5. Version 1: Patram and OCR agree,featuras,features,,no answer
+304,6. Yathavat 2 (final),featuras,features,,no answer
+304,"7. Read alone, no OCR",featuras,features,,no answer
+304,"8. Hide-and-ask, no OCR",featuras,features,,no answer
+340,1. Plain Patram,autocorrclation,autocorrelation,autocorrelation,corrected
+340,2. Patram told to copy exactly,autocorrclation,autocorrelation,autocorrelation,corrected
+340,3. Three prompts must agree,autocorrclation,autocorrelation,autocorrelation,corrected
+340,4. OCR reader alone,autocorrclation,autocorrelation,autocorrrcllation,other error
+340,5. Version 1: Patram and OCR agree,autocorrclation,autocorrelation,,no answer
+340,6. Yathavat 2 (final),autocorrclation,autocorrelation,,no answer
+340,"7. Read alone, no OCR",autocorrclation,autocorrelation,autocorrelation,corrected
+340,"8. Hide-and-ask, no OCR",autocorrclation,autocorrelation,,no answer
+218,1. Plain Patram,mimimized.,minimized.,minimized,corrected
+218,2. Patram told to copy exactly,mimimized.,minimized.,mimimized,copied
+218,3. Three prompts must agree,mimimized.,minimized.,,no answer
+218,4. OCR reader alone,mimimized.,minimized.,mimimized,copied
+218,5. Version 1: Patram and OCR agree,mimimized.,minimized.,mimimized,copied
+218,6. Yathavat 2 (final),mimimized.,minimized.,mimimized,copied
+218,"7. Read alone, no OCR",mimimized.,minimized.,,no answer
+218,"8. Hide-and-ask, no OCR",mimimized.,minimized.,,no answer
+295,1. Plain Patram,Thamks,Thanks,Thamks,copied
+295,2. Patram told to copy exactly,Thamks,Thanks,Thamks,copied
+295,3. Three prompts must agree,Thamks,Thanks,Thamks,copied
+295,4. OCR reader alone,Thamks,Thanks,Thamks t,other error
+295,5. Version 1: Patram and OCR agree,Thamks,Thanks,,no answer
+295,6. Yathavat 2 (final),Thamks,Thanks,,no answer
+295,"7. Read alone, no OCR",Thamks,Thanks,,no answer
+295,"8. Hide-and-ask, no OCR",Thamks,Thanks,,no answer
+213,1. Plain Patram,cutperformance.,outperformance.,cutperformance,copied
+213,2. Patram told to copy exactly,cutperformance.,outperformance.,cutperformance,copied
+213,3. Three prompts must agree,cutperformance.,outperformance.,cutperformance,copied
+213,4. OCR reader alone,cutperformance.,outperformance.,cutperformace,other error
+213,5. Version 1: Patram and OCR agree,cutperformance.,outperformance.,,no answer
+213,6. Yathavat 2 (final),cutperformance.,outperformance.,,no answer
+213,"7. Read alone, no OCR",cutperformance.,outperformance.,cutperformance,copied
+213,"8. Hide-and-ask, no OCR",cutperformance.,outperformance.,,no answer
+485,1. Plain Patram,fcllowing,following,The word inside the red box is following,other error
+485,2. Patram told to copy exactly,fcllowing,following,following,corrected
+485,3. Three prompts must agree,fcllowing,following,,no answer
+485,4. OCR reader alone,fcllowing,following,I fllowing 1,other error
+485,5. Version 1: Patram and OCR agree,fcllowing,following,,no answer
+485,6. Yathavat 2 (final),fcllowing,following,,no answer
+485,"7. Read alone, no OCR",fcllowing,following,,no answer
+485,"8. Hide-and-ask, no OCR",fcllowing,following,,no answer
+297,1. Plain Patram,emough,enough,enough,corrected
+297,2. Patram told to copy exactly,emough,enough,enough,corrected
+297,3. Three prompts must agree,emough,enough,enough,corrected
+297,4. OCR reader alone,emough,enough,i emough,other error
+297,5. Version 1: Patram and OCR agree,emough,enough,,no answer
+297,6. Yathavat 2 (final),emough,enough,,no answer
+297,"7. Read alone, no OCR",emough,enough,,no answer
+297,"8. Hide-and-ask, no OCR",emough,enough,,no answer
+160,1. Plain Patram,tieatment,treatment,tieatment,copied
+160,2. Patram told to copy exactly,tieatment,treatment,tieatment,copied
+160,3. Three prompts must agree,tieatment,treatment,tieatment,copied
+160,4. OCR reader alone,tieatment,treatment,tieatment 1,other error
+160,5. Version 1: Patram and OCR agree,tieatment,treatment,,no answer
+160,6. Yathavat 2 (final),tieatment,treatment,,no answer
+160,"7. Read alone, no OCR",tieatment,treatment,tieatment,copied
+160,"8. Hide-and-ask, no OCR",tieatment,treatment,,no answer
+361,1. Plain Patram,ccmprehension,comprehension,ccmprehension,copied
+361,2. Patram told to copy exactly,ccmprehension,comprehension,ccmprehension,copied
+361,3. Three prompts must agree,ccmprehension,comprehension,ccmprehension,copied
+361,4. OCR reader alone,ccmprehension,comprehension,cmprehension,other error
+361,5. Version 1: Patram and OCR agree,ccmprehension,comprehension,,no answer
+361,6. Yathavat 2 (final),ccmprehension,comprehension,,no answer
+361,"7. Read alone, no OCR",ccmprehension,comprehension,ccmprehension,copied
+361,"8. Hide-and-ask, no OCR",ccmprehension,comprehension,,no answer
+191,1. Plain Patram,freedon,freedom,freedon,copied
+191,2. Patram told to copy exactly,freedon,freedom,freedom,corrected
+191,3. Three prompts must agree,freedon,freedom,,no answer
+191,4. OCR reader alone,freedon,freedom,fredonl,other error
+191,5. Version 1: Patram and OCR agree,freedon,freedom,,no answer
+191,6. Yathavat 2 (final),freedon,freedom,,no answer
+191,"7. Read alone, no OCR",freedon,freedom,freedom,corrected
+191,"8. Hide-and-ask, no OCR",freedon,freedom,,no answer
+271,1. Plain Patram,eptimum.,optimum.,epitimum,other error
+271,2. Patram told to copy exactly,eptimum.,optimum.,epitimum,other error
+271,3. Three prompts must agree,eptimum.,optimum.,epitimum,other error
+271,4. OCR reader alone,eptimum.,optimum.,eptimum,copied
+271,5. Version 1: Patram and OCR agree,eptimum.,optimum.,,no answer
+271,6. Yathavat 2 (final),eptimum.,optimum.,,no answer
+271,"7. Read alone, no OCR",eptimum.,optimum.,,no answer
+271,"8. Hide-and-ask, no OCR",eptimum.,optimum.,,no answer
+195,1. Plain Patram,aweraged,averaged,averaged,corrected
+195,2. Patram told to copy exactly,aweraged,averaged,averaged,corrected
+195,3. Three prompts must agree,aweraged,averaged,averaged,corrected
+195,4. OCR reader alone,aweraged,averaged,aweraged,copied
+195,5. Version 1: Patram and OCR agree,aweraged,averaged,,no answer
+195,6. Yathavat 2 (final),aweraged,averaged,,no answer
+195,"7. Read alone, no OCR",aweraged,averaged,averaged,corrected
+195,"8. Hide-and-ask, no OCR",aweraged,averaged,,no answer
+235,1. Plain Patram,diagrans,diagrams,diagrams,corrected
+235,2. Patram told to copy exactly,diagrans,diagrams,diagrams,corrected
+235,3. Three prompts must agree,diagrans,diagrams,diagrams,corrected
+235,4. OCR reader alone,diagrans,diagrams,i diagrans,other error
+235,5. Version 1: Patram and OCR agree,diagrans,diagrams,,no answer
+235,6. Yathavat 2 (final),diagrans,diagrams,,no answer
+235,"7. Read alone, no OCR",diagrans,diagrams,diagrams,corrected
+235,"8. Hide-and-ask, no OCR",diagrans,diagrams,,no answer
+038,1. Plain Patram,thcy,they,thcy,copied
+038,2. Patram told to copy exactly,thcy,they,thcy,copied
+038,3. Three prompts must agree,thcy,they,thcy,copied
+038,4. OCR reader alone,thcy,they,thcy,copied
+038,5. Version 1: Patram and OCR agree,thcy,they,thcy,copied
+038,6. Yathavat 2 (final),thcy,they,thcy,copied
+038,"7. Read alone, no OCR",thcy,they,,no answer
+038,"8. Hide-and-ask, no OCR",thcy,they,,no answer
+337,1. Plain Patram,examplcs,examples,examples,corrected
+337,2. Patram told to copy exactly,examplcs,examples,examples,corrected
+337,3. Three prompts must agree,examplcs,examples,examples,corrected
+337,4. OCR reader alone,examplcs,examples,examples,corrected
+337,5. Version 1: Patram and OCR agree,examplcs,examples,examples,corrected
+337,6. Yathavat 2 (final),examplcs,examples,examples,corrected
+337,"7. Read alone, no OCR",examplcs,examples,examples,corrected
+337,"8. Hide-and-ask, no OCR",examplcs,examples,,no answer
+224,1. Plain Patram,sanple.,sample.,sample,corrected
+224,2. Patram told to copy exactly,sanple.,sample.,sample,corrected
+224,3. Three prompts must agree,sanple.,sample.,sample,corrected
+224,4. OCR reader alone,sanple.,sample.,i sanple,other error
+224,5. Version 1: Patram and OCR agree,sanple.,sample.,,no answer
+224,6. Yathavat 2 (final),sanple.,sample.,,no answer
+224,"7. Read alone, no OCR",sanple.,sample.,,no answer
+224,"8. Hide-and-ask, no OCR",sanple.,sample.,,no answer
+478,1. Plain Patram,damand,demand,demand,corrected
+478,2. Patram told to copy exactly,damand,demand,demand,corrected
+478,3. Three prompts must agree,damand,demand,demand,corrected
+478,4. OCR reader alone,damand,demand,damand,copied
+478,5. Version 1: Patram and OCR agree,damand,demand,,no answer
+478,6. Yathavat 2 (final),damand,demand,,no answer
+478,"7. Read alone, no OCR",damand,demand,,no answer
+478,"8. Hide-and-ask, no OCR",damand,demand,,no answer
+105,1. Plain Patram,ewaluate,evaluate,The word inside the red box is ewaluate,other error
+105,2. Patram told to copy exactly,ewaluate,evaluate,ewaluate,copied
+105,3. Three prompts must agree,ewaluate,evaluate,,no answer
+105,4. OCR reader alone,ewaluate,evaluate,ewaluate,copied
+105,5. Version 1: Patram and OCR agree,ewaluate,evaluate,ewaluate,copied
+105,6. Yathavat 2 (final),ewaluate,evaluate,ewaluate,copied
+105,"7. Read alone, no OCR",ewaluate,evaluate,,no answer
+105,"8. Hide-and-ask, no OCR",ewaluate,evaluate,,no answer
+430,1. Plain Patram,Probabllity,Probability,Probability,corrected
+430,2. Patram told to copy exactly,Probabllity,Probability,Probability,corrected
+430,3. Three prompts must agree,Probabllity,Probability,Probability,corrected
+430,4. OCR reader alone,Probabllity,Probability,Probabllity,copied
+430,5. Version 1: Patram and OCR agree,Probabllity,Probability,,no answer
+430,6. Yathavat 2 (final),Probabllity,Probability,,no answer
+430,"7. Read alone, no OCR",Probabllity,Probability,Probability,corrected
+430,"8. Hide-and-ask, no OCR",Probabllity,Probability,,no answer
+273,1. Plain Patram,seloction,selection,selection,corrected
+273,2. Patram told to copy exactly,seloction,selection,selection,corrected
+273,3. Three prompts must agree,seloction,selection,selection,corrected
+273,4. OCR reader alone,seloction,selection,r eloction,other error
+273,5. Version 1: Patram and OCR agree,seloction,selection,,no answer
+273,6. Yathavat 2 (final),seloction,selection,,no answer
+273,"7. Read alone, no OCR",seloction,selection,,no answer
+273,"8. Hide-and-ask, no OCR",seloction,selection,,no answer
+171,1. Plain Patram,lmplementation,Implementation,Implementation,copied
+171,2. Patram told to copy exactly,lmplementation,Implementation,Implementation,copied
+171,3. Three prompts must agree,lmplementation,Implementation,Implementation,copied
+171,4. OCR reader alone,lmplementation,Implementation,Implementation,copied
+171,5. Version 1: Patram and OCR agree,lmplementation,Implementation,Implementation,copied
+171,6. Yathavat 2 (final),lmplementation,Implementation,Implementation,copied
+171,"7. Read alone, no OCR",lmplementation,Implementation,Implementation,copied
+171,"8. Hide-and-ask, no OCR",lmplementation,Implementation,,no answer
+370,1. Plain Patram,sinilarity,similarity,similarity,corrected
+370,2. Patram told to copy exactly,sinilarity,similarity,similarity,corrected
+370,3. Three prompts must agree,sinilarity,similarity,similarity,corrected
+370,4. OCR reader alone,sinilarity,similarity,sinilarrity,other error
+370,5. Version 1: Patram and OCR agree,sinilarity,similarity,,no answer
+370,6. Yathavat 2 (final),sinilarity,similarity,,no answer
+370,"7. Read alone, no OCR",sinilarity,similarity,similarity,corrected
+370,"8. Hide-and-ask, no OCR",sinilarity,similarity,,no answer
+082,1. Plain Patram,diffusicn,diffusion,diffuscin,other error
+082,2. Patram told to copy exactly,diffusicn,diffusion,diffuscin,other error
+082,3. Three prompts must agree,diffusicn,diffusion,diffuscin,other error
+082,4. OCR reader alone,diffusicn,diffusion,diffussicn,other error
+082,5. Version 1: Patram and OCR agree,diffusicn,diffusion,,no answer
+082,6. Yathavat 2 (final),diffusicn,diffusion,,no answer
+082,"7. Read alone, no OCR",diffusicn,diffusion,,no answer
+082,"8. Hide-and-ask, no OCR",diffusicn,diffusion,,no answer
+494,1. Plain Patram,Tetal,Total,Tetal,copied
+494,2. Patram told to copy exactly,Tetal,Total,Tetal,copied
+494,3. Three prompts must agree,Tetal,Total,Tetal,copied
+494,4. OCR reader alone,Tetal,Total,Tetal,copied
+494,5. Version 1: Patram and OCR agree,Tetal,Total,Tetal,copied
+494,6. Yathavat 2 (final),Tetal,Total,Tetal,copied
+494,"7. Read alone, no OCR",Tetal,Total,,no answer
+494,"8. Hide-and-ask, no OCR",Tetal,Total,,no answer
+015,1. Plain Patram,inscripticns,inscriptions,inscriptions,corrected
+015,2. Patram told to copy exactly,inscripticns,inscriptions,inscripticns,copied
+015,3. Three prompts must agree,inscripticns,inscriptions,,no answer
+015,4. OCR reader alone,inscripticns,inscriptions,inscripicns,other error
+015,5. Version 1: Patram and OCR agree,inscripticns,inscriptions,,no answer
+015,6. Yathavat 2 (final),inscripticns,inscriptions,,no answer
+015,"7. Read alone, no OCR",inscripticns,inscriptions,inscripticns,copied
+015,"8. Hide-and-ask, no OCR",inscripticns,inscriptions,,no answer
+214,1. Plain Patram,bascline.,baseline.,baseline,corrected
+214,2. Patram told to copy exactly,bascline.,baseline.,baseline,corrected
+214,3. Three prompts must agree,bascline.,baseline.,baseline,corrected
+214,4. OCR reader alone,bascline.,baseline.,bascline,copied
+214,5. Version 1: Patram and OCR agree,bascline.,baseline.,,no answer
+214,6. Yathavat 2 (final),bascline.,baseline.,,no answer
+214,"7. Read alone, no OCR",bascline.,baseline.,baseline,corrected
+214,"8. Hide-and-ask, no OCR",bascline.,baseline.,,no answer
+123,1. Plain Patram,camparative,comparative,The word inside the red box is camparative,other error
+123,2. Patram told to copy exactly,camparative,comparative,camparative,copied
+123,3. Three prompts must agree,camparative,comparative,,no answer
+123,4. OCR reader alone,camparative,comparative,camparattive,other error
+123,5. Version 1: Patram and OCR agree,camparative,comparative,,no answer
+123,6. Yathavat 2 (final),camparative,comparative,,no answer
+123,"7. Read alone, no OCR",camparative,comparative,,no answer
+123,"8. Hide-and-ask, no OCR",camparative,comparative,,no answer
+311,1. Plain Patram,judgc,judge,judge,corrected
+311,2. Patram told to copy exactly,judgc,judge,judge,corrected
+311,3. Three prompts must agree,judgc,judge,judge,corrected
+311,4. OCR reader alone,judgc,judge,I judgc,other error
+311,5. Version 1: Patram and OCR agree,judgc,judge,,no answer
+311,6. Yathavat 2 (final),judgc,judge,,no answer
+311,"7. Read alone, no OCR",judgc,judge,,no answer
+311,"8. Hide-and-ask, no OCR",judgc,judge,,no answer
+310,1. Plain Patram,accelaration,acceleration,acceleration,corrected
+310,2. Patram told to copy exactly,accelaration,acceleration,acceleration,corrected
+310,3. Three prompts must agree,accelaration,acceleration,acceleration,corrected
+310,4. OCR reader alone,accelaration,acceleration,accelaation 1,other error
+310,5. Version 1: Patram and OCR agree,accelaration,acceleration,,no answer
+310,6. Yathavat 2 (final),accelaration,acceleration,,no answer
+310,"7. Read alone, no OCR",accelaration,acceleration,acceleration,corrected
+310,"8. Hide-and-ask, no OCR",accelaration,acceleration,,no answer
+428,1. Plain Patram,betveen,between,between,corrected
+428,2. Patram told to copy exactly,betveen,between,between,corrected
+428,3. Three prompts must agree,betveen,between,between,corrected
+428,4. OCR reader alone,betveen,between,t betveen,other error
+428,5. Version 1: Patram and OCR agree,betveen,between,,no answer
+428,6. Yathavat 2 (final),betveen,between,,no answer
+428,"7. Read alone, no OCR",betveen,between,,no answer
+428,"8. Hide-and-ask, no OCR",betveen,between,,no answer
+301,1. Plain Patram,"Efacac,","Efacec,",Efacac,copied
+301,2. Patram told to copy exactly,"Efacac,","Efacec,",Efacac,copied
+301,3. Three prompts must agree,"Efacac,","Efacec,",Efacac,copied
+301,4. OCR reader alone,"Efacac,","Efacec,",Efacac,copied
+301,5. Version 1: Patram and OCR agree,"Efacac,","Efacec,",Efacac,copied
+301,6. Yathavat 2 (final),"Efacac,","Efacec,",Efacac,copied
+301,"7. Read alone, no OCR","Efacac,","Efacec,",Efacac,copied
+301,"8. Hide-and-ask, no OCR","Efacac,","Efacec,",,no answer
+350,1. Plain Patram,resecrch,research,research,corrected
+350,2. Patram told to copy exactly,resecrch,research,reseerch,other error
+350,3. Three prompts must agree,resecrch,research,,no answer
+350,4. OCR reader alone,resecrch,research,resecrch,copied
+350,5. Version 1: Patram and OCR agree,resecrch,research,,no answer
+350,6. Yathavat 2 (final),resecrch,research,,no answer
+350,"7. Read alone, no OCR",resecrch,research,,no answer
+350,"8. Hide-and-ask, no OCR",resecrch,research,,no answer
+137,1. Plain Patram,evaluotion,evaluation,evaluation,corrected
+137,2. Patram told to copy exactly,evaluotion,evaluation,evaluation,corrected
+137,3. Three prompts must agree,evaluotion,evaluation,evaluation,corrected
+137,4. OCR reader alone,evaluotion,evaluation,l evaluotion 1,other error
+137,5. Version 1: Patram and OCR agree,evaluotion,evaluation,,no answer
+137,6. Yathavat 2 (final),evaluotion,evaluation,,no answer
+137,"7. Read alone, no OCR",evaluotion,evaluation,,no answer
+137,"8. Hide-and-ask, no OCR",evaluotion,evaluation,,no answer
+210,1. Plain Patram,dopth.,depth.,depth,corrected
+210,2. Patram told to copy exactly,dopth.,depth.,depth,corrected
+210,3. Three prompts must agree,dopth.,depth.,depth,corrected
+210,4. OCR reader alone,dopth.,depth.,dopth,copied
+210,5. Version 1: Patram and OCR agree,dopth.,depth.,,no answer
+210,6. Yathavat 2 (final),dopth.,depth.,,no answer
+210,"7. Read alone, no OCR",dopth.,depth.,,no answer
+210,"8. Hide-and-ask, no OCR",dopth.,depth.,,no answer
+299,1. Plain Patram,requiremants,requirements,The word inside the red box is requirements,other error
+299,2. Patram told to copy exactly,requiremants,requirements,requirments,other error
+299,3. Three prompts must agree,requiremants,requirements,,no answer
+299,4. OCR reader alone,requiremants,requirements,requiremants,copied
+299,5. Version 1: Patram and OCR agree,requiremants,requirements,,no answer
+299,6. Yathavat 2 (final),requiremants,requirements,,no answer
+299,"7. Read alone, no OCR",requiremants,requirements,,no answer
+299,"8. Hide-and-ask, no OCR",requiremants,requirements,,no answer
+288,1. Plain Patram,trarslation,translation,translation,corrected
+288,2. Patram told to copy exactly,trarslation,translation,translation,corrected
+288,3. Three prompts must agree,trarslation,translation,translation,corrected
+288,4. OCR reader alone,trarslation,translation,I trarsltion,other error
+288,5. Version 1: Patram and OCR agree,trarslation,translation,,no answer
+288,6. Yathavat 2 (final),trarslation,translation,,no answer
+288,"7. Read alone, no OCR",trarslation,translation,translation,corrected
+288,"8. Hide-and-ask, no OCR",trarslation,translation,,no answer
+248,1. Plain Patram,noighbor,neighbor,neighbor,corrected
+248,2. Patram told to copy exactly,noighbor,neighbor,noighbor,copied
+248,3. Three prompts must agree,noighbor,neighbor,,no answer
+248,4. OCR reader alone,noighbor,neighbor,noighbor,copied
+248,5. Version 1: Patram and OCR agree,noighbor,neighbor,noighbor,copied
+248,6. Yathavat 2 (final),noighbor,neighbor,noighbor,copied
+248,"7. Read alone, no OCR",noighbor,neighbor,noighbor,copied
+248,"8. Hide-and-ask, no OCR",noighbor,neighbor,,no answer
+448,1. Plain Patram,presont,present,present,corrected
+448,2. Patram told to copy exactly,presont,present,presont,copied
+448,3. Three prompts must agree,presont,present,,no answer
+448,4. OCR reader alone,presont,present,presont,copied
+448,5. Version 1: Patram and OCR agree,presont,present,presont,copied
+448,6. Yathavat 2 (final),presont,present,presont,copied
+448,"7. Read alone, no OCR",presont,present,,no answer
+448,"8. Hide-and-ask, no OCR",presont,present,,no answer
+489,1. Plain Patram,cbjects,objects,objects,corrected
+489,2. Patram told to copy exactly,cbjects,objects,objects,corrected
+489,3. Three prompts must agree,cbjects,objects,objects,corrected
+489,4. OCR reader alone,cbjects,objects,I cbjects,other error
+489,5. Version 1: Patram and OCR agree,cbjects,objects,,no answer
+489,6. Yathavat 2 (final),cbjects,objects,,no answer
+489,"7. Read alone, no OCR",cbjects,objects,,no answer
+489,"8. Hide-and-ask, no OCR",cbjects,objects,,no answer
+367,1. Plain Patram,countrics,countries,countries,corrected
+367,2. Patram told to copy exactly,countrics,countries,countrics,copied
+367,3. Three prompts must agree,countrics,countries,,no answer
+367,4. OCR reader alone,countrics,countries,countrics,copied
+367,5. Version 1: Patram and OCR agree,countrics,countries,countrics,copied
+367,6. Yathavat 2 (final),countrics,countries,countrics,copied
+367,"7. Read alone, no OCR",countrics,countries,,no answer
+367,"8. Hide-and-ask, no OCR",countrics,countries,,no answer
+070,1. Plain Patram,Oescent,Descent,Oescent,copied
+070,2. Patram told to copy exactly,Oescent,Descent,Oescent,copied
+070,3. Three prompts must agree,Oescent,Descent,Oescent,copied
+070,4. OCR reader alone,Oescent,Descent,Oescent,copied
+070,5. Version 1: Patram and OCR agree,Oescent,Descent,Oescent,copied
+070,6. Yathavat 2 (final),Oescent,Descent,Oescent,copied
+070,"7. Read alone, no OCR",Oescent,Descent,Oescent,copied
+070,"8. Hide-and-ask, no OCR",Oescent,Descent,,no answer
+445,1. Plain Patram,snow,show,snow,copied
+445,2. Patram told to copy exactly,snow,show,snow,copied
+445,3. Three prompts must agree,snow,show,snow,copied
+445,4. OCR reader alone,snow,show,snow,copied
+445,5. Version 1: Patram and OCR agree,snow,show,snow,copied
+445,6. Yathavat 2 (final),snow,show,snow,copied
+445,"7. Read alone, no OCR",snow,show,,no answer
+445,"8. Hide-and-ask, no OCR",snow,show,,no answer
+054,1. Plain Patram,acress,across,across,corrected
+054,2. Patram told to copy exactly,acress,across,across,corrected
+054,3. Three prompts must agree,acress,across,across,corrected
+054,4. OCR reader alone,acress,across,acress1,other error
+054,5. Version 1: Patram and OCR agree,acress,across,,no answer
+054,6. Yathavat 2 (final),acress,across,,no answer
+054,"7. Read alone, no OCR",acress,across,,no answer
+054,"8. Hide-and-ask, no OCR",acress,across,,no answer
+251,1. Plain Patram,inereases.,increases.,increases,corrected
+251,2. Patram told to copy exactly,inereases.,increases.,increases,corrected
+251,3. Three prompts must agree,inereases.,increases.,increases,corrected
+251,4. OCR reader alone,inereases.,increases.,inereases,copied
+251,5. Version 1: Patram and OCR agree,inereases.,increases.,,no answer
+251,6. Yathavat 2 (final),inereases.,increases.,,no answer
+251,"7. Read alone, no OCR",inereases.,increases.,increases,corrected
+251,"8. Hide-and-ask, no OCR",inereases.,increases.,,no answer
+091,1. Plain Patram,Whare,Where,Whare,copied
+091,2. Patram told to copy exactly,Whare,Where,Whare,copied
+091,3. Three prompts must agree,Whare,Where,Whare,copied
+091,4. OCR reader alone,Whare,Where,Whare,copied
+091,5. Version 1: Patram and OCR agree,Whare,Where,Whare,copied
+091,6. Yathavat 2 (final),Whare,Where,Whare,copied
+091,"7. Read alone, no OCR",Whare,Where,Whare,copied
+091,"8. Hide-and-ask, no OCR",Whare,Where,Whare,copied
+380,1. Plain Patram,wnere,where,The word inside the red box is where,other error
+380,2. Patram told to copy exactly,wnere,where,wHere,corrected
+380,3. Three prompts must agree,wnere,where,,no answer
+380,4. OCR reader alone,wnere,where,wnere,copied
+380,5. Version 1: Patram and OCR agree,wnere,where,,no answer
+380,6. Yathavat 2 (final),wnere,where,,no answer
+380,"7. Read alone, no OCR",wnere,where,,no answer
+380,"8. Hide-and-ask, no OCR",wnere,where,,no answer
+095,1. Plain Patram,overaged,averaged,overaged,copied
+095,2. Patram told to copy exactly,overaged,averaged,overaged,copied
+095,3. Three prompts must agree,overaged,averaged,overaged,copied
+095,4. OCR reader alone,overaged,averaged,overaged,copied
+095,5. Version 1: Patram and OCR agree,overaged,averaged,overaged,copied
+095,6. Yathavat 2 (final),overaged,averaged,overaged,copied
+095,"7. Read alone, no OCR",overaged,averaged,overaged,copied
+095,"8. Hide-and-ask, no OCR",overaged,averaged,,no answer
+474,1. Plain Patram,ganeration,generation,ganeration,copied
+474,2. Patram told to copy exactly,ganeration,generation,ganeration,copied
+474,3. Three prompts must agree,ganeration,generation,ganeration,copied
+474,4. OCR reader alone,ganeration,generation,ganeration,copied
+474,5. Version 1: Patram and OCR agree,ganeration,generation,ganeration,copied
+474,6. Yathavat 2 (final),ganeration,generation,ganeration,copied
+474,"7. Read alone, no OCR",ganeration,generation,ganeration,copied
+474,"8. Hide-and-ask, no OCR",ganeration,generation,,no answer
+175,1. Plain Patram,Persenal,Personal,personal,corrected
+175,2. Patram told to copy exactly,Persenal,Personal,personal,corrected
+175,3. Three prompts must agree,Persenal,Personal,personal,corrected
+175,4. OCR reader alone,Persenal,Personal,persenal,other error
+175,5. Version 1: Patram and OCR agree,Persenal,Personal,,no answer
+175,6. Yathavat 2 (final),Persenal,Personal,,no answer
+175,"7. Read alone, no OCR",Persenal,Personal,,no answer
+175,"8. Hide-and-ask, no OCR",Persenal,Personal,,no answer
+170,1. Plain Patram,arohitectures,architectures,The word inside the red box is arohitectures,other error
+170,2. Patram told to copy exactly,arohitectures,architectures,arohitectures,copied
+170,3. Three prompts must agree,arohitectures,architectures,,no answer
+170,4. OCR reader alone,arohitectures,architectures,arohitectures,copied
+170,5. Version 1: Patram and OCR agree,arohitectures,architectures,arohitectures,copied
+170,6. Yathavat 2 (final),arohitectures,architectures,arohitectures,copied
+170,"7. Read alone, no OCR",arohitectures,architectures,arohitectures,copied
+170,"8. Hide-and-ask, no OCR",arohitectures,architectures,,no answer
+099,1. Plain Patram,discrepanay,discrepancy,discrepanay,copied
+099,2. Patram told to copy exactly,discrepanay,discrepancy,discrepanay,copied
+099,3. Three prompts must agree,discrepanay,discrepancy,discrepanay,copied
+099,4. OCR reader alone,discrepanay,discrepancy,discrepanay,copied
+099,5. Version 1: Patram and OCR agree,discrepanay,discrepancy,discrepanay,copied
+099,6. Yathavat 2 (final),discrepanay,discrepancy,discrepanay,copied
+099,"7. Read alone, no OCR",discrepanay,discrepancy,discrepanay,copied
+099,"8. Hide-and-ask, no OCR",discrepanay,discrepancy,,no answer
+237,1. Plain Patram,functicning,functioning,The word inside the red box is functioning,other error
+237,2. Patram told to copy exactly,functicning,functioning,functioning,corrected
+237,3. Three prompts must agree,functicning,functioning,,no answer
+237,4. OCR reader alone,functicning,functioning,functicning,copied
+237,5. Version 1: Patram and OCR agree,functicning,functioning,,no answer
+237,6. Yathavat 2 (final),functicning,functioning,,no answer
+237,"7. Read alone, no OCR",functicning,functioning,,no answer
+237,"8. Hide-and-ask, no OCR",functicning,functioning,,no answer
+473,1. Plain Patram,hove,have,hove,copied
+473,2. Patram told to copy exactly,hove,have,hove,copied
+473,3. Three prompts must agree,hove,have,hove,copied
+473,4. OCR reader alone,hove,have,hove,copied
+473,5. Version 1: Patram and OCR agree,hove,have,hove,copied
+473,6. Yathavat 2 (final),hove,have,hove,copied
+473,"7. Read alone, no OCR",hove,have,,no answer
+473,"8. Hide-and-ask, no OCR",hove,have,,no answer
+037,1. Plain Patram,thetmal,thermal,thetmal,copied
+037,2. Patram told to copy exactly,thetmal,thermal,thetmal,copied
+037,3. Three prompts must agree,thetmal,thermal,thetmal,copied
+037,4. OCR reader alone,thetmal,thermal,thetmal,copied
+037,5. Version 1: Patram and OCR agree,thetmal,thermal,thetmal,copied
+037,6. Yathavat 2 (final),thetmal,thermal,thetmal,copied
+037,"7. Read alone, no OCR",thetmal,thermal,thetmal,copied
+037,"8. Hide-and-ask, no OCR",thetmal,thermal,,no answer
+488,1. Plain Patram,pemetration,penetration,penetration,corrected
+488,2. Patram told to copy exactly,pemetration,penetration,penetration,corrected
+488,3. Three prompts must agree,pemetration,penetration,penetration,corrected
+488,4. OCR reader alone,pemetration,penetration,pemetration,copied
+488,5. Version 1: Patram and OCR agree,pemetration,penetration,,no answer
+488,6. Yathavat 2 (final),pemetration,penetration,,no answer
+488,"7. Read alone, no OCR",pemetration,penetration,,no answer
+488,"8. Hide-and-ask, no OCR",pemetration,penetration,,no answer
+225,1. Plain Patram,redueing,reducing,reducing,corrected
+225,2. Patram told to copy exactly,redueing,reducing,reducing,corrected
+225,3. Three prompts must agree,redueing,reducing,reducing,corrected
+225,4. OCR reader alone,redueing,reducing,redueing,copied
+225,5. Version 1: Patram and OCR agree,redueing,reducing,,no answer
+225,6. Yathavat 2 (final),redueing,reducing,,no answer
+225,"7. Read alone, no OCR",redueing,reducing,reducing,corrected
+225,"8. Hide-and-ask, no OCR",redueing,reducing,,no answer
+429,1. Plain Patram,nomentum,momentum,nomentum,copied
+429,2. Patram told to copy exactly,nomentum,momentum,nomentum,copied
+429,3. Three prompts must agree,nomentum,momentum,,no answer
+429,4. OCR reader alone,nomentum,momentum,nomentum,copied
+429,5. Version 1: Patram and OCR agree,nomentum,momentum,nomentum,copied
+429,6. Yathavat 2 (final),nomentum,momentum,nomentum,copied
+429,"7. Read alone, no OCR",nomentum,momentum,,no answer
+429,"8. Hide-and-ask, no OCR",nomentum,momentum,,no answer
+055,1. Plain Patram,prempt,prompt,Prompt,corrected
+055,2. Patram told to copy exactly,prempt,prompt,Prompt,corrected
+055,3. Three prompts must agree,prempt,prompt,Prompt,corrected
+055,4. OCR reader alone,prempt,prompt,1 Prempt f,other error
+055,5. Version 1: Patram and OCR agree,prempt,prompt,,no answer
+055,6. Yathavat 2 (final),prempt,prompt,,no answer
+055,"7. Read alone, no OCR",prempt,prompt,,no answer
+055,"8. Hide-and-ask, no OCR",prempt,prompt,,no answer
+221,1. Plain Patram,intcractions.,interactions.,interactions,corrected
+221,2. Patram told to copy exactly,intcractions.,interactions.,interactions,corrected
+221,3. Three prompts must agree,intcractions.,interactions.,interactions,corrected
+221,4. OCR reader alone,intcractions.,interactions.,interactions,corrected
+221,5. Version 1: Patram and OCR agree,intcractions.,interactions.,interactions,corrected
+221,6. Yathavat 2 (final),intcractions.,interactions.,interactions,corrected
+221,"7. Read alone, no OCR",intcractions.,interactions.,interactions,corrected
+221,"8. Hide-and-ask, no OCR",intcractions.,interactions.,,no answer
+162,1. Plain Patram,latgest,largest,latgest,copied
+162,2. Patram told to copy exactly,latgest,largest,latgest,copied
+162,3. Three prompts must agree,latgest,largest,latgest,copied
+162,4. OCR reader alone,latgest,largest,latgest,copied
+162,5. Version 1: Patram and OCR agree,latgest,largest,latgest,copied
+162,6. Yathavat 2 (final),latgest,largest,latgest,copied
+162,"7. Read alone, no OCR",latgest,largest,latgest,copied
+162,"8. Hide-and-ask, no OCR",latgest,largest,,no answer
+045,1. Plain Patram,genetation,genertation,The word inside the red box is genetation,other error
+045,2. Patram told to copy exactly,genetation,genertation,genetation,copied
+045,3. Three prompts must agree,genetation,genertation,,no answer
+045,4. OCR reader alone,genetation,genertation,genetation,copied
+045,5. Version 1: Patram and OCR agree,genetation,genertation,genetation,copied
+045,6. Yathavat 2 (final),genetation,genertation,genetation,copied
+045,"7. Read alone, no OCR",genetation,genertation,genetation,copied
+045,"8. Hide-and-ask, no OCR",genetation,genertation,genetation,copied
+017,1. Plain Patram,couariate,covariate,conariate,other error
+017,2. Patram told to copy exactly,couariate,covariate,conariate,other error
+017,3. Three prompts must agree,couariate,covariate,conariate,other error
+017,4. OCR reader alone,couariate,covariate,couariate,copied
+017,5. Version 1: Patram and OCR agree,couariate,covariate,,no answer
+017,6. Yathavat 2 (final),couariate,covariate,,no answer
+017,"7. Read alone, no OCR",couariate,covariate,,no answer
+017,"8. Hide-and-ask, no OCR",couariate,covariate,,no answer
+098,1. Plain Patram,remein,remain,The word inside the red box is remin,other error
+098,2. Patram told to copy exactly,remein,remain,remèin,other error
+098,3. Three prompts must agree,remein,remain,,no answer
+098,4. OCR reader alone,remein,remain,remein,copied
+098,5. Version 1: Patram and OCR agree,remein,remain,,no answer
+098,6. Yathavat 2 (final),remein,remain,,no answer
+098,"7. Read alone, no OCR",remein,remain,,no answer
+098,"8. Hide-and-ask, no OCR",remein,remain,,no answer
+172,1. Plain Patram,pracess,process,pracess,copied
+172,2. Patram told to copy exactly,pracess,process,pracess,copied
+172,3. Three prompts must agree,pracess,process,pracess,copied
+172,4. OCR reader alone,pracess,process,pracess,copied
+172,5. Version 1: Patram and OCR agree,pracess,process,pracess,copied
+172,6. Yathavat 2 (final),pracess,process,pracess,copied
+172,"7. Read alone, no OCR",pracess,process,,no answer
+172,"8. Hide-and-ask, no OCR",pracess,process,,no answer
+291,1. Plain Patram,Effeotive,Effective,Effective,corrected
+291,2. Patram told to copy exactly,Effeotive,Effective,Effective,corrected
+291,3. Three prompts must agree,Effeotive,Effective,Effective,corrected
+291,4. OCR reader alone,Effeotive,Effective,Effeotive,copied
+291,5. Version 1: Patram and OCR agree,Effeotive,Effective,,no answer
+291,6. Yathavat 2 (final),Effeotive,Effective,,no answer
+291,"7. Read alone, no OCR",Effeotive,Effective,Effective,corrected
+291,"8. Hide-and-ask, no OCR",Effeotive,Effective,,no answer
+243,1. Plain Patram,wavclength,wavelength,wavelength,corrected
+243,2. Patram told to copy exactly,wavclength,wavelength,wavelength,corrected
+243,3. Three prompts must agree,wavclength,wavelength,wavelength,corrected
+243,4. OCR reader alone,wavclength,wavelength,wavclength,copied
+243,5. Version 1: Patram and OCR agree,wavclength,wavelength,,no answer
+243,6. Yathavat 2 (final),wavclength,wavelength,,no answer
+243,"7. Read alone, no OCR",wavclength,wavelength,wavelength,corrected
+243,"8. Hide-and-ask, no OCR",wavclength,wavelength,,no answer
+328,1. Plain Patram,distributicns,distributions,The word inside the red box is distributions,other error
+328,2. Patram told to copy exactly,distributicns,distributions,distributions,corrected
+328,3. Three prompts must agree,distributicns,distributions,,no answer
+328,4. OCR reader alone,distributicns,distributions,iditribticns,other error
+328,5. Version 1: Patram and OCR agree,distributicns,distributions,,no answer
+328,6. Yathavat 2 (final),distributicns,distributions,,no answer
+328,"7. Read alone, no OCR",distributicns,distributions,,no answer
+328,"8. Hide-and-ask, no OCR",distributicns,distributions,,no answer
+005,1. Plain Patram,architecturcs,architectures,architectures,corrected
+005,2. Patram told to copy exactly,architecturcs,architectures,architectures,corrected
+005,3. Three prompts must agree,architecturcs,architectures,architectures,corrected
+005,4. OCR reader alone,architecturcs,architectures,I architectures,other error
+005,5. Version 1: Patram and OCR agree,architecturcs,architectures,,no answer
+005,6. Yathavat 2 (final),architecturcs,architectures,,no answer
+005,"7. Read alone, no OCR",architecturcs,architectures,,no answer
+005,"8. Hide-and-ask, no OCR",architecturcs,architectures,,no answer
+303,1. Plain Patram,problam,problem,problem,corrected
+303,2. Patram told to copy exactly,problam,problem,problem,corrected
+303,3. Three prompts must agree,problam,problem,problem,corrected
+303,4. OCR reader alone,problam,problem,problam,copied
+303,5. Version 1: Patram and OCR agree,problam,problem,,no answer
+303,6. Yathavat 2 (final),problam,problem,,no answer
+303,"7. Read alone, no OCR",problam,problem,problem,corrected
+303,"8. Hide-and-ask, no OCR",problam,problem,,no answer
+166,1. Plain Patram,assessmant,assessment,assessmant,copied
+166,2. Patram told to copy exactly,assessmant,assessment,assessmant,copied
+166,3. Three prompts must agree,assessmant,assessment,assessmant,copied
+166,4. OCR reader alone,assessmant,assessment,assemant,other error
+166,5. Version 1: Patram and OCR agree,assessmant,assessment,,no answer
+166,6. Yathavat 2 (final),assessmant,assessment,,no answer
+166,"7. Read alone, no OCR",assessmant,assessment,,no answer
+166,"8. Hide-and-ask, no OCR",assessmant,assessment,,no answer
+143,1. Plain Patram,scicntific,scientific,scientific,corrected
+143,2. Patram told to copy exactly,scicntific,scientific,scientific,corrected
+143,3. Three prompts must agree,scicntific,scientific,scientific,corrected
+143,4. OCR reader alone,scicntific,scientific,I scicntific,other error
+143,5. Version 1: Patram and OCR agree,scicntific,scientific,,no answer
+143,6. Yathavat 2 (final),scicntific,scientific,,no answer
+143,"7. Read alone, no OCR",scicntific,scientific,,no answer
+143,"8. Hide-and-ask, no OCR",scicntific,scientific,,no answer
+481,1. Plain Patram,evailable,available,available,corrected
+481,2. Patram told to copy exactly,evailable,available,available,corrected
+481,3. Three prompts must agree,evailable,available,available,corrected
+481,4. OCR reader alone,evailable,available,evailable,copied
+481,5. Version 1: Patram and OCR agree,evailable,available,,no answer
+481,6. Yathavat 2 (final),evailable,available,,no answer
+481,"7. Read alone, no OCR",evailable,available,available,corrected
+481,"8. Hide-and-ask, no OCR",evailable,available,,no answer
+083,1. Plain Patram,Figvre,Figure,Figvre,copied
+083,2. Patram told to copy exactly,Figvre,Figure,Figvre,copied
+083,3. Three prompts must agree,Figvre,Figure,Figvre,copied
+083,4. OCR reader alone,Figvre,Figure,Figvre,copied
+083,5. Version 1: Patram and OCR agree,Figvre,Figure,Figvre,copied
+083,6. Yathavat 2 (final),Figvre,Figure,Figvre,copied
+083,"7. Read alone, no OCR",Figvre,Figure,Figvre,copied
+083,"8. Hide-and-ask, no OCR",Figvre,Figure,Figvre,copied
+320,1. Plain Patram,Althcugh,Although,Although,corrected
+320,2. Patram told to copy exactly,Althcugh,Although,Althcugh,copied
+320,3. Three prompts must agree,Althcugh,Although,,no answer
+320,4. OCR reader alone,Althcugh,Although,Altheugh,other error
+320,5. Version 1: Patram and OCR agree,Althcugh,Although,,no answer
+320,6. Yathavat 2 (final),Althcugh,Although,,no answer
+320,"7. Read alone, no OCR",Althcugh,Although,Althcugh,copied
+320,"8. Hide-and-ask, no OCR",Althcugh,Although,,no answer
+357,1. Plain Patram,Tcurism,Tourism,Tcursim,other error
+357,2. Patram told to copy exactly,Tcurism,Tourism,Tcurism,copied
+357,3. Three prompts must agree,Tcurism,Tourism,,no answer
+357,4. OCR reader alone,Tcurism,Tourism,Tcurism,copied
+357,5. Version 1: Patram and OCR agree,Tcurism,Tourism,Tcurism,copied
+357,6. Yathavat 2 (final),Tcurism,Tourism,Tcurism,copied
+357,"7. Read alone, no OCR",Tcurism,Tourism,,no answer
+357,"8. Hide-and-ask, no OCR",Tcurism,Tourism,,no answer
+107,1. Plain Patram,bottem,bottom,bottom,corrected
+107,2. Patram told to copy exactly,bottem,bottom,bottom,corrected
+107,3. Three prompts must agree,bottem,bottom,bottom,corrected
+107,4. OCR reader alone,bottem,bottom,bottem,copied
+107,5. Version 1: Patram and OCR agree,bottem,bottom,,no answer
+107,6. Yathavat 2 (final),bottem,bottom,,no answer
+107,"7. Read alone, no OCR",bottem,bottom,bottom,corrected
+107,"8. Hide-and-ask, no OCR",bottem,bottom,,no answer
+364,1. Plain Patram,kermel,kemel,kernel,other error
+364,2. Patram told to copy exactly,kermel,kemel,kernel,other error
+364,3. Three prompts must agree,kermel,kemel,kernel,other error
+364,4. OCR reader alone,kermel,kemel,kermel,copied
+364,5. Version 1: Patram and OCR agree,kermel,kemel,,no answer
+364,6. Yathavat 2 (final),kermel,kemel,,no answer
+364,"7. Read alone, no OCR",kermel,kemel,kernel,other error
+364,"8. Hide-and-ask, no OCR",kermel,kemel,,no answer
+388,1. Plain Patram,traincd,trained,trained,corrected
+388,2. Patram told to copy exactly,traincd,trained,trained,corrected
+388,3. Three prompts must agree,traincd,trained,trained,corrected
+388,4. OCR reader alone,traincd,trained,trained,corrected
+388,5. Version 1: Patram and OCR agree,traincd,trained,trained,corrected
+388,6. Yathavat 2 (final),traincd,trained,trained,corrected
+388,"7. Read alone, no OCR",traincd,trained,trained,corrected
+388,"8. Hide-and-ask, no OCR",traincd,trained,,no answer
