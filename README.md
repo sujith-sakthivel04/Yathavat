@@ -6,6 +6,8 @@ Yathavat checks whether Patram 1.5-7B returned exactly what is printed on a form
 
 Built for Track 3 (Zero silent errors) of the Patram Innovision Hackathon.
 
+**Try it:** [website with recorded answers](https://huggingface.co/spaces/sujithsakthivel/yathavat) · [real Patram on your own page, on Kaggle's free GPU](https://www.kaggle.com/code/sujithsakthivel/yathavat-try-it)
+
 ## Run the evaluation
 
 Python 3.10 or newer, and Tesseract (`apt-get install tesseract-ocr`, or `winget install UB-Mannheim.TesseractOCR` on Windows, then add its folder to PATH).
@@ -56,7 +58,7 @@ python -m yathavat compare form.jpg certificate.jpg                       # wher
 python -m yathavat verify audit.jsonl --head FINGERPRINT                  # has the record been changed?
 ```
 
-Without your own GPU, copy `notebooks/Yathavat_Try_It.ipynb` into Kaggle and use its free one. The web app is in [app/](app/README.md); `python app/server.py` starts it with recorded answers.
+Without your own GPU, copy the [Kaggle notebook](https://www.kaggle.com/code/sujithsakthivel/yathavat-try-it) and use its free one. The web app is in [app/](app/README.md); `python app/server.py` starts it with recorded answers.
 
 ## How a value is checked
 
