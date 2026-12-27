@@ -14,7 +14,6 @@ def main(out):
     js = (STATIC / "app.js").read_text(encoding="utf-8").replace("</script", "<\\/script")
     js = re.sub(r"desk/[\w-]+\.webp", lambda m: "data:image/webp;base64," + base64.b64encode((STATIC / m[0]).read_bytes()).decode(), js)
     html = html.replace('<script src="app.js"></script>', f"<script>{js}</script>")
-    html = html.replace("</title>", "</title>\n<meta name=\"claude:search\" content=\"Yathavat: compares a source text with an AI copy codepoint by codepoint, with a codepoint waveform, a glyph overlay, four demo records, a fictional invoice, three real recorded mistakes of the Patram 1.5 document model, and measured pilot results. It never corrects a value.\">", 1)
     Path(out).write_text(html, encoding="utf-8")
 
 
