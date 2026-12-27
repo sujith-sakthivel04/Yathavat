@@ -1,3 +1,5 @@
+import { proofSheet } from "./src/desk/proofSheet.js";
+import "./carried.test.js";
 import assert from "node:assert";
 import { createHash } from "node:crypto";
 import { writeFileSync } from "node:fs";
@@ -42,3 +44,12 @@ assert.equal(grey(new Uint8ClampedArray([255, 255, 255, 255]))[0].toFixed(0), "2
 
 const to = process.argv[2];
 if (to) { writeFileSync(to + "/record.jsonl", text); writeFileSync(to + "/tampered.jsonl", bad.text); writeFileSync(to + "/head.txt", head(log)); writeFileSync(to + "/values.csv", csv(table)); writeFileSync(to + "/values.xlsx", xlsx(table)); }
+
+/* The proof sheet: nothing typed on a page may turn into code, a held value never shows an answer, and only pictures are let in. */
+const nasty = '<img src=x onerror=alert(1)>"', sheet1 = { name: nasty, size: [100, 100], warnings: [nasty], fields: [
+  { key: "a", name: nasty, from: "recorded", outcome: "accept", value: nasty, reasons: [], box: [1, 1, 9, 9] },
+  { key: "b", name: "Name", from: "live", outcome: "review", answer: "Rakshit", value: null, reasons: ["different"], near: ['1"><script>', 1, 9, 9] },
+  { key: "c", name: "Date", from: "live", outcome: "abstain", value: null, reasons: [] }] };
+const page1 = proofSheet(sheet1, { page: 'data:image/png;base64,AA=="><script>', a: "data:image/webp;base64,AAAA", b: "javascript:1" }, { a: { number: 1, hash: "ab".repeat(32) } }, "code", "today");
+assert(!/<script|<img src=x|javascript:/.test(page1) && page1.includes("data:image/webp;base64,AAAA") && page1.includes("abababab"));
+assert(!page1.includes("Rakshit") && page1.includes("(held for a person)") && page1.includes("(nothing printed)"));

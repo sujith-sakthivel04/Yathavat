@@ -14,13 +14,13 @@ export const tally = sheet => count(sheet).filter(([, n]) => n).map(([k, n]) => 
 const warned = s => (s.warnings?.length || 0) + s.fields.reduce((n, f) => n + (f.warnings?.length || 0), 0);
 
 /* The page as it was read. Every field has a box: around the value, or around its label when nothing is printed there. */
-export function PageMap({ sheet, sel, onPick, says = f => TAG[f.outcome] || "reading" }) {
+export function PageMap({ sheet, sel, onPick, children, says = f => TAG[f.outcome] || "reading" }) {
   const [w, h] = sheet.size || [1, 1], at = ([x0, y0, x1, y1], pad) => ({ left: `${(x0 - pad) / w * 100}%`, top: `${(y0 - pad) / h * 100}%`, width: `${(x1 - x0 + 2 * pad) / w * 100}%`, height: `${(y1 - y0 + 2 * pad) / h * 100}%` });
   return (
     <div className="b-paper d-page"><img src={sheet.image} alt={`The page: ${sheet.name}`} />
       {sheet.size && sheet.fields.map((f, i) => { const spot = f.box || f.near, Icon = MARK[f.outcome] || Pending; return spot && (
         <button key={f.key} className={`d-box ${f.outcome || ""}${f.box ? "" : " empty"}`} style={at(spot, w / 130)} aria-pressed={f.key === sel} aria-label={`${f.name}: ${says(f)}`} onClick={() => onPick(f.key)}>
-          <span>{i + 1}<Icon size={11} /></span></button>); })}</div>
+          <span>{i + 1}<Icon size={11} /></span></button>); })}{children}</div>
   );
 }
 

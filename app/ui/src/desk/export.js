@@ -2,7 +2,7 @@
 import { plainReason } from "./words.js";
 
 export const HEAD = ["Document", "Field", "Value", "Status", "Reason", "Warning", "Where the answer came from", "Record entry", "Page fingerprint"];
-const FROM = { recorded: "Example, recorded from Patram 1.5", example: "Example, written by us", live: "Live Patram 1.5", standin: "Stand-in model, fake" };
+const FROM = { recorded: "Example, recorded from Patram 1.5", example: "Example, written by us", notebook: "Kaggle result file, Patram 1.5", live: "Live Patram 1.5", standin: "Stand-in model, fake" };
 const DECIDED = { accept: "Accepted", review: "Needs a person", abstain: "Not printed", job_error: "Not read" };
 const JUDGED = { confirmed: "Confirmed by a person", rejected: "Rejected by a person", "asked for a new photo": "New photo needed" };
 

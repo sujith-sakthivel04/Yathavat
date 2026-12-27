@@ -1,0 +1,2 @@
+find.onnx, read.onnx, keys.txt: PP-OCRv6 models by PaddlePaddle (PaddleOCR), in ONNX form as packaged by RapidOCR. Apache License 2.0. https://github.com/PaddlePaddle/PaddleOCR and https://github.com/RapidAI/RapidOCR
+ort-wasm-simd-threaded.wasm and part of worker.js: ONNX Runtime Web 1.31.1 by Microsoft. MIT License. https://github.com/microsoft/onnxruntime

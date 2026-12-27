@@ -27,7 +27,7 @@ export default function CompareDocs({ desk, api, standin, onReview }) {
         {desk.compares.length > 1 && <div className="d-chips" role="group" aria-label="Comparisons">{desk.compares.map(x => <button key={x.id} className="u-key small" aria-pressed={x.id === c.id} onClick={() => { setAt(x.id); setPick(null); }}><Fx />{x.mine ? x.sheets.map(s => s.name).join(" and ") : "Example pair"}</button>)}</div>}
         <div className="d-pair">{pair.map(s => <figure key={s.id}><figcaption><b>{s.name}</b>{s.fields[0] && <From from={s.fields[0].from} />}</figcaption><PageMap sheet={s} sel={sel} onPick={setPick} /></figure>)}</div>
         <section className="d-rows" aria-label="Fields compared">
-          <h2 role="status">{c.rows ? `${differ ? `${differ} of ${c.rows.length} fields differ` : "No accepted values differ"}${asks ? `, and ${asks} ${asks === 1 ? "needs" : "need"} a person` : ""}.` : "Reading both documents."}</h2>
+          <h2 aria-live="polite">{c.rows ? `${differ ? `${differ} of ${c.rows.length} fields differ` : "No accepted values differ"}${asks ? `, and ${asks} ${asks === 1 ? "needs" : "need"} a person` : ""}.` : "Reading both documents."}</h2>
           {c.rows?.map(r => { const [word, tone, Icon] = SAYS[r.result], held = c.sheets.map(s => [s, s.fields.find(f => f.key === r.key)]).find(([, f]) => f?.outcome === "review"); return (
             <article key={r.key} className={"d-row " + tone + (r.key === sel ? " on" : "")}>
               <button className="d-rowHead" aria-pressed={r.key === sel} onClick={() => setPick(r.key)}><Fx /><span>{r.name}</span><span className={"u-tag d-tag " + tone}><Icon size={12} />{word}</span></button>

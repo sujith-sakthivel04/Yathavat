@@ -10,6 +10,8 @@ import argparse
 import csv
 import hashlib
 import json
+import os
+import shutil
 import time
 from pathlib import Path
 
@@ -27,6 +29,16 @@ PHOTO_LIST = "51ee25d405d39701"
 TITLES = {"practice": "Practice pages (development)", "final": "Final pages", "photos": "Real phone photos",
           "tricks": "Trick pages", "chaos": "CHAOS-Bench words"}
 SYSTEMS = {2: "Patram told to copy exactly", 4: "OCR alone", 6: "Yathavat"}
+
+
+def need_tesseract():
+    """The Windows installer doesn't add Tesseract to PATH, so its usual folder is tried too."""
+    usual = Path(r"C:\Program Files\Tesseract-OCR")
+    if not shutil.which("tesseract") and usual.is_dir():
+        os.environ["PATH"] += os.pathsep + str(usual)
+    if not shutil.which("tesseract"):
+        raise SystemExit("Tesseract is needed and wasn't found.\n  Windows: winget install UB-Mannheim.TesseractOCR, then open a new terminal\n  Ubuntu:  sudo apt-get install tesseract-ocr\n  macOS:   brew install tesseract\n"
+                         "Or run `python evaluate.py --saved`, which only recounts the saved answers and doesn't need it.")
 
 
 def photo_pages():
@@ -145,6 +157,7 @@ def main():
 
     ocr = second = patram = None
     if a.live or (not a.saved and set(a.sets) != {"chaos"}):
+        need_tesseract()
         from yathavat.ocr import OcrReader, SecondReader
         ocr, second = OcrReader(), SecondReader()
     if a.live:

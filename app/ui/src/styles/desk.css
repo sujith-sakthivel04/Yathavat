@@ -128,3 +128,4 @@
 .b-app .d-steps{flex:1 1 100%}.b-app .d-steps button{flex:1 0 auto;min-height:44px}
 .d-queue{max-height:230px}.d-receipt{padding:16px 12px}.d-log{max-height:380px}.d-log li{grid-template-columns:30px minmax(0,1fr) auto}.d-log code{display:none}}
 @media(max-width:1023px){.d-gate{grid-template-columns:minmax(0,1fr)}}
+.d-bring ol{margin:0;padding-left:1.5em;font:400 12px/1.6 var(--font-mono);color:var(--ink-secondary)}.d-bring li+li{margin-top:4px}.d-bring .b-tryit{display:inline;margin:0}.d-bring b{color:var(--ink-primary);font-weight:600}

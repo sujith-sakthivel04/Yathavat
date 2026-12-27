@@ -10,7 +10,7 @@ Built for Track 3 (Zero silent errors) of the Patram Innovision Hackathon.
 
 ## Run the evaluation
 
-Python 3.10 or newer, and Tesseract (`apt-get install tesseract-ocr`, or `winget install UB-Mannheim.TesseractOCR` on Windows, then add its folder to PATH).
+Python 3.11 to 3.13, and Tesseract (`apt-get install tesseract-ocr`, or `winget install UB-Mannheim.TesseractOCR` on Windows, then add its folder to PATH).
 
 ```
 pip install -r requirements.txt
@@ -45,6 +45,7 @@ For `--live`, install `requirements-live.txt` as well and accept the terms of [b
 - OCR alone also had no wrong values on the final pages and accepted 88%. Checking Patram against it paid off on the photos and CHAOS-Bench.
 - On CHAOS-Bench, three misspelled words got through because Patram and OCR both read the correct spelling.
 - 15 of the 23 values sent to a person on the final pages were there because the label wasn't found, mostly on blurred two-column pages.
+- The frozen checker compares letters and digits, not punctuation. If Patram returned 29,450.0 for a printed 2,945.00, it would be accepted. No accepted value in our sets was affected: each one matches the print character for character. The website's live mode and the "try it" notebook hold such values with an extra check (`app/sheet.py`), added after the scored runs and not part of the scores.
 - Printed English only. The forms are fictional and drawn by us.
 
 ## Try it on your own page
@@ -80,6 +81,10 @@ The readers can only hold a value. They never supply one.
 
 Two ideas were tested and left out. Asking Patram to read the value alone, and asking about overlapping pieces of it, held back many correct values and caught nothing extra once OCR was used. With 1,920 planted wrong answers, most of them one letter away, the checker accepts 11 (`results/planted`).
 
+`python tools/every_typo.py` goes further with the 119 practice answers the checker accepted. It plants every one-character mistake in each and lets the frozen checker decide again. Of 192,946 mistakes with a wrong letter or digit, 2 are accepted, both a capital I for a small l, which look the same in print. Of 9,457 stray or lost spaces and marks, 9,392 are accepted, because the checker compares letters and digits only. The app's extra check brings that to 4,123, all spaces or dots. This is not a score: it keeps the recorded OCR readings, which were right on those pages, so it can't show how often both readers make the same mistake.
+
+`python tools/checks_map.py` lists what each rule decided on every scored page, from the saved results. The website draws it as dots under "Switch the checks off".
+
 ## What is here
 
 | Folder | Contents |
@@ -92,6 +97,12 @@ Two ideas were tested and left out. Asking Patram to read the value alone, and a
 | `notebooks/` | the Kaggle notebooks for the final run, the photo run and your own page |
 | `app/` | the web app |
 
+## Bring your own page, bring any AI
+
+On the website, open Form desk, then "Your own page". Bring a photo or screenshot, press a value on it and paste what any AI said is printed there. The second reader runs in the browser, so the page stays on the device. It then shows which letter differs, and accepts the value or sends it to a person.
+
+The scores above don't cover this screen. It was tried on 64 practice pages and 72 rougher copies of pilot pages: every right value was accepted, and none of the 60 wrong ones (3 real Patram mistakes and 57 names or dates from a near-identical page). It is for clear, printed English. It has no Tesseract look-alike check, and two readers can still make the same mistake.
+
 ## Licences
 
-The code is under the Apache License 2.0. All people and institutions on the pages are fictional. Fonts are from Google Fonts under their own licences (see `tools/fonts` and `app/static/fonts`). [CHAOS-Bench](https://github.com/Tencent-Hunyuan/HunyuanOCR/tree/main/benchmarks/CHAOS-Bench) is under the Tencent Hunyuan Community License. It is downloaded from its source when needed and was never used for tuning. Patram 1.5-7B is published by BharatGen under its own terms.
+The code is under the Apache License 2.0. All people and institutions on the pages are fictional. Fonts are from Google Fonts under their own licences (see `tools/fonts` and `app/static/fonts`). [CHAOS-Bench](https://github.com/Tencent-Hunyuan/HunyuanOCR/tree/main/benchmarks/CHAOS-Bench) is under the Tencent Hunyuan Community License. It is downloaded from its source when needed and was never used for tuning. Patram 1.5-7B is published by BharatGen under its own terms. `app/static/own` holds PP-OCRv6 models from PaddleOCR, as packaged by RapidOCR (Apache License 2.0), and ONNX Runtime Web (MIT).

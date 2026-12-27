@@ -19,6 +19,7 @@ export function plainReason(t) {
 export const tip = t => t[0].toUpperCase() + t.slice(1) + ".";
 
 export const FROM = { recorded: { short: "Recorded", long: "Recorded, real Patram 1.5", who: "Patram" }, example: { short: "Example", long: "Example, we wrote the AI’s answer", who: "The AI" },
+  notebook: { short: "Kaggle", long: "From a Kaggle result file, read by Patram 1.5", who: "Patram" },
   live: { short: "Live", long: "Live, real Patram 1.5", who: "Patram" }, standin: { short: "Stand-in", long: "Stand-in answer, fake", who: "The stand-in" } };
 /* The server words its messages for Patram. An answer that isn't Patram's is never shown as if it were. */
 export const voice = (t, from) => from === "standin" ? byStandin(t) : from === "example" ? t.replace(/\bPatram’s\b/g, "the AI’s").replace(/\bPatram\b/g, "the AI").replace(/^the AI/, "The AI") : t;

@@ -39,7 +39,7 @@ def main(host, out):
     shutil.copytree(engine / "yathavat", site / "yathavat", ignore=skip)
     for d in ("static", "data"):
         shutil.copytree(HERE / d, site / d, ignore=skip)
-    for f in ("server.py", "desk.py", "jobs.py", "xray.py", "recorded.py"):
+    for f in ("server.py", "desk.py", "sheet.py", "jobs.py", "xray.py", "recorded.py"):
         shutil.copy(HERE / f, site / f)
     if host == "modal":
         shutil.copy(HERE / "modal_app.py", out / "modal_app.py")

@@ -17,8 +17,8 @@ from pathlib import Path
 from fastapi import Body, File, Form, HTTPException, Request, UploadFile
 from PIL import Image, ImageFilter
 
-import xray
 from jobs import Problem, Reader
+from sheet import CHAIN, NAMES, check_page, label_spot, photo_problems, seal
 from yathavat import audit, compare, form, tricks
 from yathavat.checker import gather, straighten
 from yathavat.locate import LABELS, MATCH, locate
@@ -30,7 +30,6 @@ from yathavat.quality import measure, problems
 from yathavat.run import code_hash
 from yathavat.text import norm
 
-NAMES = {"student_name": "Student name", "dob": "Date of birth", "reg_no": "Registration number", "parent_name": "Parent or guardian name", "issue_date": "Date of issue"}
 MAX_EXTRA, MAX_PAGES, PHOTO_QUEUE = 3, 20, 6
 WINDOWS_TESSERACT = Path(r"C:\Program Files\Tesseract-OCR")
 TRICKS = {"none": [], "order": tricks.TRICKS["order"][0], "spelling": tricks.TRICKS["spelling"][0], "refuse": tricks.TRICKS["refuse"][0], "second label": tricks.TRICKS["second label"][0], "own": []}
@@ -55,13 +54,6 @@ def second_reader():
 
 
 # ---------- seals ----------
-CHAIN = ("seal", "number", "time", "previous", "hash")
-
-
-def seal(body, key):
-    return hmac.new(key, audit.fingerprint({k: v for k, v in body.items() if k not in CHAIN}).encode(), hashlib.sha256).hexdigest()
-
-
 def verify_record(text, key, head=None):
     """Checks the chain with the checker's own audit.verify(), then the seal on every machine decision made live."""
     import json
@@ -80,35 +72,13 @@ def verify_record(text, key, head=None):
                 continue
             if e.get("source") in ("example", "recorded"):
                 examples += 1
+            elif e.get("source") == "notebook":                               # made on Kaggle, so this server has no seal for it
+                pass
             elif hmac.compare_digest(str(e.get("seal") or "").encode(), seal(e, key).encode()):
                 sealed += 1
             else:
                 forged.append(e["number"])
     return dict(ok=ok, why=why, head=last, count=count, sealed=sealed, unsealed=forged, examples=examples)
-
-
-# ---------- one page, field by field ----------
-class Replay:
-    """The replies already received for this page, so the last look across the fields costs no Patram read."""
-
-    def __init__(self, reader):
-        self.reader, self.got = reader, {}
-
-    def ask(self, image, prompt):
-        k = (hashlib.sha256(image if isinstance(image, bytes) else png_bytes(image)).hexdigest(), prompt)
-        if k not in self.got:
-            self.got[k] = self.reader.ask(image, prompt)
-        return self.got[k]
-
-
-def photo_problems(img, boxes, fields):
-    """{field: [reasons to retake the photo]}, found before any Patram read."""
-    out = {}
-    for f, lab in fields.items():
-        loc = locate(img, boxes, f, lab)
-        if loc.status == "found":
-            out[f] = problems(measure(cut(img, loc.box)[0]))
-    return out
 
 
 def photo_check(img, ocr):
@@ -147,54 +117,6 @@ def pdf_pages(data):
             return [open_photo(p.render(scale=min(200 / 72, 1800 / max(1, *p.get_size()))).to_pil()) for p in doc]
         finally:
             doc.close()
-
-
-def label_spot(boxes, field, label):
-    """Where the label itself is printed, to mark a field that has no value on the page."""
-    names = [label] if label else LABELS[field]
-    score, b = max(((form._score(b.text.split(":")[0], names), b) for b in boxes), key=lambda x: x[0], default=(0, None))
-    return [b.x0, b.y0, b.x1, b.y1] if score >= MATCH else None
-
-
-def record_body(page, document, field, result, source, model):
-    """The same entry audit.AuditLog.decision() writes, plus the file name and where the answer came from."""
-    ev = result["evidence"]
-    return dict(type="decision", page=page, document=document, field=field, label=result["label"], outcome=result["outcome"], value=result["value"], reasons=result["reasons"],
-                warnings=result["warnings"], code=code_hash(), model=model, readings=dict(patram=ev["page"], ocr=ev["ocr"], second=ev["second"]),
-                box=list(ev["box"]) if ev["box"] else None, source=source)
-
-
-def check_page(img, reader, ocr, second, sheet, images, prefix="", only=None, fields=None, typed=(), source="live", key=b"", model=f"{MODEL_ID}@{REVISION}"):
-    """Fills `sheet` as each field is decided. images collects the page as it was read and one crop for each field."""
-    data, patram = png_bytes(img), Replay(reader)
-    ready = page, boxes, sheet["turned"] = straighten(img, ocr)
-    images[prefix + "seen"], sheet["size"] = png_bytes(page), list(page.size)
-    fields = form.plan(boxes, typed) if fields is None else fields             # {field: label}, or every label found on the page
-    if only is not None:
-        fields = {f: lab for f, lab in fields.items() if f in only}
-    spots = {f: label_spot(boxes, f, lab) for f, lab in fields.items()}
-    fields = dict(sorted(fields.items(), key=lambda x: (spots[x[0]] or (0, 1e9))[1]))                       # read and numbered from the top of the page
-    bad = photo_problems(page, boxes, fields)
-    sheet["photo"] = sorted({x for p in bad.values() for x in p}) if 2 * sum(map(bool, bad.values())) >= max(1, len(bad)) else []
-    if not fields:
-        sheet["photo"] = ["no printed label could be read, so try a sharper photo taken from closer"]
-    sheet["fields"] = [dict(key=f, name=NAMES.get(f, f), label=lab, state="waiting") for f, lab in fields.items()]
-    rows, evidence = {r["key"]: r for r in sheet["fields"]}, {}
-    for f, lab in fields.items():
-        rows[f]["state"] = "reading"
-        evidence[f] = ev = gather(img, f, patram, ocr, second, label=lab, ready=ready, image_bytes=data, extra=False)
-        shown, crop = xray.build(page, ev)
-        if crop:
-            images[f"{prefix}crop{list(fields).index(f)}"] = png_bytes(crop)
-            shown["image"] = f"{prefix}crop{list(fields).index(f)}"
-        rows[f].update(shown, state="done", near=None if ev.box else spots[f])
-    final = form.check_form(img, patram, ocr, second, fields=fields)
-    for f, r in final["fields"].items():
-        rows[f].update(outcome=r["outcome"], value=r["value"], reasons=r["reasons"], warnings=r["warnings"])
-        body = record_body(hashlib.sha256(data).hexdigest(), sheet.get("name"), f, r, source, model)
-        rows[f]["record"] = dict(body, seal=seal(body, key)) if key else body
-    sheet["warnings"] = final["warnings"]
-    return final
 
 
 def comparison(first, second):

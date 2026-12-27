@@ -1,12 +1,12 @@
 # Yathavat web app
 
-A React interface in `ui/src` (`App.jsx` wires it up), with an Overview that opens first and four tabs, none of which need a server: a bench of four demo records, a comparison for pasted text, three real recorded Patram mistakes, and session results with the pilot scores. When this server has Patram loaded, the bench can also print a typed name on six forms, and "Check a page" can check a picture. The app imports the checker from `../repo` and never changes its decisions.
+A React interface in `ui/src` (`App.jsx` wires it up). It opens on an Overview with the scores, a 7-stop tour and a list of everything to try. The tabs are Form desk, Benchmarks, Flagged diffs, Name check and Page audit. All of them work without a server, on recorded Patram answers. With Patram loaded on the server, the forms, trick pages and typed names can also be checked live. The app imports the checker from `../repo`, or from the folder above it in this repository, and never changes its decisions.
 
 To change the pages: `cd ui && npm install`, edit the files in `src/`, then `npm run build`, which writes `static/app.js`. `npm test` checks the codepoint diff. It uses `framer-motion`, `lucide-react`, `recharts` and `canvas-confetti`. An optional muted background loop can be added as `static/uv-press-loop.mp4`; without it the header just shows the glyph canvas. `LazyMotion` loads `domMax`, because `domAnimation` leaves out the `layoutId` slides.
 
 ## Form desk
 
-The last tab has six steps: check a whole form, many pages at once, compare two documents, the review desk, "Try to fool it", and the record.
+It has seven steps: check a whole form, your own page (below), many pages at once, compare two documents, the review desk, "Try to fool it", and the record.
 
 - `desk.py` holds the server side (`/api/desk/photo`, `pages`, `form`, `compare`, `fool`, `verify`). `photo` says whether a photo is good enough to read, without Patram, so it works in every mode. `pages` splits a PDF of up to 20 pages. It only calls the checker in `../repo` (version 2, code a361d93eeefe).
 - `ui/src/desk/` holds the screens, and `ui/src/styles/desk.css` their style. `record.js` keeps the record in the browser in the same format as `yathavat/audit.py`, and `export.js` writes the CSV and Excel files.
@@ -14,6 +14,10 @@ The last tab has six steps: check a whole form, many pages at once, compare two 
 - `make_desk.py` writes the ready examples: `ui/src/data/desk.json` and `static/desk/`. Every field says whether its answer was recorded from Patram or written by us.
 - Live checks need Tesseract as well as RapidOCR. On Windows: `winget install UB-Mannheim.TesseractOCR`. Without it the look-alike alarm is off and the desk says so. The Modal image installs it.
 - A live decision carries a seal made with the server's access code (`--key`, or `APP_KEY` on Modal). Without an access code, seals last until the server stops.
+
+## Your own page
+
+`ui/src/own/` lets a visitor bring any page and paste what any AI said is on it. The second reader runs in the browser (`worker.js`), so the page is never sent anywhere. It uses the same PP-OCRv6 models as RapidOCR in the scored runs, but it is a new version for the browser and the scores don't cover it. The Tesseract look-alike check is missing there. `static/own/` holds the models and the runtime, about 46 MB, fetched on the first use only. `node own.test.mjs` in `ui` checks the rule and the labels.
 
 ## Run
 

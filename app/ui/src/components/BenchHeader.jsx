@@ -4,7 +4,7 @@ import { Lamp, Lock, Logo, SoundOff, SoundOn, Sun } from "./marks.jsx";
 import { Fx, Pill, useScrolled } from "../lib.jsx";
 
 /* Overview is -1; the views after it are 0 to 4. */
-export const TABS = [[-1, "Overview"], [0, "Name check"], [1, "Page audit"], [2, "Flagged diffs"], [3, "Benchmarks"], [4, "Form desk"]];
+export const TABS = [[-1, "Overview"], [4, "Form desk"], [3, "Benchmarks"], [2, "Flagged diffs"], [0, "Name check"], [1, "Page audit"]];
 const TAB_SPRING = { type: "spring", stiffness: 420, damping: 34 };
 
 /* Say "local" only when the page really is served from this computer. */
@@ -25,13 +25,13 @@ export default function BenchHeader({ mode, state, sound, onSound, theme, onThem
   }, [tab]);
   return (
     <header className="b-head">
-      <button type="button" className="b-brand" aria-label="Yathavat — return to Overview" title="Return to Overview" onClick={onHome}>
+      <button type="button" className="b-brand" aria-label="यथावत Yathavat, verbatim proof press. Return to Overview" title="Return to Overview" onClick={onHome}>
         <Fx /><Logo /><span><span className="b-name"><span lang="hi">यथावत</span><span>Yathavat</span></span><small>Verbatim proof press{LOCAL && " · local"}</small></span></button>
       <nav ref={nav} className="b-nav" aria-label="Sections">{TABS.map(([i, t]) => <button key={t} aria-current={i === tab ? "page" : undefined} onClick={() => onTab(i)}>
         <Fx />{i === tab && <Pill id="activeBenchTab" on={tab} className="b-navPill" spring={TAB_SPRING} />}<span>{t}</span></button>)}</nav>
       <div className="b-status">
-        <button className="b-cmd" aria-label="Quick proof palette" aria-keyshortcuts="Meta+K Control+K" title="Jump: ⌘K, or Ctrl+K" onClick={onPalette}><Fx /><kbd>⌘K</kbd></button>
-        <button className="b-theme" aria-pressed={theme === "dark"} aria-label="Dark theme" title={theme === "dark" ? "Dark theme is on" : "Light theme is on"} onClick={flip}><Fx /><i className="b-thumb" aria-hidden="true" />
+        <button className="b-cmd" aria-label="⌘K Quick proof palette" aria-keyshortcuts="Meta+K Control+K" title="Jump: ⌘K, or Ctrl+K" onClick={onPalette}><Fx /><kbd>⌘K</kbd></button>
+        <button className="b-theme" aria-pressed={theme === "dark"} aria-label="Light Dark theme switch, pressed for dark" title={theme === "dark" ? "Dark theme is on" : "Light theme is on"} onClick={flip}><Fx /><i className="b-thumb" aria-hidden="true" />
           <span className="light"><Sun size={14} /><span className="word">Light</span></span><span className="dark"><Lamp size={14} /><span className="word">Dark</span></span></button>
         <span className={"b-mode " + state} role="status"><i aria-hidden="true" /><span className="long">{mode}</span><span className="short">{SHORT[mode]}</span></span>
         <span className="b-never"><Lock size={12} />Never corrects a value</span>

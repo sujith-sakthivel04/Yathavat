@@ -15,6 +15,7 @@ import { Frame, Page } from "./components/marks.jsx";
 import PageCheck from "./components/PageCheck.jsx";
 import ProofBay, { MarksToggle, ViewSwitch } from "./components/ProofBay.jsx";
 import ResultsView from "./components/ResultsView.jsx";
+import Tour from "./components/Tour.jsx";
 import TabBar from "./components/TabBar.jsx";
 import VerdictDock, { celebrate } from "./components/VerdictDock.jsx";
 import { CATCHES, INVOICE, PILOT, RECORDS, diff, firstFault } from "./data/cases.js";
@@ -28,14 +29,19 @@ import { PICTURES, TryIt } from "./page.jsx";
 import Desk, { STEPS } from "./desk/Desk.jsx";
 import CSS from "./styles/bench.css";
 import DESK from "./styles/desk.css";
+import SHOW from "./styles/show.css";
 import { startPointerField } from "./utils/pointerField.js";
 import { applyTheme, irisReveal, readTheme, saveTheme } from "./utils/theme.js";
 
 const TITLE = document.title;       // the page's own title, shown on Overview
+/* Every section has an address, so it can be linked to and the Back button works. */
+const ROUTES = { overview: [-1], form: [4, "form"], own: [4, "own"], stack: [4, "stack"], compare: [4, "compare"], review: [4, "review"], fool: [4, "fool"], record: [4, "record"], benchmarks: [3], switches: [3, null, "switches"], typos: [3, null, "typos"], diffs: [2], name: [0], page: [1], spot: [-1, null, "spot"], tour: [-1] };
+const routeOf = (tab, step) => (tab === 4 ? step : { "-1": "overview", 0: "name", 1: "page", 2: "diffs", 3: "benchmarks" }[tab]);
+const asked = () => { const r = window.location.hash.slice(1); return Object.hasOwn(ROUTES, r) ? r : "overview"; };
 const Empty = { cols: [], codepoints: 0, copied: 0, exact: 0, confusable: 0, mismatch: 0 };
 
 export default function App({ server = null, accessKey = "" }) {
-  const [tab, setTab] = useState(-1), [extra, setExtra] = useState([]), [at, setAtRaw] = useState(0), [pick, setPick] = useState(null), [ledger, setLedger] = useState([]);
+  const [tab, setTab] = useState(() => ROUTES[asked()][0]), [extra, setExtra] = useState([]), [at, setAtRaw] = useState(0), [pick, setPick] = useState(null), [ledger, setLedger] = useState([]);
   const [text, setTextRaw] = useState(INVOICE), [pagePick, setPagePick] = useState(null), [check, setCheck] = useState(null);
   const [view, setViewRaw] = useState(VIEWS[0]), [refused, setRefused] = useState(0), { on: sound, toggle, beep } = useDetent();
   const [palette, setPalette] = useState(false), [pinned, setPinned] = useState(false), [alt, setAlt] = useState(false), marks = pinned || alt;
@@ -49,7 +55,7 @@ export default function App({ server = null, accessKey = "" }) {
   useEffect(() => startPointerField(root.current), []);
   const [theme, setTheme] = useState(readTheme), wanted = useRef(theme);
   useEffect(() => applyTheme(wanted.current), []);
-  const [step, setStep] = useState("form");
+  const [step, setStep] = useState(() => ROUTES[asked()][1] || "form"), [touring, setTouring] = useState(() => asked() === "tour");
   const api = useServer(server, accessKey), standin = api.status?.mode === "standin";
 
   const records = useMemo(() => [...RECORDS, ...extra], [extra]), rec = records[Math.min(at, records.length - 1)], waiting = rec.state && rec.state !== "done";
@@ -75,7 +81,25 @@ export default function App({ server = null, accessKey = "" }) {
     setTab(-1); beep(1100);
     window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   }, [beep]);
-  useEffect(() => { document.title = tab < 0 ? TITLE : `${TABS[tab + 1][1]} · Yathavat`; }, [tab]);
+  useEffect(() => { document.title = tab < 0 ? TITLE : `${TABS.find(t => t[0] === tab)[1]} · Yathavat`; }, [tab]);
+  const place = useRef(null);
+  const land = useCallback(id => requestAnimationFrame(() => requestAnimationFrame(() => { const el = id && document.getElementById(id); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - (document.querySelector(".b-head")?.offsetHeight || 0) - 14, behavior: "instant" }); })), []);
+  const go = useCallback(name => { const [t, s, id] = ROUTES[name]; if (s) setStep(s); show(t); place.current = id ? name : null; land(id); }, [show, land]);
+  useEffect(() => {       // the address follows the page
+    const now = asked(), name = place.current && ROUTES[place.current][0] === tab ? place.current : routeOf(tab, step), there = ROUTES[now][0] === tab && (tab !== 4 || ROUTES[now][1] === step);
+    if (now === name || (there && !place.current)) { place.current = null; return; }
+    place.current = null;
+    try { window.history.pushState(null, "", name === "overview" ? window.location.pathname + window.location.search : "#" + name); } catch { /* a page inside another page may not be allowed to */ }
+  });
+  useEffect(() => {       // and the page follows the address
+    const on = () => { const name = asked(), [t, s, id] = ROUTES[name]; if (s) setStep(s); setTab(t); place.current = id ? name : null; if (name === "tour") setTouring(true); land(id); };
+    window.addEventListener("popstate", on);
+    const first = ROUTES[asked()][2], moved = ["wheel", "pointerdown", "keydown"], stop = () => { waits.forEach(clearTimeout); moved.forEach(k => window.removeEventListener(k, stop)); };
+    const waits = first ? [0, 250, 700, 1200].map(ms => setTimeout(() => land(first), ms)) : [];       // fonts and charts still push things down, until the visitor moves
+    if (first) moved.forEach(k => window.addEventListener(k, stop, { passive: true }));
+    return () => { stop(); window.removeEventListener("popstate", on); };
+  }, [land]);
+  const startTour = useCallback(() => setTouring(true), []), endTour = useCallback(() => setTouring(false), []);
   const pageId = "page/" + later.source + "/" + later.copy;
   const verdict = useCallback(k => {
     const on = tab === 1 ? { id: pageId, ...later, d: pd } : { ...rec, d };
@@ -114,6 +138,10 @@ export default function App({ server = null, accessKey = "" }) {
   const onPicture = useCallback(start => setCheck({ tab: 1, start }), []);
   const toBench = useCallback(() => show(0), [show]);
   const jumps = [
+    { group: "Start", label: "Take the 2-minute tour", run: startTour },
+    { group: "Proof", label: "Switch the checks off", run: () => go("switches") },
+    { group: "Proof", label: "Every possible typo", run: () => go("typos") },
+    { group: "Start", label: "Can you spot it?", run: () => go("spot") },
     ...TABS.map(([i, label]) => ({ group: "Tab", label, run: () => show(i) })),
     ...STEPS.map(([k, label]) => ({ group: "Form desk", label, run: () => { setStep(k); show(4); } })),
     ...CATCHES.map(c => ({ group: "Recorded catch", label: c.id, run: () => inspect(c) })),
@@ -122,7 +150,7 @@ export default function App({ server = null, accessKey = "" }) {
     { group: "Theme", label: "Toggle light / dark theme", run: () => { const r = document.querySelector(".b-theme").getBoundingClientRect(); toggleTheme(r.x + r.width / 2, r.y + r.height / 2); } },
   ];
   const toDesk = useCallback(() => { setStep("form"); show(4); }, [show]);
-  const toDocument = useCallback(() => show(1), [show]), toSpecimen = useCallback(() => { setAt(0); show(0); }, [setAt, show]);
+  const toSpecimen = useCallback(() => { setAt(0); show(0); }, [setAt, show]);
   /* The keys in the footer. They act on the name check or the page audit, opening the name check first from any other view, and bring what changed into sight. */
   const reveal = (what, then) => requestAnimationFrame(() => { const el = root.current.querySelector("main>div:not([hidden]) " + what); if (el) { el.scrollIntoView({ block: "nearest" }); then?.(el); } });
   const offsetKey = step => {
@@ -157,14 +185,14 @@ export default function App({ server = null, accessKey = "" }) {
   return (
     <LazyMotion features={domMax} strict><MotionConfig reducedMotion="user">
       <div className="b-app" ref={root}>
-        <style>{CSS}</style><style>{DESK}</style>
+        <style>{CSS}</style><style>{DESK}</style><style>{SHOW}</style>
         <Backdrop />
         <PressDriftCanvas />
         <Palette open={palette} onClose={closePalette} items={jumps} />
         <BenchHeader mode={mode} state={standin ? "standin" : state} sound={sound} onSound={toggle} theme={theme} onTheme={toggleTheme} tab={tab} onTab={show} onHome={home} onPalette={() => setPalette(true)} />
         {standin && <p className="b-standin">A stand-in is answering instead of Patram, and it changes some spellings on purpose. Live answers here are fake. Recorded answers and measured results are real.</p>}
         <main>
-          <div className="b-home" hidden={tab !== -1}><Overview onDesk={toDesk} onBench={toBench} onDocument={toDocument} onSpecimen={toSpecimen} /></div>
+          <div className="b-home" hidden={tab !== -1}><Overview open={tab === -1} onDesk={toDesk} onSpecimen={toSpecimen} onTour={startTour} onGo={go} /></div>
           <div className="b-test" hidden={tab !== 0}>
             <header className="b-viewHead"><h1>Name check</h1><p><b>{rec.title}</b><span className="long">{from.long}</span><span className="short">{from.short}</span></p></header>
             <ProofBay records={records} at={now} setAt={setAt} judged={judged} rec={rec} source={from} d={d} view={view} onView={setView} sel={sel} onPick={onPick} onCheck={onCheck} verdict={tab === 0 && dock} marks={marks} onMarks={toggleMarks} />
@@ -190,6 +218,7 @@ export default function App({ server = null, accessKey = "" }) {
           </div>
           <div className="b-tab" hidden={tab !== 4}><Desk api={api} standin={standin} open={tab === 4} step={step} setStep={setStep} /></div>
         </main>
+        {touring && <Tour go={go} onClose={endTour} />}
         <Colophon marks={marks} onOffset={offsetKey} onVerdict={verdictKey} onMarks={marksKey} onJump={() => setPalette(true)} />
       </div>
     </MotionConfig></LazyMotion>

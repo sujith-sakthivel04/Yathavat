@@ -1,6 +1,8 @@
 /* Everything the form desk holds: the checked pages, the comparisons, the tricks and the record. It stays in this browser and goes when the page is closed. */
 import { useCallback, useMemo, useRef, useState } from "react";
 import READY from "../data/desk.json";
+import { FINAL } from "../data/cases.js";
+import { MAX_FILE, carried } from "./carried.js";
 import { CHOICES, add } from "./record.js";
 
 const caseId = (sheet, field) => sheet.id + "/" + field.key;
@@ -60,6 +62,16 @@ export function useDesk(api, standin) {
       async j => { const s = await settle(sheet(j)); put(setSheets)(s); log([s]); }, () => out(setSheets)(id)];
   })), [run, shown, api.call, log]);
 
+  /* Pages that Patram read on Kaggle, brought back as a file. The decisions in it are shown as they are. */
+  const openResult = useCallback(async (file, onFirst) => {
+    setFault("");
+    try {
+      if (file.size > MAX_FILE) throw new Error("That file is too big to be a Yathavat result.");
+      const read = carried(await file.text(), FINAL.code).map(s => ({ ...s, id: "mine-" + ++turn.current }));
+      setSheets(all => [...read, ...all]); log(read); onFirst(read[0].id);
+    } catch (e) { setFault(e.message); }
+  }, [log]);
+
   /* Many pages: each one is a job of its own, so other people can use Patram in between. A page that fails is marked, and the rest go on. */
   const checkStack = useCallback(async (picked, only, onFirst) => {
     halt.current = false; setFault(""); setBusy({ kind: "stack", at: 0, of: 0 });
@@ -109,5 +121,5 @@ export function useDesk(api, standin) {
     setRecord([...mine.sheets, ...mine.compares.flatMap(c => c.sheets), ...mine.stacks.flatMap(s => s.sheets)].reverse().reduce(withDecisions, EMPTY));
   }, [sheets, compares, stacks]);
   const stop = useCallback(() => { halt.current = true; }, []);
-  return { sheets, stacks, checkStack, checkPhoto, compares, fools, cases, choices, log: record.log, entry: record.entry, busy, fault, setFault, checkForms, compareDocs, fool, choose, clear, stop, examples: record.log.some(e => ["example", "recorded"].includes(e.source)) };
+  return { sheets, stacks, checkStack, checkPhoto, compares, fools, cases, choices, log: record.log, entry: record.entry, busy, fault, setFault, checkForms, openResult, compareDocs, fool, choose, clear, stop, examples: record.log.some(e => ["example", "recorded"].includes(e.source)) };
 }

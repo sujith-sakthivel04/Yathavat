@@ -236,3 +236,13 @@ def test_the_browser_record_and_spreadsheets_match_python(tmp_path):
     sheet = [[c if c is not None else "" for c in r] for r in openpyxl.load_workbook(tmp_path / "values.xlsx")["Values"].iter_rows(values_only=True)]
     assert sheet[0] == rows[0] and [r[2] for r in sheet[1:]] == ["007", "=1+1", "Rakshit"] and [r[2] for r in rows[1:]] == ["007", "(starts with a formula sign, see the Excel file)", "Rakshit"]
     assert sheet[3][3] == "Confirmed by a person" and sheet[1][3] == "Accepted"
+
+
+def test_marks_differ_only_holds_what_the_print_contradicts():
+    from sheet import guard, marks_differ
+    for a, b in [("2,945.00", "2,945.00"), ("14/08/2026", "14/08/2026"), ("NV-86990", "NV-86990"), ("S. Rao", "S Rao"), ("Rakhit Sharma", "RakhitSharma"), ("Anne-Marie D'Souza", "Anne-Marie D\u2019Souza"), ("12 July 2026", "12July2026")]:
+        assert marks_differ(a, b) is None, (a, b)
+    for a, b in [("29,450.0", "2,945.00"), ("1,250.50", "-1,250.50"), ("125", "12.5%"), ("1/23", "12/3"), ("14-08-2026", "14/08/2026"), ("+91 9845012345", "+91 98450 12345"), ("Anne Marie", "Anne-Marie"), ("Rak\u200bhit", "Rakhit"), ("\u202eRakhit", "Rakhit")]:
+        assert marks_differ(a, b), (a, b)
+    held = guard(dict(fields=dict(x=dict(outcome="review", value=None, reasons=["y"], warnings=[], evidence=dict(page="a", ocr="b")))))
+    assert held["fields"]["x"]["outcome"] == "review" and held["fields"]["x"]["reasons"] == ["y"]

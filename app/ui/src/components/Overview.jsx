@@ -3,7 +3,9 @@ import { memo, useState } from "react";
 import { RECORDS, diff } from "../data/cases.js";
 import { unicodeName } from "../data/names.js";
 import { Fx, SAID, hex, pad, provenance } from "../lib.jsx";
-import { Arrow, Page } from "./marks.jsx";
+import { Doors, Scores } from "./Explore.jsx";
+import SpotIt from "./SpotIt.jsx";
+import { Arrow } from "./marks.jsx";
 
 const REC = RECORDS[0], D = diff(REC.source, REC.copy), FAULT = D.cols.find(c => c.s !== "exact");
 /* One side of the specimen, with matching neighbours kept together. */
@@ -40,16 +42,18 @@ function Specimen() {
   );
 }
 
-export default memo(function Overview({ onDesk, onBench, onDocument, onSpecimen }) {
+const toSpot = () => document.getElementById("spot")?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+
+export default memo(function Overview({ open, onDesk, onSpecimen, onTour, onGo }) {
   return (
     <>
       <div className="b-homeWords">
         <h1>Copied verbatim, <br />or merely close?</h1>
         <p className="b-lede">Yathavat holds printed source text against an AI’s copy, codepoint by codepoint. It never silently corrects a value: it accepts it, sends it to a person, or returns nothing.</p>
         <div className="b-actions">
-          <button className="u-key primary" onClick={onDesk}><Fx />Check a whole form<Arrow /></button>
-          <button className="u-key ghost" onClick={onBench}><Fx />Open Name check</button>
-          <button className="u-key ghost" onClick={onDocument}><Fx /><Page />Page audit</button>
+          <button className="u-key primary" onClick={onTour}><Fx />Take the 2-minute tour<Arrow /></button>
+          <button className="u-key ghost" onClick={onDesk}><Fx />Check a form</button>
+          <button className="u-key ghost" onClick={toSpot}><Fx />Can you spot it?</button>
         </div>
         <ol className="b-preview" aria-label="How a value is checked">{STEPS.map(([name, what]) => <li key={name}><span>{name}</span><p>{what}</p></li>)}</ol>
       </div>
@@ -57,6 +61,9 @@ export default memo(function Overview({ onDesk, onBench, onDocument, onSpecimen 
         <Specimen />
         <button className="u-key ghost" onClick={onSpecimen}><Fx />Inspect full bench<Arrow /></button>
       </div>
+      <Scores onGo={onGo} />
+      <SpotIt onDesk={onDesk} open={open} />
+      <Doors onGo={onGo} />
     </>
   );
 });

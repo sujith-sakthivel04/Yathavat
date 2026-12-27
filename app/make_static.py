@@ -19,11 +19,19 @@ sdk: static
 app_file: index.html
 pinned: false
 short_description: Did the AI copy it exactly?
+thumbnail: SPACE/resolve/main/share.png
 ---
 Checks whether Patram 1.5 copied a printed value exactly, from the right place on the page. It never corrects one.
 
-This copy shows recorded Patram answers and fictional examples. It does not run the model.
+This copy shows recorded Patram answers and fictional examples. It does not run Patram. On "Your own page" you bring a page and any AI's answer, and our second reader runs in your browser. The page stays on your device.
 """
+
+SPACE = "https://huggingface.co/spaces/sujithsakthivel/yathavat"
+PREVIEW = f'''
+<meta property="og:title" content="Yathavat: did the AI copy it exactly?">
+<meta property="og:description" content="Two readers agree, or a person checks.">
+<meta property="og:image" content="{SPACE}/resolve/main/share.png">
+<meta name="twitter:card" content="summary_large_image">'''
 
 
 def main(out, live="none", notebook=None):
@@ -35,7 +43,7 @@ def main(out, live="none", notebook=None):
     page = out / "index.html"
     text = page.read_text(encoding="utf-8")
     assert TAG in text
-    tags = TAG.replace("same", live) + '\n<meta name="yathavat-pictures" content="recorded/">'
+    tags = TAG.replace("same", live) + '\n<meta name="yathavat-pictures" content="recorded/">' + PREVIEW
     if notebook:
         tags += f'\n<meta name="yathavat-notebook" content="{html.escape(notebook)}">'
     page.write_text(text.replace(TAG, tags), encoding="utf-8")
@@ -43,7 +51,7 @@ def main(out, live="none", notebook=None):
     for pid, _ in recorded.SHOWN:
         if pid.startswith("P"):                      # the pilot pages can be drawn again
             recorded.case(pid)[1].save(out / "recorded" / f"{pid}.webp", quality=82)
-    (out / "README.md").write_text(CARD, encoding="utf-8")
+    (out / "README.md").write_text(CARD.replace("SPACE", SPACE), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -4,6 +4,9 @@ import { Bar, BarChart, CartesianGrid, Cell, LabelList, Legend, Pie, PieChart, R
 import { FINAL, PILOT, diff } from "../data/cases.js";
 import { Fx, VERDICT, seen } from "../lib.jsx";
 import { reveal } from "./reveal.js";
+import Savings from "./Savings.jsx";
+import Switches from "./Switches.jsx";
+import Typos from "./Typos.jsx";
 
 const SEEDS = (PILOT.pages || []).map(p => { const d = diff(p.source, p.copy); return { id: p.id, by: "Yathavat", source: p.source, copy: p.copy, verdict: p.outcome, confusable: d.confusable, mismatch: d.mismatch }; });
 const clip = t => { const all = [...t.split("\n")[0]]; return all.length > 40 || t.includes("\n") ? all.slice(0, 40).join("") + "…" : t; };
@@ -29,13 +32,16 @@ export default memo(function ResultsView({ ledger, view, open }) {
   const slices = [{ name: "Patram changed the name", value: names.wrong, fill: "var(--accent-primary)" }, { name: "Name not changed", value: names.total - names.wrong, fill: "var(--accent-exact)" }];
   return (
     <>
-      <section className="u-plate"><header><h2>Final scores: wrong values accepted</h2><span className="u-lab">Patram 1.5, {PILOT.model}</span></header>
+      <section className="u-plate" id="scores"><header><h2>Final scores: wrong values accepted</h2><span className="u-lab">Patram 1.5, {PILOT.model}</span></header>
         <p className="u-dim">The checker was frozen as {FINAL.code} before Patram read any of these pages. Each page was scored once. Run started on {FINAL.run}.</p>
         <div className="u-scroll u-well" tabIndex={0}><table><thead><tr><th>Test</th><th>Patram told to copy exactly</th><th>OCR reader alone</th><th>Yathavat</th><th>Yathavat accepted</th></tr></thead>
           <tbody>{FINAL.sets.map(s => <tr key={s.name}><td data-label="Test"><Fx /><span>{s.name}<small className="u-about">{s.about}</small></span></td><td data-label="Patram told to copy exactly" className={tone(s.patram)}>{s.patram}</td><td data-label="OCR reader alone" className={tone(s.ocr)}>{s.ocr}</td><td data-label="Yathavat" className={tone(s.ours)}><b>{s.ours}</b></td><td data-label="Yathavat accepted">{s.accepted}%</td></tr>)}</tbody></table></div>
         <p className="u-dim">Zero wrong is not proof of zero errors. The true rate could still be up to {FINAL.sets.filter(s => s.upper).map(s => `${s.upper}% on the ${s.name.replace(/^\d+ /, "")}`).join(", ").replace(/, (?=[^,]*$)/, " and ")}. The rest went to a person or came back empty.</p>
         <p className="u-dim">Where it falls short: on the misspelled words, Patram and the OCR reader both read {FINAL.sets.at(-1).ours} words as the correct spelling, so those got through. On the final pages the OCR reader alone also made no mistakes and accepted a little more. Using two readers paid off on the photos and the misspelled words.</p>
       </section>
+      <Switches />
+      <Typos open={open} />
+      <Savings />
       <section className="u-plate"><header><h2>Every system on the {FINAL.sets[0].name}</h2><span className="u-lab">Final run</span></header><Systems rows={FINAL.systems} />
         <p className="u-dim">Yathavat accepts a value only when Patram and the OCR reader agree at the spot found from its label, and no alarm goes off. Hide and ask was tested too. It held back many correct values, so it doesn’t decide. Most values sent to a person were on blurred or photo-like pages where the label couldn’t be found.</p>
         <details className="u-more"><summary>Development scores, {PILOT.title}</summary><p className="u-dim">{PILOT.note} Run on {PILOT.run}.</p><Systems rows={PILOT.systems} /></details>
