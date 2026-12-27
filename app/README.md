@@ -51,7 +51,7 @@ It needs a Modal secret named `yathavat` with `HF_TOKEN` and `APP_KEY`. People o
 
 ## Results
 
-`data/final/`, `data/photos/`, `data/tricks/` and `data/chaos.json` hold the final run (frozen code `a361d93eeefe`). `data/pilot/` and `data/practice/` hold the development runs. `python make_ui_data.py` counts the scores again and writes them for the pages, then run `npm run build` in `ui/`. The pages under "Real catches" are chosen in `recorded.py`. The final pages have been used, so don't tune the checker on them.
+`data/final/`, `data/photos/`, `data/tricks/` and `data/chaos.json` hold the final run (frozen code `a361d93eeefe`). `data/pilot/` and `data/practice/` hold the development runs. `python make_ui_data.py` counts the scores again and writes them for the pages, then run `npm run build` in `ui/`. The pages under "Flagged diffs" are chosen in `recorded.py`. The final pages have been used, so don't tune the checker on them.
 
 ## Limits
 
